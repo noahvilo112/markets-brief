@@ -1,0 +1,110 @@
+{
+ "id": "2026-12-09-evening",
+ "mode": "EVENING",
+ "generated_at": "2026-12-09T21:45:00Z",
+ "headline": "Fed hikes, signals two more in 2027; S&P ends flat after reversal",
+ "notification": "Fed hiked 25bp to 4.00-4.25%, dots imply 2+ more in 2027. S&P flat at 7,258 after -1.4% swing; 10y 4.956%; FTSE record.",
+ "lead": {
+  "title": "Fed hikes 25bp to 4.00–4.25%, 12-0, and the dots say two more in 2027: S&P swung -1.4% intraday and closed flat",
+  "body": "The median end-2027 dot rose to 4.6% from 4.1% in September; 17 of 18 participants see at least two more hikes and eight see three. Stocks sold off as the dots and press conference landed (Nasdaq -1.5% at worst, S&P -1.4%), then recovered after Warsh said the Fed is 'on our front foot' but that the 'inflation situation' is not deteriorating. S&P closed at 7,258.07 (+0.01%), Nasdaq 24,063.38 (+0.16%). The 10y ended around 4.956%, down 4.8bp: a hawkish path with a long end that did not sell off. Closing levels are US close; Asia and Europe are their own closes today."
+ },
+ "markets": [
+  {"group": "Equities", "name": "S&P 500", "short": "S&P 500", "level": 7258.07, "change_pct": 0.01, "change_text": "Dow 50,735.17, -0.01%", "decimals": 2, "prefix": "", "unit": "", "as_of": "9 Dec US close", "source_url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"},
+  {"group": "Equities", "name": "Nasdaq Composite", "short": "Nasdaq", "level": 24063.38, "change_pct": 0.16, "change_text": null, "decimals": 2, "prefix": "", "unit": "", "as_of": "9 Dec US close", "source_url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"},
+  {"group": "Equities", "name": "Euro Stoxx 50", "short": "Euro Stoxx 50", "level": null, "change_pct": 0.63, "change_text": "level not reported", "decimals": 2, "prefix": "", "unit": "", "as_of": "9 Dec 17:30 CET close", "source_url": "https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/"},
+  {"group": "Equities", "name": "DAX", "short": "DAX", "level": 26002.06, "change_pct": 0.94, "change_text": null, "decimals": 2, "prefix": "", "unit": "", "as_of": "9 Dec 17:30 CET close", "source_url": "https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/"},
+  {"group": "Equities", "name": "CAC 40", "short": "CAC 40", "level": 8384.92, "change_pct": 0.9, "change_text": null, "decimals": 2, "prefix": "", "unit": "", "as_of": "9 Dec 17:30 CET close", "source_url": "https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/"},
+  {"group": "Equities", "name": "FTSE 100", "short": "FTSE 100", "level": 10985.06, "change_pct": 0.3, "change_text": "record close reported", "decimals": 2, "prefix": "", "unit": "", "as_of": "9 Dec 17:30 CET close", "source_url": "https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/"},
+  {"group": "Equities", "name": "Nikkei 225", "short": "Nikkei", "level": 59354.99, "change_pct": -1.1, "change_text": null, "decimals": 2, "prefix": "", "unit": "", "as_of": "9 Dec close", "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-10-prozent-lower-as-chip-shares-slide/70660069"},
+  {"group": "Equities", "name": "Hang Seng", "short": "Hang Seng", "level": 22443.29, "change_pct": -0.49, "change_text": null, "decimals": 2, "prefix": "", "unit": "", "as_of": "9 Dec close", "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-49-prozent-lower-as-tech-property-shares-weigh/70660098"},
+  {"group": "Rates", "name": "UST 2y", "short": "UST 2y", "level": 4.834, "change_pct": null, "change_text": "+1bp (14:20 ET, pre-close)", "decimals": 3, "prefix": "", "unit": "%", "as_of": "9 Dec 14:20 ET", "source_url": "https://investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615"},
+  {"group": "Rates", "name": "UST 10y", "short": "UST 10y", "level": 4.956, "change_pct": null, "change_text": "-4.8bp", "decimals": 3, "prefix": "", "unit": "%", "as_of": "9 Dec US close", "source_url": "https://investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"},
+  {"group": "Rates", "name": "Bund 10y", "short": "Bund 10y", "level": null, "change_pct": null, "change_text": null, "decimals": 3, "prefix": "", "unit": "%", "as_of": "not verified", "source_url": null},
+  {"group": "Rates", "name": "Gilt 10y", "short": "Gilt 10y", "level": null, "change_pct": null, "change_text": null, "decimals": 3, "prefix": "", "unit": "%", "as_of": "not verified", "source_url": null},
+  {"group": "FX", "name": "EUR/USD", "short": "EUR/USD", "level": null, "change_pct": null, "change_text": "traded ~1.0820-1.0860 post-Fed", "decimals": 4, "prefix": "", "unit": "", "as_of": "not verified (range only)", "source_url": null},
+  {"group": "FX", "name": "GBP/USD", "short": "GBP/USD", "level": null, "change_pct": null, "change_text": "fell below 1.3000 post-Fed", "decimals": 4, "prefix": "", "unit": "", "as_of": "not verified (quote timing unclear)", "source_url": null},
+  {"group": "FX", "name": "USD/JPY", "short": "USD/JPY", "level": null, "change_pct": null, "change_text": "headline: 161.50 breached", "decimals": 2, "prefix": "", "unit": "", "as_of": "not verified", "source_url": null},
+  {"group": "FX", "name": "EUR/GBP", "short": "EUR/GBP", "level": null, "change_pct": null, "change_text": null, "decimals": 4, "prefix": "", "unit": "", "as_of": "not verified", "source_url": null},
+  {"group": "Commodities", "name": "Brent (intraday, not settle)", "short": "Brent", "level": 90.51, "change_pct": -0.4, "change_text": "11:21 ET, after EIA", "decimals": 2, "prefix": "$", "unit": "", "as_of": "9 Dec 11:21 ET", "source_url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/"},
+  {"group": "Commodities", "name": "Gold", "short": "Gold", "level": null, "change_pct": null, "change_text": "sources conflict ($3,777-3,838)", "decimals": 2, "prefix": "$", "unit": "", "as_of": "not verified", "source_url": null},
+  {"group": "Commodities", "name": "Copper", "short": "Copper", "level": null, "change_pct": null, "change_text": "sources conflict", "decimals": 2, "prefix": "$", "unit": "/t", "as_of": "not verified", "source_url": null},
+  {"group": "Crypto", "name": "Bitcoin", "short": "BTC", "level": 50190.49, "change_pct": 5.81, "change_text": "site ticker snapshot, ~21:40 UTC", "decimals": 0, "prefix": "$", "unit": "", "as_of": "9 Dec ~21:40 UTC", "source_url": "https://cointelegraph.com/markets/bitcoin-absorbs-fed-rate-hike-as-officials-see-more-tightening"}
+ ],
+ "stories": [
+  {
+   "title": "Fed: 12-0 hike, dots imply two or more in 2027",
+   "why": "Median end-2027 rate 4.6% vs 4.1% in September; 17 of 18 see at least two hikes, eight see three. Warsh: 'on our front foot', inflation 'not deteriorating'. 10y fell 4.8bp to 4.956% regardless, so the hawkishness was absorbed at the front end and in equity volatility rather than the long end.",
+   "url": "https://investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+  },
+  {
+   "title": "Late-session whipsaw: Nasdaq -1.5% at worst, flat-to-up at the close",
+   "why": "Swings came in the last half hour around the press conference. Chips led the rebound (SOXX +3%, Micron +8-11%, Nvidia +2.4%), which squares badly with the Nikkei's chip-led -1.10% in Asia. Broadcom reports after the close, so the AI trade has another binary tonight.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+  },
+  {
+   "title": "Europe closes higher into the Fed; Advent/Bain approach Melrose",
+   "why": "DAX +0.94%, CAC +0.90%, FTSE 100 +0.30% to a reported record. Defence/aero led (Safran +3.9%, MTU +4.6%) and banks (UniCredit, BBVA ~+2%); ASML -2.2% on chips. Melrose +21.9% on a 700p possible offer is the PE-take-private signal.",
+   "url": "https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Versus the morning call",
+   "bullets": [
+    "**Right:** 25bp to 4.00-4.25% was the consensus and delivered, unanimously. The morning flagged the press conference and dots as the trade, and that is where the volatility came.",
+    "**Too soft on the dots:** the morning cited Goldman at 'at least one 2027 hike' and Warsh possibly not submitting a dot. Outcome was a median implying two or more, with 17 of 18 at two-plus. The hawkish surprise was larger than previewed.",
+    "**Wrong on direction of risk:** futures pointed marginally lower (S&P -0.25%) and the morning framed hawkish tone as pressure on the 10y holding below 5%. The index closed flat and the 10y fell to 4.956%. The morning also did not anticipate the 1.4% intraday S&P drawdown.",
+    "**Nvidia 10-Q:** the morning called it the underpriced binary. Nvidia closed +2.4% while still racing to file by end of day; I could not confirm the filing landed.",
+    "**Missed:** the Advent/Bain approach for Melrose was not in the morning brief."
+   ]
+  },
+  {
+   "title": "Deals and corporate news",
+   "bullets": [
+    "**Melrose (UK aerospace):** Advent International funds and Bain Capital vehicles proposed a conditional cash offer of 700p plus a dividend of up to 5.4p (headline up to 705.4p). Board is 'minded to recommend unanimously'. Put-up-or-shut-up deadline 5pm on 6 Jan 2027. Shares +21.9% to 655.2p. Advisers not reported in my sources ([mlq.ai](https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/)).",
+    "**Europe movers:** Nexans -20.3%, Rentokil -2.3%, ASML -2.2%.",
+    "**US:** Lululemon about -6% after hours on a sales decline and trimmed outlook; JPMorgan plans to spend $116-117bn in 2027; November existing home sales -14.7% y/y, lowest since July 2010 ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html)).",
+    "**Oil:** EIA crude +2.4m bbl vs +1.3m expected, gasoline +4.4m, distillates +5.9m; Brent traded $90.51 at 11:21 ET ([BOE Report](https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/)). Reported settlement figures conflicted, so I show intraday."
+   ]
+  },
+  {
+   "title": "Watch tomorrow",
+   "bullets": [
+    "**Broadcom** results (after the bell today) as the next AI read-through after Micron/SOXX strength.",
+    "**Nvidia 10-Q** confirmation: whether it filed within the grace period.",
+    "**Follow-through on the 2027 path:** does the front end reprice the two-hike median, with the 2y only +1bp pre-close.",
+    "**Melrose:** any adviser appointments or Rule 2.7 progress ahead of 6 Jan.",
+    "Tomorrow's data calendar and consensus were not verified in this run."
+   ]
+  }
+ ],
+ "watchlist": [],
+ "reading": [
+  {
+   "type": "article",
+   "title": "No verified FT link",
+   "url": "https://www.ft.com/",
+   "why": "No FT Lex/Unhedged/Alphaville article from the last 24h came back from search or fetch in this run, so none is listed rather than guessing a URL."
+  },
+  {
+   "type": "podcast",
+   "title": "FT Unhedged: Will Kevin Warsh ruin Christmas? (1 Dec 2026)",
+   "url": "https://shows.acast.com/unhedged/episodes/will-kevin-warsh-ruin-christmas",
+   "why": "Pre-meeting framing of Warsh's Fed, useful to set against today's two-more-hikes dots. Episode URL from the Acast show page fetched in this run; I have not heard the episode."
+  }
+ ],
+ "sources": [
+  {"title": "CNBC live: US closing levels", "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"},
+  {"title": "Investing.com: Fed decision, dots, 10y", "url": "https://investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"},
+  {"title": "Investing.com: Treasury yields", "url": "https://investing.com/news/forex-news/euro-yields-hold-near-4month-lows-ahead-of-fed-rate-call-5075615"},
+  {"title": "Yahoo Finance: Stock market today", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"},
+  {"title": "mlq.ai: European close and Melrose", "url": "https://mlq.ai/news/melrose-closes-up-22-on-bid-nexans-down-20-as-europe-gains-before-fed/"},
+  {"title": "Nikkei close", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-10-prozent-lower-as-chip-shares-slide/70660069"},
+  {"title": "Hang Seng close", "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-49-prozent-lower-as-tech-property-shares-weigh/70660098"},
+  {"title": "BOE Report: EIA inventories", "url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/"},
+  {"title": "Cointelegraph: Bitcoin and Fed", "url": "https://cointelegraph.com/markets/bitcoin-absorbs-fed-rate-hike-as-officials-see-more-tightening"},
+  {"title": "FXStreet: GBP/USD", "url": "https://fxstreet.com/news/pound-sterling-price-news-forecast-gbp-usd-falls-on-renewed-us-dollar-demand-202612092118"},
+  {"title": "Unhedged on Acast", "url": "https://shows.acast.com/unhedged"}
+ ],
+ "speech": "Good evening. The Fed raised rates a quarter point to four to four and a quarter percent in a unanimous vote, and the dot plot now implies at least two more hikes in twenty twenty-seven, with the median year-end rate at four point six percent. Stocks swung hard around the press conference, with the Nasdaq down one and a half percent at worst, then recovered after Chair Warsh said inflation was not deteriorating. The S and P 500 closed flat at seven thousand two hundred and fifty-eight, and the ten year Treasury yield fell to about four point nine five six percent. In Europe, the DAX gained nearly one percent and the FTSE 100 closed at a reported record. This morning's brief underestimated how hawkish the dots would be, and expected futures weakness that did not stick. In deals, Advent and Bain approached Melrose at seven hundred pence a share, sending it up twenty-two percent. Tomorrow, watch Broadcom's results and whether Nvidia filed its overdue report."
+}

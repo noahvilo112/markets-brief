@@ -1,6 +1,12 @@
 {
  "briefs": [
   {
+   "id": "2026-12-09-evening",
+   "mode": "EVENING",
+   "generated_at": "2026-12-09T21:45:00Z",
+   "headline": "Fed hikes, signals two more in 2027; S&P ends flat after reversal"
+  },
+  {
    "id": "2026-12-09-morning",
    "mode": "MORNING",
    "generated_at": "2026-12-09T14:06:00Z",
