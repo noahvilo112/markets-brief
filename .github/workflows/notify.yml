@@ -1,0 +1,17 @@
+name: notify
+on:
+  push:
+    branches: [main]
+    paths: ['briefs/index.json']
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Send push notification
+        run: |
+          sleep 75
+          ID=$(jq -r '.briefs[0].id' briefs/index.json)
+          MODE=$(jq -r '.briefs[0].mode' briefs/index.json)
+          MSG=$(jq -r '.notification // .headline' "briefs/$ID.json")
+          curl -s -H "Title: $MODE brief" -H "Click: https://noahvilo112.github.io/markets-brief/?b=$ID" -H "Tags: chart_with_upwards_trend" -d "$MSG" https://ntfy.sh/brief-7b6aa33bdc4d

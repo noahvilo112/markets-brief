@@ -1,0 +1,393 @@
+{
+ "id": "2026-12-09-morning",
+ "mode": "MORNING",
+ "generated_at": "2026-12-09T14:06:00Z",
+ "headline": "Fed hikes at 19:00 GMT; Nvidia 10-Q is the side risk",
+ "notification": "Fed decision 19:00 GMT, 25bp hike to 4.00-4.25% expected. Nikkei -1.10% to 59,355; S&P fut -0.25%; BTC $49.3k.",
+ "lead": {
+  "title": "FOMC decides at 19:00 GMT: 25bp to 4.00–4.25% expected; Warsh's tone and the dots are the trade",
+  "body": "Range is 3.75–4.00% after the 16 Sept hike and futures pointed to a quarter-point rise as of 7 Dec. Goldman's Rosner expects dots to show at least one 2027 hike (September's implied none); Warsh reportedly may not submit a dot and gave a 130-word statement in June with no forward guidance, so the **press conference carries the signal**. UST 10y sits at 4.981% after breaking 5% on 8 Dec; US futures are marginally lower (S&P -0.25%, 8:49 ET). This is a late-run brief (generated 15:06 CET), so levels below are the latest verified."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "S&P 500 (8 Dec close)",
+   "short": "S&P 500",
+   "level": 7257.08,
+   "change_pct": 0.5,
+   "change_text": "Fut -0.25% (8:49 ET)",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "8 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Comp (8 Dec close)",
+   "short": "Nasdaq",
+   "level": 24026.1,
+   "change_pct": 0.84,
+   "change_text": "Nasdaq-100 fut -0.44%",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "8 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50 (8 Dec close)",
+   "short": "Euro Stoxx 50",
+   "level": 6173.87,
+   "change_pct": -0.23,
+   "change_text": null,
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "8 Dec close",
+   "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-lower-at-6-173-87-as-fed-caution-builds/70658262"
+  },
+  {
+   "group": "Equities",
+   "name": "DAX (8 Dec close)",
+   "short": "DAX",
+   "level": 25758.99,
+   "change_pct": -0.16,
+   "change_text": "+0.54% pre-US",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "8 Dec close",
+   "source_url": "https://qncnews.com/2026/12/08/european-shares-give-up-early-gains-to-end-lower-as-stoxx-600-falls-to-653-23/"
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": null,
+   "change_pct": null,
+   "change_text": "sources conflict",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": null
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100 (8 Dec close)",
+   "short": "FTSE 100",
+   "level": 10951.55,
+   "change_pct": -0.23,
+   "change_text": null,
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "8 Dec close",
+   "source_url": "https://qncnews.com/2026/12/08/european-shares-give-up-early-gains-to-end-lower-as-stoxx-600-falls-to-653-23/"
+  },
+  {
+   "group": "Equities",
+   "name": "Nikkei 225",
+   "short": "Nikkei",
+   "level": 59354.99,
+   "change_pct": -1.1,
+   "change_text": null,
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "9 Dec close",
+   "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-10-prozent-lower-as-chip-shares-slide/70660069"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng",
+   "short": "Hang Seng",
+   "level": 22443.29,
+   "change_pct": -0.49,
+   "change_text": null,
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "9 Dec close",
+   "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-49-prozent-lower-as-tech-property-shares-weigh/70660098"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 2y",
+   "short": "UST 2y",
+   "level": 4.786,
+   "change_pct": null,
+   "change_text": "-3.8bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "9 Dec intraday (CNBC)",
+   "source_url": "https://www.cnbc.com/markets/bonds/"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 10y",
+   "short": "UST 10y",
+   "level": 4.981,
+   "change_pct": null,
+   "change_text": "-0.46% in yield",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "9 Dec 8:49 ET",
+   "source_url": "https://www.rttnews.com/3721811/markets-cautious-amidst-worries-about-fed-decision.aspx"
+  },
+  {
+   "group": "Rates",
+   "name": "Bund 10y",
+   "short": "Bund 10y",
+   "level": 3.169,
+   "change_pct": null,
+   "change_text": "-0.61% in yield",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "9 Dec",
+   "source_url": "https://www.fxstreet.com/analysis/fed-decision-day-showdown-bitcoin-holds-above-48-100-and-gold-reclaims-3-802-202612091011"
+  },
+  {
+   "group": "Rates",
+   "name": "Gilt 10y",
+   "short": "Gilt 10y",
+   "level": null,
+   "change_pct": null,
+   "change_text": null,
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "not verified",
+   "source_url": null
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": 1.0863,
+   "change_pct": null,
+   "change_text": "London morning, ~1.085-1.088 range",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "9 Dec London morning",
+   "source_url": "https://thelibraryestate.com/forex-london-morning-update-rbnz-hike-lifts-kiwi-as-yen-holds-above-161-ahead-of-central-bank-decisions-dec-9-2026/"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": null,
+   "change_pct": null,
+   "change_text": null,
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": null
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": 161.19,
+   "change_pct": 0.27,
+   "change_text": null,
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "9 Dec 8:49 ET",
+   "source_url": "https://www.rttnews.com/3721811/markets-cautious-amidst-worries-about-fed-decision.aspx"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": null,
+   "change_pct": null,
+   "change_text": null,
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": null
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent",
+   "short": "Brent",
+   "level": 91.04,
+   "change_pct": 0.32,
+   "change_text": null,
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "9 Dec 8:49 ET",
+   "source_url": "https://www.rttnews.com/3721811/markets-cautious-amidst-worries-about-fed-decision.aspx"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold",
+   "short": "Gold",
+   "level": 3804.12,
+   "change_pct": 0.18,
+   "change_text": null,
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "9 Dec 8:49 ET",
+   "source_url": "https://www.rttnews.com/3721811/markets-cautious-amidst-worries-about-fed-decision.aspx"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper (LME, 8 Dec settle)",
+   "short": "Copper",
+   "level": 12166.5,
+   "change_pct": 0.6,
+   "change_text": "$/t",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "/t",
+   "as_of": "8 Dec settle",
+   "source_url": null
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": 49286.44,
+   "change_pct": 3.32,
+   "change_text": "worst week since Jun 2022 to 6 Dec",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "9 Dec 8:49 ET",
+   "source_url": "https://www.rttnews.com/3721811/markets-cautious-amidst-worries-about-fed-decision.aspx"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Fed: hike priced, guidance isn't",
+   "why": "With the 25bp move near-certain, the 2027 path and Warsh's willingness to give guidance decide whether the 10y holds under 5% and whether the dollar (DXY 104.66) extends. A hawkish dot shift also pressures gold (~$3,800).",
+   "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026"
+  },
+  {
+   "title": "Nvidia's overdue 10-Q lands the same day",
+   "why": "Nvidia missed the 10-Q deadline, cited material weaknesses and said PwC's prior audit report can no longer be relied upon; shares fell 7.81% to $138.81 on Fri 4 Dec. It said it intends to file by Wednesday. Chips drove the Nikkei -1.10% today; index concentration makes this a second event risk alongside the Fed.",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+  },
+  {
+   "title": "Oil: US inventory build vs Middle East supply risk",
+   "why": "API showed a 2.23m bbl crude build (consensus +1.3m) and large product builds, pulling Brent to ~$90.5 intraday; a Houthi strike on a Saudi gas facility and new Iran-shipping sanctions cap the downside. EIA data is due today. Oil feeds directly into the hike narrative.",
+   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Overnight",
+   "bullets": [
+    "**Asia:** Nikkei closed -1.10% at 59,354.99 on chip weakness; Hang Seng -0.49% at 22,443.29 (tech, property, biotech weak). KOSPI -1.27% ([RTTNews](https://www.rttnews.com/3721811/markets-cautious-amidst-worries-about-fed-decision.aspx)).",
+    "**US futures (8:49 ET):** Dow -0.33%, S&P -0.25%, Nasdaq-100 -0.44%. Europe opened higher (DAX +0.54%) after Tuesday's lower close (Euro Stoxx 50 -0.23% to 6,173.87).",
+    "**FX/rates:** USD/JPY 161.19, above 161 as RBNZ hiked; DXY 104.66. UST 10y 4.981%, Bund 10y 3.169%. ECB is expected to hike to 2.75% on 17 Dec (Lane) ([Kalkine](https://kalkine.com/news/economic-news/why-does-ecbs-lane-want-to-lift-rates-to-275-this-month-and-what-does-it-mean-for-spdr-euro-stoxx-50-etf-nysearcafez)).",
+    "**Crypto:** BTC $49,286 (+3.32%) after its worst week since June 2022 (low ~$40,800 on 6 Dec)."
+   ]
+  },
+  {
+   "title": "Calendar",
+   "bullets": [
+    "**19:00 GMT:** FOMC decision; Warsh press conference follows. Consensus: +25bp to 4.00–4.25%.",
+    "**Today:** US EIA crude inventories (API showed +2.23m bbl vs +1.3m expected).",
+    "**Today:** Nvidia 10-Q, self-imposed deadline of Wednesday.",
+    "Other data releases and consensus figures were not verified in this run, so none are listed."
+   ]
+  },
+  {
+   "title": "Underpriced",
+   "bullets": [
+    "**Nvidia filing outcome vs the Fed.** The market is positioned around the Fed, but Nvidia's 10-Q (restated controls, PwC reliance withdrawn, export-compliance review in Taiwan) is binary and lands the same evening. A further delay or an adverse disclosure hits a heavily index-weighted name when liquidity is thin around the FOMC. This is my reasoning, not a sourced consensus view."
+   ]
+  },
+  {
+   "title": "Interview angle",
+   "bullets": [
+    "**Pitch: Samsung–Modexus.** Samsung agreed on 8 Dec to buy AI-cooling firm Modexus at ~87% premium, ~$14.5bn equity value, reportedly its largest deal ([24/7 Wall St](https://247wallst.com/investing/2026/12/09/samsung-is-buying-ai-cooling-stock-modexus-on-an-87-premium/)). Take: an 87% premium prices scarcity of thermal-management capacity in AI data centres, the bottleneck shifting from chips to power and heat, and it lands as a rate hike raises financing costs, which favours cash-rich strategics over sponsors. Advisers not found in my sources.",
+    "**Likely follow-up:** how would you value Modexus and justify the premium, and what synergies would you underwrite?"
+   ]
+  }
+ ],
+ "watchlist": [],
+ "reading": [
+  {
+   "type": "article",
+   "title": "No verified FT link",
+   "url": "https://www.ft.com/",
+   "why": "FT Lex/Unhedged/Alphaville articles from the last 24h could not be retrieved or verified in this run (ft.com refuses automated fetches), so none are listed."
+  },
+  {
+   "type": "podcast",
+   "title": "FT Unhedged: Market Huangst (8 Dec 2026)",
+   "url": "https://shows.acast.com/unhedged/episodes/market-huangst",
+   "why": "Directly on the Nvidia/Huang scandal driving tech this week; the episode path came from the Acast feed I fetched, prefixed with its domain."
+  }
+ ],
+ "sources": [
+  {
+   "title": "RTTNews – futures and pre-market",
+   "url": "https://www.rttnews.com/3721811/markets-cautious-amidst-worries-about-fed-decision.aspx"
+  },
+  {
+   "title": "Nikkei close",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-10-prozent-lower-as-chip-shares-slide/70660069"
+  },
+  {
+   "title": "Hang Seng close",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-49-prozent-lower-as-tech-property-shares-weigh/70660098"
+  },
+  {
+   "title": "Yahoo Finance – Wall Street",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-nasdaq-sp-500-and-dow-slide-as-chip-stocks-fall-bitcoin-stabilizes-163018137.html"
+  },
+  {
+   "title": "Euro Stoxx 50 close",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-lower-at-6-173-87-as-fed-caution-builds/70658262"
+  },
+  {
+   "title": "QNC – European close",
+   "url": "https://qncnews.com/2026/12/08/european-shares-give-up-early-gains-to-end-lower-as-stoxx-600-falls-to-653-23/"
+  },
+  {
+   "title": "FXStreet – Fed decision day",
+   "url": "https://www.fxstreet.com/analysis/fed-decision-day-showdown-bitcoin-holds-above-48-100-and-gold-reclaims-3-802-202612091011"
+  },
+  {
+   "title": "The Library – London FX",
+   "url": "https://thelibraryestate.com/forex-london-morning-update-rbnz-hike-lifts-kiwi-as-yen-holds-above-161-ahead-of-central-bank-decisions-dec-9-2026/"
+  },
+  {
+   "title": "HDFC Sky – oil",
+   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+  },
+  {
+   "title": "CNBC bonds",
+   "url": "https://www.cnbc.com/markets/bonds/"
+  },
+  {
+   "title": "Morningstar – Fed preview",
+   "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026"
+  },
+  {
+   "title": "The National – Nvidia 10-Q",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+  },
+  {
+   "title": "24/7 Wall St – Samsung/Modexus",
+   "url": "https://247wallst.com/investing/2026/12/09/samsung-is-buying-ai-cooling-stock-modexus-on-an-87-premium/"
+  }
+ ],
+ "speech": "Good morning. This brief is running late, so it reflects the afternoon in Luxembourg. The Fed decides at seven p.m. London time. A quarter point hike to four to four and a quarter percent is widely expected, so the story is the dot plot and Chair Warsh's tone, with Goldman expecting at least one more hike pencilled in for twenty twenty-seven. The ten year Treasury yield is about four point nine eight percent, just back under five. Overnight, the Nikkei fell one point one percent on chip weakness and the Hang Seng lost half a percent. US futures are slightly lower, with the S and P down a quarter of a percent. Brent is near ninety-one dollars, gold near thirty-eight hundred, and Bitcoin rebounded above forty-nine thousand. The overlooked risk is Nvidia's overdue quarterly filing, due today, after it flagged control weaknesses and withdrew reliance on its auditor's report. Deal of the day: Samsung's roughly fourteen and a half billion dollar offer for Modexus at an eighty-seven percent premium."
+}
