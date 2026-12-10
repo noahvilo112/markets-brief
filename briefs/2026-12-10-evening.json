@@ -1,0 +1,301 @@
+{
+  "id": "2026-12-10-evening",
+  "mode": "EVENING",
+  "generated_at": "2026-12-10T21:50:00Z",
+  "headline": "CPI in line, S&P -2.9% as AI financing fear hits",
+  "notification": "S&P 500 -2.91% to 7,046.57, Nasdaq -3.03%, Dow -3.13%. CPI in line at 3.7%; Nvidia -5%, Nscale halts Anthropic-linked build.",
+  "lead": {
+    "title": "S&P 500 -2.91% to 7,046.57 on an in-line CPI: the trigger was AI financing, not inflation",
+    "body": "November CPI matched consensus (**3.7% y/y, -0.1% m/m**), so the print did not cause the move. The sell-off came from the debt-funded AI chain: **Nscale halted construction on an Anthropic-linked West Virginia data-centre campus** pending financing; Nvidia closed down >5% near a 2026 low, AMD and Intel ~-7%, CoreWeave -6%, Nebius ~-10%, Caterpillar ~-8%. Dow -3.13% to 49,148.59 (worst day since early November), Nasdaq -3.03%, VIX >26. Europe followed (STOXX 600 -1.25%, DAX -1.43%), and the dollar index hit a 21-month high on risk-off plus a Fed now guiding to two more hikes."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7046.57,
+      "change_pct": -2.91,
+      "decimals": 2,
+      "as_of": "10 Dec close",
+      "source_url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 23334.34,
+      "change_pct": -3.03,
+      "decimals": 2,
+      "as_of": "10 Dec close",
+      "source_url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "as_of": "not verified"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 25605,
+      "change_pct": -1.43,
+      "decimals": 0,
+      "as_of": "10 Dec close",
+      "source_url": "https://longbridge.com/en/news/308379268"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8260,
+      "change_pct": -1.37,
+      "decimals": 0,
+      "as_of": "10 Dec close",
+      "source_url": "https://longbridge.com/en/news/308379268"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10877,
+      "change_pct": -0.92,
+      "decimals": 0,
+      "as_of": "10 Dec close",
+      "source_url": "https://longbridge.com/en/news/308379268"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "as_of": "not verified"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "as_of": "not verified"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.809,
+      "change_pct": null,
+      "decimals": 3,
+      "as_of": "10 Dec intraday (close not verified)",
+      "source_url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
+      "unit": "%",
+      "change_text": "intraday"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 4.94,
+      "change_pct": null,
+      "decimals": 3,
+      "as_of": "10 Dec 10:05 ET intraday (close not verified)",
+      "source_url": "https://cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html",
+      "unit": "%",
+      "change_text": "~+1bp intraday; 2s10s <13bp"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": null,
+      "change_pct": null,
+      "decimals": 3,
+      "as_of": "not verified",
+      "unit": "%"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "decimals": 3,
+      "as_of": "not verified",
+      "unit": "%"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": null,
+      "change_pct": null,
+      "decimals": 4,
+      "as_of": "10 Dec intraday",
+      "source_url": "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706",
+      "change_text": "low 1.0782, -1.04% at worst; close not verified"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2957,
+      "change_pct": -0.74,
+      "decimals": 4,
+      "as_of": "10 Dec ~17:00 UTC intraday",
+      "source_url": "https://fxstreet.com/news/pound-sterling-price-news-forecast-gbp-usd-slides-below-13000-as-the-dollar-surges-202612101723"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "as_of": "not verified",
+      "change_text": "~161, above 160 intervention line; close not verified"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "decimals": 4,
+      "as_of": "not verified"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "as_of": "10 Dec 09:00 GMT ~$89.5; settle not verified",
+      "source_url": "https://www.economies.com/investing/commodities/gold/gold-oil-bitcoin-today-cpi-at-13-30-gmt-10-dec-2026-214",
+      "prefix": "$"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "as_of": "10 Dec 09:00 GMT futures $3,790; later ~$3,770, close not verified",
+      "source_url": "https://www.economies.com/investing/commodities/gold/gold-oil-bitcoin-today-cpi-at-13-30-gmt-10-dec-2026-214",
+      "prefix": "$"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "as_of": "not verified"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 47600,
+      "change_pct": -5.5,
+      "decimals": 0,
+      "as_of": "10 Dec 09:00 GMT",
+      "source_url": "https://www.economies.com/investing/commodities/gold/gold-oil-bitcoin-today-cpi-at-13-30-gmt-10-dec-2026-214",
+      "prefix": "$"
+    }
+  ],
+  "stories": [
+    {
+      "title": "AI financing scare: Nscale stalls Anthropic-linked build, Nvidia -5%",
+      "why": "This is the first visible funding failure in the debt-financed capex chain, and it lands the day after the Fed guided to two more hikes. Semis, neoclouds and Caterpillar (data-centre power exposure) all sold off together.",
+      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "CPI in line at 3.7%, core momentum eased to 0.2% m/m: yields barely moved",
+      "why": "The 10y sat near 4.94% and 2s10s dipped below 13bp, the flattest since Dec 2024. Rates did not drive the equity sell-off; the curve is pricing the hikes as already known, so the risk is growth and credit, not the inflation print.",
+      "url": "https://cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html"
+    },
+    {
+      "title": "Europe closes sharply lower; euro hits ~1.078 as dollar index reaches 105.55",
+      "why": "STOXX 600 -1.25%, DAX -1.43%, CAC -1.37%, FTSE -0.92% (a day after a record close). Euro fell as much as 1.04% on dollar strength, supporting the view that Europe's front end offers little rate support to EUR.",
+      "url": "https://longbridge.com/en/news/308379268"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Versus the morning call",
+      "bullets": [
+        "**Wrong on the catalyst.** The morning framed CPI (consensus 3.7% headline) as the day's test. It printed in line and was not the driver; the morning's own 'counterweight', Nscale's financing problem, was the driver and deserved top billing.",
+        "**Wrong on direction.** Morning showed Asia rebounding on tech and futures only 'edged lower'; the US then fell ~3%, with Nvidia reversing the Asia rebound.",
+        "**Right on the dollar.** The morning flagged EUR/USD (1.0882 in Asia) as having little rate support; it fell as much as 1.04% to 1.0782 and the dollar index hit 105.55.",
+        "**Right on USD/JPY structure:** still above the 160 intervention line; close not verified."
+      ]
+    },
+    {
+      "title": "Deals and corporate news",
+      "bullets": [
+        "No M&A, IPO or leveraged-finance headline dated 10 Dec was verified this run, so none is reported.",
+        "**Nvidia:** delayed 10-Q received well by some analysts, but lawmakers are set to scrutinise it against Jensen Huang's congressional testimony on export compliance. Trump criticised the Fed. ([CNBC](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html))",
+        "**ASML** warned on a US bill restricting chip-equipment sales to China, weighing on European tech (single secondary source, search summary)."
+      ]
+    },
+    {
+      "title": "Watch tomorrow",
+      "bullets": [
+        "Whether the AI-financing stress spreads: further neocloud/data-centre funding delays, HY and private-credit spreads.",
+        "Nvidia and Huang's congressional hearing.",
+        "Per this morning's brief: UK October GDP; Goolsbee and Barkin speak.",
+        "Dollar index near 21-month highs; USD/JPY relative to the 160 line; ECB 17 Dec and next week's BoJ."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated (CNBC)",
+      "url": "https://cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html",
+      "why": "No FT link could be verified this run (search returned no ft.com pages). This is the day's best rates read: the case for why long-end risk is skewed up despite the in-line CPI."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CNBC live: Dow falls 1,500 points, 10 Dec",
+      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "CNBC: 10-year yield to 6%?",
+      "url": "https://cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html"
+    },
+    {
+      "title": "Longbridge: European stocks close down 1.25%",
+      "url": "https://longbridge.com/en/news/308379268"
+    },
+    {
+      "title": "FXStreet: Euro sinks toward 1.0800",
+      "url": "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706"
+    },
+    {
+      "title": "FXStreet: GBP/USD slides below 1.3000",
+      "url": "https://fxstreet.com/news/pound-sterling-price-news-forecast-gbp-usd-slides-below-13000-as-the-dollar-surges-202612101723"
+    },
+    {
+      "title": "Economies.com: gold, oil, bitcoin 10 Dec",
+      "url": "https://www.economies.com/investing/commodities/gold/gold-oil-bitcoin-today-cpi-at-13-30-gmt-10-dec-2026-214"
+    },
+    {
+      "title": "CNBC: 10-year Treasury yield falls, 9 Dec",
+      "url": "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html"
+    }
+  ],
+  "speech": "Good evening. US stocks sold off hard on Thursday. The S and P 500 fell two point nine one percent to seven thousand and forty six, the Nasdaq lost three percent, and the Dow dropped nearly sixteen hundred points to forty nine thousand one hundred and forty nine, its worst day since early November. The trigger was not inflation: November CPI came in as expected at three point seven percent. Instead, Nscale halted construction on a data centre campus linked to Anthropic while it seeks funding, and Nvidia closed down more than five percent near its 2026 low. That hit the debt financed AI chain, and the VIX rose above twenty six. Europe closed lower too, with the DAX down one point four percent and the FTSE a day after a record. The euro fell as far as one point zero seven eight, and the dollar index touched a twenty one month high. This morning's brief treated CPI as the main test, and that was the wrong emphasis. Tomorrow, watch for any spread of AI funding stress, and Nvidia's congressional scrutiny."
+}
