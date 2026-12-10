@@ -1,22 +1,28 @@
 {
- "briefs": [
-  {
-   "id": "2026-12-09-evening",
-   "mode": "EVENING",
-   "generated_at": "2026-12-09T21:45:00Z",
-   "headline": "Fed hikes, signals two more in 2027; S&P ends flat after reversal"
-  },
-  {
-   "id": "2026-12-09-morning",
-   "mode": "MORNING",
-   "generated_at": "2026-12-09T14:06:00Z",
-   "headline": "Fed hikes at 19:00 GMT; Nvidia 10-Q is the side risk"
-  },
-  {
-   "id": "2026-12-08-morning",
-   "mode": "MORNING",
-   "generated_at": "2026-12-08T17:37:00Z",
-   "headline": "Fed hike priced; dots and 2027 path are the trade"
-  }
- ]
+  "briefs": [
+    {
+      "id": "2026-12-10-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-10T06:09:51Z",
+      "headline": "Fed hiked, flags more in 2027; US CPI is today's test"
+    },
+    {
+      "id": "2026-12-09-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-09T21:45:00Z",
+      "headline": "Fed hikes, signals two more in 2027; S&P ends flat after reversal"
+    },
+    {
+      "id": "2026-12-09-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-09T14:06:00Z",
+      "headline": "Fed hikes at 19:00 GMT; Nvidia 10-Q is the side risk"
+    },
+    {
+      "id": "2026-12-08-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-08T17:37:00Z",
+      "headline": "Fed hike priced; dots and 2027 path are the trade"
+    }
+  ]
 }

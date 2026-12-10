@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-10-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-10T06:09:51Z",
+  "headline": "Fed hiked, flags more in 2027; US CPI is today's test",
+  "notification": "Fed hiked to 4.00-4.25%, dots show 2 more in 2027; S&P flat at 7,258. US CPI 13:30 UTC, consensus 3.7% headline.",
+  "lead": {
+    "title": "Fed hikes 25bp to 4.00–4.25% and the dots point to two more in 2027; today's US CPI tests it",
+    "body": "The vote was 12-0, but the message was the 2027 path: the median implies **two more quarter-point hikes** and the neutral-rate projection rose to 3.4% from 3.2%. The S&P 500 was down ~1.4% at the lows, then **closed flat at 7,258.07**; the 10y still **fell 7bp to 4.951%** and the 2y 3.8bp to 4.790%, so the curve took the hike as policy-error insurance rather than a growth scare. November CPI (13:30 UTC, consensus 3.7% headline / 2.9% core) is the first hard print against a Fed that has now committed to further tightening."
+  },
+  "markets": [
+    { "group": "Equities", "name": "S&P 500", "short": "S&P 500", "level": 7258.07, "change_pct": 0.01, "decimals": 2, "as_of": "9 Dec close", "source_url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/s-p-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes" },
+    { "group": "Equities", "name": "Nasdaq Composite", "short": "Nasdaq", "level": 24063.38, "change_pct": 0.16, "decimals": 2, "as_of": "9 Dec close", "source_url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/s-p-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes" },
+    { "group": "Equities", "name": "Euro Stoxx 50", "short": "Euro Stoxx 50", "level": null, "change_pct": null, "as_of": "not verified" },
+    { "group": "Equities", "name": "DAX", "short": "DAX", "level": 25975.26, "change_pct": 0.84, "decimals": 2, "as_of": "9 Dec close", "source_url": "https://qncnews.com/2026/12/09/european-stocks-rise-as-stoxx-600-closes-at-656-02-ahead-of-fed-decision/" },
+    { "group": "Equities", "name": "CAC 40", "short": "CAC 40", "level": 8375, "change_pct": 0.79, "decimals": 0, "as_of": "9 Dec close", "source_url": "https://qncnews.com/2026/12/09/european-stocks-rise-as-stoxx-600-closes-at-656-02-ahead-of-fed-decision/" },
+    { "group": "Equities", "name": "FTSE 100", "short": "FTSE 100", "level": 10978, "change_pct": 0.24, "decimals": 0, "as_of": "9 Dec close (record close)", "source_url": "https://longbridge.com/en/news/308236422" },
+    { "group": "Equities", "name": "Nikkei 225", "short": "Nikkei", "level": 59354.99, "change_pct": -1.1, "decimals": 2, "as_of": "9 Dec close (10 Dec trading +0.9% per Investing.com)", "source_url": "https://squawknews.com/news/1034495-asian-markets-close-nikkei-1-1-hang-seng-0-5-shanghai-0-1-kospi-1-3" },
+    { "group": "Equities", "name": "Hang Seng", "short": "Hang Seng", "level": 22443.29, "change_pct": -0.49, "decimals": 2, "as_of": "9 Dec close (10 Dec roughly flat)", "source_url": "https://squawknews.com/news/1034495-asian-markets-close-nikkei-1-1-hang-seng-0-5-shanghai-0-1-kospi-1-3" },
+    { "group": "Rates", "name": "UST 2y", "short": "UST 2y", "level": 4.790, "change_pct": null, "change_text": "-3.8bp", "decimals": 3, "unit": "%", "as_of": "9 Dec close", "source_url": "https://www.atfxcapital.com/en/analysis/market-news/20261210-daily-market-highlight" },
+    { "group": "Rates", "name": "UST 10y", "short": "UST 10y", "level": 4.951, "change_pct": null, "change_text": "-7.0bp", "decimals": 3, "unit": "%", "as_of": "9 Dec close", "source_url": "https://www.atfxcapital.com/en/analysis/market-news/20261210-daily-market-highlight" },
+    { "group": "Rates", "name": "Bund 10y", "short": "Bund 10y", "level": 3.184, "change_pct": null, "change_text": "near 3-month low", "decimals": 3, "unit": "%", "as_of": "9 Dec (TE, updated 10 Dec)", "source_url": "https://tradingeconomics.com/germany/government-bond-yield" },
+    { "group": "Rates", "name": "Gilt 10y", "short": "Gilt 10y", "level": null, "change_pct": null, "as_of": "not verified" },
+    { "group": "FX", "name": "EUR/USD", "short": "EUR/USD", "level": 1.0882, "change_pct": null, "decimals": 4, "as_of": "10 Dec Asia session", "source_url": "https://www.atfxcapital.com/en/analysis/market-news/20261210-daily-market-highlight" },
+    { "group": "FX", "name": "GBP/USD", "short": "GBP/USD", "level": 1.3039, "change_pct": null, "decimals": 4, "as_of": "10 Dec Asia session", "source_url": "https://www.atfxcapital.com/en/analysis/market-news/20261210-daily-market-highlight" },
+    { "group": "FX", "name": "USD/JPY", "short": "USD/JPY", "level": 160.89, "change_pct": null, "change_text": "high 161.67", "decimals": 2, "as_of": "10 Dec Asia session", "source_url": "https://www.atfxcapital.com/en/analysis/market-news/20261210-daily-market-highlight" },
+    { "group": "FX", "name": "EUR/GBP", "short": "EUR/GBP", "level": null, "change_pct": null, "as_of": "not verified" },
+    { "group": "Commodities", "name": "Brent", "short": "Brent", "level": 90.05, "change_pct": -0.77, "decimals": 2, "prefix": "$", "as_of": "9 Dec close", "source_url": "https://www.atfxcapital.com/en/analysis/market-news/20261210-daily-market-highlight" },
+    { "group": "Commodities", "name": "Gold", "short": "Gold", "level": null, "change_pct": null, "change_text": "sources conflict ($3,804–3,837)", "as_of": "not verified" },
+    { "group": "Commodities", "name": "Copper", "short": "Copper", "level": null, "change_pct": null, "as_of": "not verified" },
+    { "group": "Crypto", "name": "Bitcoin", "short": "BTC", "level": 48375, "change_pct": null, "decimals": 0, "prefix": "$", "as_of": "9 Dec 11:29 UTC", "source_url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209" }
+  ],
+  "stories": [
+    {
+      "title": "Fed: second hike of 2026, dots imply two more in 2027",
+      "why": "Rate 4.00–4.25%, 12-0 vote. Intraday S&P swing of ~1.4% then a flat close says positioning was already hawkish; long yields fell. Trump publicly pressed for cuts, which adds a political overlay to Warsh's reaction function.",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/s-p-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes"
+    },
+    {
+      "title": "Asia rebounds on tech, but AI financing is the live risk",
+      "why": "Nvidia +2.3% on its delayed filing and Micron up ~11% as its buyback restriction expired lifted Asia (Kospi +2.2%, Nikkei +0.9%). Counterweight: Nvidia-backed Nscale is scaling back an Anthropic data-centre build while it seeks financing, which hits the debt-funded capex chain.",
+      "url": "https://sg.finance.yahoo.com/news/asia-stocks-rise-tech-shares-042127472.html"
+    },
+    {
+      "title": "USD/JPY at ~161 with Tokyo intervention line and BoJ next week",
+      "why": "Pair printed 161.67 after the dots and the yen is at its weakest since July. A hot CPI pushes it toward the multi-decade high near 164; MoF warnings cap it near 161.5, and next week's BoJ meeting is the catalyst on the other side.",
+      "url": "https://fxstreet.com/news/usd-jpy-price-forecast-retains-bullish-bias-around-16100-close-to-multi-month-high-202612100459"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "**Asia:** Nikkei closed -1.1% at 59,354.99 and Hang Seng -0.49% at 22,443.29 on 9 Dec; Thursday trade is higher on tech (Nikkei +0.9%, Kospi +2.2%, Shanghai +1.1%, Hang Seng ~flat), per [Investing.com via Yahoo](https://sg.finance.yahoo.com/news/asia-stocks-rise-tech-shares-042127472.html). Final 10 Dec closes not verified.",
+        "**US futures:** edged lower in Asian trade on the Nscale financing news; no level verified.",
+        "**Rates:** UST 10y closed 4.951% (-7bp), 2y 4.790% (-3.8bp). Bund 10y 3.18%, near its lowest since late August, while the ECB's 17 Dec 25bp hike is reported as fully priced.",
+        "**Europe 9 Dec:** FTSE 100 closed at a record 10,978; DAX +0.84%, CAC +0.79%, STOXX 600 +0.4% to 656.02, all before the Fed."
+      ]
+    },
+    {
+      "title": "Calendar (UTC; Luxembourg = UTC+1)",
+      "bullets": [
+        "**07:00** Germany final CPI (Nov, YoY).",
+        "**08:30** SNB rate decision.",
+        "**13:30** US CPI (Nov, YoY): consensus **3.7% headline, 2.9% core**; initial jobless claims same time.",
+        "No major US earnings listed for Thursday; Broadcom, Adobe, Chewy reported Wednesday. Friday: UK GDP (Oct), Goolsbee and Barkin speak."
+      ]
+    },
+    {
+      "title": "Underpriced / overlooked (my view)",
+      "bullets": [
+        "**Policy divergence in the front end.** The ECB is priced to hike on 17 Dec, yet the Bund 10y is near a three-month low at 3.18% while the UST 10y is ~4.95%. If the market reads this as a hike-and-stop ECB against a Fed with two more dots, EUR/USD at 1.0882 has little rate support. The risk is a CPI print that forces the Fed path higher while Europe stalls."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Pitch: Advent/Bain's £8.7bn proposal for Melrose** at 700p cash plus a final dividend of up to 5.4p; the board is minded to recommend. Take: a sponsor take-private of an aerospace-engine components business is a bet on durable aftermarket cash flows, but it has to be financed with gilts near 5.2% and a hiking Fed, so leverage capacity, not the multiple, is the constraint. Per [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-09/melrose-gets-bain-consortium-takeover-bid-backs-proposal) (search summary; adviser names not retrieved).",
+        "**Likely follow-up:** how would you structure the debt package at current rates, and what premium does 700p imply?"
+      ]
+    },
+    {
+      "title": "Deals",
+      "bullets": [
+        "Samsung agreed to buy Modexus Solutions, a US data-centre cooling maker, for about **$14.5bn cash** ($267.35 a share), closing mid-2027; advisers not reported in what I retrieved ([Wisevoter](https://wisevoter.com/world/2026/12/10/samsung-acquire-modexus-solutions-14-5-billion))."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "Melrose gets £8.7bn takeover bid from Advent and Bain (Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/melrose-gets-bain-consortium-takeover-bid-backs-proposal",
+      "why": "No FT link could be verified this run (FT search/fetch refused). This is the source for today's interview pitch; paywalled, read via search summary only."
+    }
+  ],
+  "sources": [
+    { "title": "S&P 500 finishes near flat after Fed raises rates (FMT/Reuters)", "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/s-p-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes" },
+    { "title": "Asia stocks rise as tech shares rebound (Investing.com via Yahoo)", "url": "https://sg.finance.yahoo.com/news/asia-stocks-rise-tech-shares-042127472.html" },
+    { "title": "Asian Markets Close (Squawk News)", "url": "https://squawknews.com/news/1034495-asian-markets-close-nikkei-1-1-hang-seng-0-5-shanghai-0-1-kospi-1-3" },
+    { "title": "ATFX daily market highlight, 10 Dec", "url": "https://www.atfxcapital.com/en/analysis/market-news/20261210-daily-market-highlight" },
+    { "title": "European Stocks Rise as Stoxx 600 Closes at 656.02", "url": "https://qncnews.com/2026/12/09/european-stocks-rise-as-stoxx-600-closes-at-656-02-ahead-of-fed-decision/" },
+    { "title": "European Stocks Close 0.43% Higher as UK Hits ATH", "url": "https://longbridge.com/en/news/308236422" },
+    { "title": "Trading Economics: Germany 10y yield", "url": "https://tradingeconomics.com/germany/government-bond-yield" },
+    { "title": "Economies.com: gold, oil and bitcoin, 9 Dec", "url": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209" },
+    { "title": "Yahoo Finance live: stock market today, 9 Dec", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html" },
+    { "title": "FXStreet: USD/JPY forecast, 10 Dec", "url": "https://fxstreet.com/news/usd-jpy-price-forecast-retains-bullish-bias-around-16100-close-to-multi-month-high-202612100459" },
+    { "title": "Wisevoter: Samsung to acquire Modexus", "url": "https://wisevoter.com/world/2026/12/10/samsung-acquire-modexus-solutions-14-5-billion" }
+  ],
+  "speech": "Good morning. The Fed raised rates by a quarter point to four to four and a quarter percent yesterday, and the projections imply two more hikes in 2027. The S&P 500 was down about one point four percent at the lows, but closed flat at seven thousand two hundred fifty eight. Ten year Treasury yields fell seven basis points to four point nine five percent. Asia is higher this morning on tech, with the Nikkei up about point nine percent and the Kospi up over two percent, though financing worries around an Nvidia backed data centre builder are a counterweight. The main event today is US November CPI at one thirty UTC, with consensus at three point seven percent headline and two point nine percent core. Also watch the Swiss National Bank decision, and the dollar yen pair near one sixty one, where Tokyo intervention risk and next week's Bank of Japan meeting cap the upside. For your interview pitch, consider the Advent and Bain proposal for Melrose at eight point seven billion pounds, and how a sponsor finances it with gilts near five percent."
+}
