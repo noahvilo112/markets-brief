@@ -1,0 +1,412 @@
+{
+  "id": "2026-12-11-weekly",
+  "mode": "WEEKLY",
+  "generated_at": "2026-12-11T21:38:35Z",
+  "headline": "Fed hike + AI funding fears: S&P -3.2% on week, Brent -6% Fri",
+  "notification": "S&P 500 -3.2% on the week to 7,066 on Fed hike + AI funding fears; Brent -6% to $84.77. ECB/BoE decide Thu, hikes expected.",
+  "lead": {
+    "title": "A hawkish Fed and AI-financing doubts cost the S&P 3.2% on the week; oil's collapse is the new variable",
+    "body": "The S&P 500 closed at 7,066.17 (**-3.2%** w/w, second straight weekly loss), Nasdaq 23,587.96 (**-2.5%**), Dow 48,993.88 (**-3.5%**); weekly changes computed from 4 Dec closes. Europe was worse in the DAX (**-2.50%**) and Nikkei fell **-3.97%**. The driver chain: Fed hike to 4.00-4.25% with dots for two more in 2027, then Thursday's 2.9% S&P drop as Nscale paused an Anthropic-linked data-centre build. Friday's bounce was chips (SOX +4.24%, Broadcom +8.7%), while neoclouds fell again (CoreWeave -7.2%). Rates helped: 10y ended 4.895%, ~11bp below 4 Dec, and Brent fell **6%** to $84.77, its lowest since August, on Iran de-escalation. Dollar set for a seventh weekly gain; USD/JPY ~161."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7066.17,
+      "change_pct": -3.16,
+      "change_text": "YTD ~+3.2% (derived)",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://mlq.ai/news/nasdaq-gains-11-as-chips-rebound-but-dow-and-sp-500-lose-3-on-week/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 23587.96,
+      "change_pct": -2.48,
+      "change_text": "YTD ~+1.5% (derived)",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://mlq.ai/news/nasdaq-gains-11-as-chips-rebound-but-dow-and-sp-500-lose-3-on-week/"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 25268.49,
+      "change_pct": -2.5,
+      "change_text": "YTD not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines/"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8215.42,
+      "change_pct": -1.58,
+      "change_text": "YTD not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines/"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10780.24,
+      "change_pct": -1.79,
+      "change_text": "YTD not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 57564,
+      "change_pct": -3.97,
+      "change_text": "Day -3.76%; YTD not verified",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://squawknews.com/news/1048027-asian-markets-close-lower-nikkei-225-3-76-hang-seng-1-15-shanghai-composite-0-16-kospi"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng (sources differ 22,180-22,230)",
+      "short": "Hang Seng",
+      "level": 22227,
+      "change_pct": -0.2,
+      "change_text": "Day -197pts; YTD not verified",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://longbridge.com/en/news/308454620"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.761,
+      "change_pct": null,
+      "change_text": "~-5bp wk vs 4.81% on 4 Dec",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "11 Dec ~16:17 ET",
+      "source_url": "https://mlq.ai/news/nasdaq-gains-11-as-chips-rebound-but-dow-and-sp-500-lose-3-on-week/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 4.895,
+      "change_pct": null,
+      "change_text": "~-11bp wk vs 5.01% on 4 Dec",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "11 Dec ~16:17 ET",
+      "source_url": "https://mlq.ai/news/nasdaq-gains-11-as-chips-rebound-but-dow-and-sp-500-lose-3-on-week/"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.14,
+      "change_pct": null,
+      "change_text": "Thu 10 Dec level; Friday not verified",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "10 Dec",
+      "source_url": "https://www.swissinfo.ch/eng/stocks-hit-by-ai-funding-fears-on-fed-hike-wagers:-markets-wrap/92516573"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": 5.1,
+      "change_pct": null,
+      "change_text": "Thu 10 Dec level; touched ~5.05% Fri, lowest since 28 Aug",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "10 Dec",
+      "source_url": "https://www.swissinfo.ch/eng/stocks-hit-by-ai-funding-fears-on-fed-hike-wagers:-markets-wrap/92516573"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0824,
+      "change_pct": null,
+      "change_text": "Fri +0.6% intraday; weekly not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec intraday",
+      "source_url": "https://www.gurutrade.com/news/dollar-set-for-7th-straight-weekly-rise-as-ai-trade-sours-1796984495.html"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2949,
+      "change_pct": null,
+      "change_text": "Fri +0.3% intraday; weekly not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec intraday",
+      "source_url": "https://www.gurutrade.com/news/dollar-set-for-7th-straight-weekly-rise-as-ai-trade-sours-1796984495.html"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 161.1,
+      "change_pct": null,
+      "change_text": "Near 4-month yen low; intervention risk",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec intraday",
+      "source_url": "https://www.gurutrade.com/news/dollar-set-for-7th-straight-weekly-rise-as-ai-trade-sours-1796984495.html"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 84.77,
+      "change_pct": null,
+      "change_text": "Fri -6.0%, lowest since Aug; 2nd weekly loss >5%",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "11 Dec settle",
+      "source_url": "https://thecircuitry.to/article/wti-settles-at-7720-and-brent-at-8477-the-lowest-since-august-mxji6cbt"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold (spot)",
+      "short": "Gold",
+      "level": 3726.7,
+      "change_pct": -1.4,
+      "change_text": "Intraday Fri; weekly approx.",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "11 Dec intraday",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper (Comex)",
+      "short": "Copper",
+      "level": 5.52,
+      "change_pct": null,
+      "change_text": "Fri -0.44%; LME ~$12,110/t, ~-2%",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "/lb",
+      "as_of": "11 Dec",
+      "source_url": "https://fxmag.com/stocks/kghm-polska-miedz-shares-fall-2-wig20-index-drowned-in-red-allegro-mbank-and-lpp-lose"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 46725,
+      "change_pct": null,
+      "change_text": "Fri -1.4%; weekly not verified",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "11 Dec ~US close",
+      "source_url": "https://mlq.ai/news/nasdaq-gains-11-as-chips-rebound-but-dow-and-sp-500-lose-3-on-week/"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Hawkish Fed regime: strengthening",
+      "why": "Hike to 4.00-4.25%, dots imply two more in 2027, January hike priced high. ECB, BoE and BoJ are all expected to hike next week, so tightening is going global, not just US. Barclays sees markets possibly near 'peak hawkishness', so the risk is now priced rather than new.",
+      "url": "https://uk.investing.com/news/stock-market-news/weekly-market-drivers-fed-hikes-and-ai-funding-doubts-drag-indexes-3-lower-93CH-5032915"
+    },
+    {
+      "title": "AI financing fear: equities fading, credit leg strengthening",
+      "why": "Chips rebounded Friday (SOX +4.24%) but neoclouds fell a second day (Iren -12.2%, CoreWeave -7.2%) and Blue Owl shelved a $20-25bn Stack APAC sale. The weak point has moved from semis to debt-funded builders.",
+      "url": "https://www.swissinfo.ch/eng/stocks-hit-by-ai-funding-fears-on-fed-hike-wagers:-markets-wrap/92516573"
+    },
+    {
+      "title": "Oil collapse on Iran de-escalation: strengthening",
+      "why": "Brent -6.0% to $84.77, second weekly loss above 5%, after a House war-powers vote. Disinflationary tailwind for the Fed debate, but energy stocks fell 4.3% in Europe and weighed on the STOXX 600.",
+      "url": "https://thecircuitry.to/article/wti-settles-at-7720-and-brent-at-8477-the-lowest-since-august-mxji6cbt"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Biggest surprise",
+      "bullets": [
+        "**In-line CPI (3.7% y/y, core 2.9%) coincided with the broadest selloff of 2026**: ~95% of S&P stocks fell Thursday. The data was not the catalyst; the financing chain was ([CEO Economy](https://ceoeconomy.com/article/nyse-market-close-2026-12-10)).",
+        "Versus the week's earlier calls: the Wednesday read that the Fed's hawkish dots were absorbed (S&P flat) was wrong within 24 hours; Thursday's 10y was flat and the damage came through equities, then yields fell Friday."
+      ]
+    },
+    {
+      "title": "Deal roundup",
+      "bullets": [
+        "**Samsung / Modexus Solutions, $14.5bn cash** ($267.35/share), data-centre cooling and HVAC platform, biggest Samsung deal ever. Advisers: J.P. Morgan and Skadden (Samsung); Barclays and Gibson Dunn (Modexus). Close mid-2027; needs CFIUS ([SEC exhibit](https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm)).",
+        "**Advent / Bain Capital approach for Melrose, £8.79bn ($11.44bn)**: potential bid, Melrose says it would likely recommend; advisers not reported ([Finimize](https://finimize.com/content/samsungs-145-billion-modexus-deal-leads-a-busy-ma-day)).",
+        "**Verizon, ~$6.5bn fiber acquisition** announced 7 Dec; sources name the target differently (Fidium vs Consolidated Communications), advisers not found ([MarketScreener](https://www.marketscreener.com/news/verizon-communications-inc-nyse-vz-entered-into-a-definitive-agreement-to-acquire-consolidated-co-ce7851d3dc80f521)).",
+        "**Nexans / ViaKable, $4.4bn**: accelerates US expansion; Nexans fell on price concerns; advisers not reported.",
+        "**Core & Main / Harrington Process Solutions (from Bain Capital), $2.05bn** at ~10.7x EBITDA, financed with $1.25bn new debt and $750m CD&R convertible preferred; advisers not named ([FBFK](https://www.fbfk.law/roundups/latest-in-corporate-securities-ma/corporate-transactions-roundup-december-7-2026/))."
+      ]
+    },
+    {
+      "title": "Next week",
+      "bullets": [
+        "**ECB and BoE decide Thu 17 Dec, BoJ Fri 18 Dec**; markets expect hikes from all three per FXStreet previews (single-source; I could not fetch the pages).",
+        "US PPI Tue 15 Dec; US retail sales and flash PMIs Wed 16 Dec (dates vary by source); UK retail sales Fri 18 Dec. Consensus figures not verified.",
+        "**The release that matters most: the ECB decision and press conference.** It tests whether the hawkish shift is global, with the euro at ~1.08 and the dollar near a 21-month high.",
+        "Watch USD/JPY ~161 around the BoJ for intervention risk. US government funding deadline was midnight Friday; outcome not verified."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "FT: no verified link retrieved",
+      "url": "https://www.fa-mag.com/news/stocks-hit-by-ai-funding-fears-on-fed-hike-wagers-89547.html",
+      "why": "ft.com is not accessible to search or fetch in this run, so no FT link is offered. Substitute: Bloomberg's markets wrap on AI funding fears and Fed-hike bets, the clearest account of the week's main transmission mechanism."
+    },
+    {
+      "type": "article",
+      "title": "Morning Bid: Don't fight the Fed (11 Dec)",
+      "url": "https://whtc.com/2026/12/11/morning-bid-dont-fight-the-fed/",
+      "why": "Reuters' read on positioning after the hike, useful as a framing for next week's central-bank run."
+    },
+    {
+      "type": "podcast",
+      "title": "Squawk Pod: A Fed hike, AI cybersecurity & your 401(k) (10 Dec)",
+      "url": "https://finance.biggo.com/podcast/f0e61cfdd9521297",
+      "why": "Covers the hike and the data-centre buildout angle; none of your named shows had a verifiable December episode in this run."
+    },
+    {
+      "type": "podcast",
+      "title": "The Exchange: Fed Decision Countdown",
+      "url": "https://podcasts.apple.com/ca/podcast/fed-decision-countdown-rate-hike-ai-security-and/id496189056?i=1000806627860",
+      "why": "Pre-decision primer on dot-plot risk and political pressure on Chair Warsh; useful context for how the week unfolded."
+    }
+  ],
+  "sources": [
+    {
+      "title": "MLQ: Friday US close",
+      "url": "https://mlq.ai/news/nasdaq-gains-11-as-chips-rebound-but-dow-and-sp-500-lose-3-on-week/"
+    },
+    {
+      "title": "Investinglive: Europe close",
+      "url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines/"
+    },
+    {
+      "title": "Squawk News: Asia close",
+      "url": "https://squawknews.com/news/1048027-asian-markets-close-lower-nikkei-225-3-76-hang-seng-1-15-shanghai-composite-0-16-kospi"
+    },
+    {
+      "title": "Longbridge: Hang Seng",
+      "url": "https://longbridge.com/en/news/308454620"
+    },
+    {
+      "title": "Eurasia Business News: 11 Dec",
+      "url": "https://eurasiabusinessnews.com/2026/12/11/stock-market-today-december-11-wall-street-rebounds-after-the-years-broadest-selloff-gold-at-3726/"
+    },
+    {
+      "title": "Bloomberg wrap via swissinfo",
+      "url": "https://www.swissinfo.ch/eng/stocks-hit-by-ai-funding-fears-on-fed-hike-wagers:-markets-wrap/92516573"
+    },
+    {
+      "title": "The Circuitry: oil settle",
+      "url": "https://thecircuitry.to/article/wti-settles-at-7720-and-brent-at-8477-the-lowest-since-august-mxji6cbt"
+    },
+    {
+      "title": "Gurutrade: dollar weekly",
+      "url": "https://www.gurutrade.com/news/dollar-set-for-7th-straight-weekly-rise-as-ai-trade-sours-1796984495.html"
+    },
+    {
+      "title": "Investing.com weekly drivers",
+      "url": "https://uk.investing.com/news/stock-market-news/weekly-market-drivers-fed-hikes-and-ai-funding-doubts-drag-indexes-3-lower-93CH-5032915"
+    },
+    {
+      "title": "CEO Economy: 10 Dec close",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+    },
+    {
+      "title": "SEC: Samsung/Modexus release",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm"
+    },
+    {
+      "title": "Finimize: M&A day",
+      "url": "https://finimize.com/content/samsungs-145-billion-modexus-deal-leads-a-busy-ma-day"
+    },
+    {
+      "title": "FBFK deal roundup",
+      "url": "https://www.fbfk.law/roundups/latest-in-corporate-securities-ma/corporate-transactions-roundup-december-7-2026/"
+    },
+    {
+      "title": "MarketScreener: Verizon",
+      "url": "https://www.marketscreener.com/news/verizon-communications-inc-nyse-vz-entered-into-a-definitive-agreement-to-acquire-consolidated-co-ce7851d3dc80f521"
+    },
+    {
+      "title": "Reuters Morning Bid via WHTC",
+      "url": "https://whtc.com/2026/12/11/morning-bid-dont-fight-the-fed/"
+    },
+    {
+      "title": "FXMAG copper note",
+      "url": "https://fxmag.com/stocks/kghm-polska-miedz-shares-fall-2-wig20-index-drowned-in-red-allegro-mbank-and-lpp-lose"
+    }
+  ],
+  "speech": "Good evening. It's Friday the eleventh of December, and this was a rough week. The S and P five hundred fell three point two percent to seven thousand and sixty-six, its second straight weekly loss, with the Nasdaq down two and a half percent and Japan's Nikkei down nearly four. The drivers were a Federal Reserve rate hike with signals of two more next year, and doubts over how the AI build-out gets financed, which crashed markets on Thursday. Friday brought a chip rebound, but the debt-funded data centre names fell again. The ten year Treasury yield ended near four point nine percent. The big move on Friday was oil: Brent fell six percent to about eighty-five dollars, its lowest since August, on Iran de-escalation hopes. In deals, Samsung agreed to buy Modexus Solutions for fourteen and a half billion dollars, advised by J.P. Morgan. Next week the European Central Bank and Bank of England decide on Thursday, with the Bank of Japan on Friday, and hikes are expected from all three."
+}

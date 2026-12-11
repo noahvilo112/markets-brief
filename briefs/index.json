@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-11-weekly",
+      "mode": "WEEKLY",
+      "generated_at": "2026-12-11T21:38:35Z",
+      "headline": "Fed hike + AI funding fears: S&P -3.2% on week, Brent -6% Fri"
+    },
+    {
       "id": "2026-12-11-morning",
       "mode": "MORNING",
       "generated_at": "2026-12-11T06:10:00Z",
