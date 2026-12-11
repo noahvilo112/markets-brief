@@ -1,0 +1,373 @@
+{
+  "id": "2026-12-11-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-11T06:10:00Z",
+  "headline": "Hawkish Fed + AI funding fears: S&P -2.9%, Asia rout",
+  "notification": "Fed signals 2 more 2027 hikes, AI financing doubts: S&P 500 -2.91% to 7,047, Dow -1,587pts. Nikkei ~-3%, Kospi -4%+ early Friday.",
+  "lead": {
+    "title": "Thursday was a 2.9% S&P drop on a hawkish Fed and AI financing doubts; Asia is following",
+    "body": "The S&P 500 closed at 7,046.57 (**-2.91%**), Nasdaq **-3.03%**, Dow **-1,587pts**; semis index -4.69%. Trigger: the Fed's 25bp hike to 4.00-4.25% on Wednesday with dots pointing to **two more hikes in 2027**, a core CPI print (2.9% y/y) that matched consensus but confirmed stickiness, and CNBC-reported doubts over AI data-centre financing (Nscale pause on an Anthropic-linked site). Notably the 2y finished flat at 4.78%: **the move was equities repricing, not rates**. Early Friday: S&P futures -0.35%, Nasdaq-100 futures -0.73%; Nikkei roughly -3%, Kospi down 4%+ with a sidecar, TAIEX -5%. No clean Europe signal yet; expect a lower open."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "Nikkei 225 (intraday)",
+      "short": "Nikkei",
+      "level": 57890,
+      "change_pct": -3.22,
+      "change_text": "Intraday, not a close",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec early session",
+      "source_url": "https://www.fxstreet.com/news/asian-stocks-fall-as-mounting-concerns-over-technology-sector-drag-down-regional-sentiment-202612110402"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng (intraday)",
+      "short": "Hang Seng",
+      "level": 22162.98,
+      "change_pct": -1.2,
+      "change_text": "Intraday, not a close",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec early session",
+      "source_url": "https://www.fxstreet.com/news/asian-stocks-fall-as-mounting-concerns-over-technology-sector-drag-down-regional-sentiment-202612110402"
+    },
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7046.57,
+      "change_pct": -2.91,
+      "change_text": "Wk -3.4%",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "10 Dec close",
+      "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 23334.34,
+      "change_pct": -3.03,
+      "change_text": "Wk -3.5%",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "10 Dec close",
+      "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 25598.44,
+      "change_pct": -1.4,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "10 Dec close",
+      "source_url": "https://qncnews.com/2026/12/10/european-stocks-slide-as-stoxx-600-falls-1-3-per-cent-after-fed-rate-rise/"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8260.81,
+      "change_pct": -1.4,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "10 Dec close",
+      "source_url": "https://qncnews.com/2026/12/10/european-stocks-slide-as-stoxx-600-falls-1-3-per-cent-after-fed-rate-rise/"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10877.32,
+      "change_pct": -0.9,
+      "change_text": "Off record close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "10 Dec close",
+      "source_url": "https://qncnews.com/2026/12/10/european-stocks-slide-as-stoxx-600-falls-1-3-per-cent-after-fed-rate-rise/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.78,
+      "change_pct": null,
+      "change_text": "unch",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "10 Dec close",
+      "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 4.93,
+      "change_pct": null,
+      "change_text": "+1bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "10 Dec close",
+      "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0843,
+      "change_pct": -0.43,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "10 Dec, intraday",
+      "source_url": "https://fxstreet.com/news/euro-slides-as-us-cpi-meets-expectations-fed-outlook-remains-hawkish-202612101400"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Below 1.30; level not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 161.53,
+      "change_pct": null,
+      "change_text": "Near highest since July",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec early",
+      "source_url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 88.32,
+      "change_pct": -2.06,
+      "change_text": "Iran de-escalation hopes",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "10 Dec",
+      "source_url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold (spot)",
+      "short": "Gold",
+      "level": 3771.6,
+      "change_pct": -1.57,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "10 Dec 08:50 ET",
+      "source_url": "https://kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 48740.38,
+      "change_pct": null,
+      "change_text": "Stale: 9 Dec; sources conflict",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "9 Dec 07:30 ET",
+      "source_url": "https://fortune.com/article/price-of-bitcoin-12-09-2026/"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Fed hikes, dots show two more in 2027; ~80% priced for January",
+      "why": "CME FedWatch has ~80% odds of a January hike. Hikes are no longer a one-off; duration and long-duration equity multiples reprice.",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "image": "https://image.cnbcfm.com/api/v1/image/108568182-17969098261796909822-50155077330-1080pnbcnews.jpg?v=1796909825&w=750&h=422&vtcrop=y"
+    },
+    {
+      "title": "AI financing doubts hit chips: SOX -4.69%, Nvidia -5%, Applied Materials -8.9%",
+      "why": "The marginal buyer of AI capex is credit-dependent; a higher-for-longer rate path raises the cost of the neocloud/data-centre financing stack.",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Brent -2.1% to $88.32 on Iran de-escalation hopes",
+      "why": "Energy is the disinflation driver (CPI energy -4.6% m/m). Further oil declines would ease the Fed's job; a non-binding House resolution is a thin reed.",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "**Asia (early session, not closes):** Nikkei ~-3.2% near 57,890; Hang Seng ~-1.2% to 22,163 (third straight decline); Kospi -4% to -5% with a sell-side sidecar; Shanghai ~-1% ([FXStreet](https://www.fxstreet.com/news/asian-stocks-fall-as-mounting-concerns-over-technology-sector-drag-down-regional-sentiment-202612110402)).",
+        "**Futures (CNBC):** S&P -0.35%, Nasdaq-100 -0.73%, Dow -117pts. USD/JPY at 161.53; EUR/USD ~1.0843 after -0.43% Thursday.",
+        "**Europe Thursday:** STOXX 600 647.87 (-1.2%); DAX -1.4%, CAC -1.4%, FTSE 100 -0.9% off Wednesday's record; tech and chemicals weakest, ASML hit by a US chip-equipment export bill ([QNC](https://qncnews.com/2026/12/10/european-stocks-slide-as-stoxx-600-falls-1-3-per-cent-after-fed-rate-rise/))."
+      ]
+    },
+    {
+      "title": "Calendar",
+      "bullets": [
+        "**UK GDP** 07:00 GMT, confirmed on calendar sites; I could not verify consensus.",
+        "US PPI and other consensus figures: not verified in this run.",
+        "ECB and BoE both decide **17 Dec**; one source says money markets fully price a 25bp ECB hike (single-source, treat with caution).",
+        "Democrats take control of Congress on 3 Jan, with ending the Iran war a stated priority."
+      ]
+    },
+    {
+      "title": "Underpriced",
+      "bullets": [
+        "**Credit transmission of AI capex.** The 2y was flat at 4.78% and the 10y +1bp while equities fell ~3%: rates did not reprice, so the shock is about growth-asset financing. If the Fed delivers January plus 2027 hikes, the funding gap for debt-financed data-centre builds widens; watch HY and private-credit spreads, which I could not verify today."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Pitch:** AI infrastructure financing under a hiking Fed. Take: capex has been funded by debt and vendor backstops, so a 4.00-4.25% policy rate with two more hikes in the dots raises the hurdle rate for neocloud projects precisely as concentrated customer contracts get tested. The equity drawdown (S&P now 9.9% below its high) is the first-order effect; counterparty and financing risk is the second.",
+        "**Likely follow-up:** 'How would you structure financing for a data-centre developer with two anchor customers, and what covenants would you want?'"
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "FT link not verified",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "why": "No verified ft.com article could be retrieved this run (ft.com blocked search); substitute: CNBC's CPI breakdown, with shelter at 3.7% and core at 2.9%."
+    },
+    {
+      "type": "podcast",
+      "title": "Odd Lots: The Perfect Storm That Clobbered Hedge Funds (11 Nov, not new)",
+      "url": "https://www.bloomberg.com/news/audio/2026-11-11/odd-lots-the-perfect-storm-that-clobbered-hedge-funds-podcast",
+      "why": "No December episode found; this one covers the weakening AI trade and macro backdrop, relevant to the current de-risking."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CEO Economy: NYSE close 10 Dec",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+    },
+    {
+      "title": "CNBC live updates 10 Dec",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "CNBC November CPI",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+    },
+    {
+      "title": "QNC News: Europe close",
+      "url": "https://qncnews.com/2026/12/10/european-stocks-slide-as-stoxx-600-falls-1-3-per-cent-after-fed-rate-rise/"
+    },
+    {
+      "title": "FXStreet: Asian stocks",
+      "url": "https://www.fxstreet.com/news/asian-stocks-fall-as-mounting-concerns-over-technology-sector-drag-down-regional-sentiment-202612110402"
+    },
+    {
+      "title": "Kitco AM report",
+      "url": "https://kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
+    },
+    {
+      "title": "Fortune: Bitcoin 9 Dec",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-09-2026/"
+    },
+    {
+      "title": "FXStreet: euro and CPI",
+      "url": "https://fxstreet.com/news/euro-slides-as-us-cpi-meets-expectations-fed-outlook-remains-hawkish-202612101400"
+    }
+  ],
+  "speech": "Good morning. It's Friday the eleventh of December. Wall Street had its worst day in a while on Thursday. The S and P five hundred fell two point nine percent to seven thousand and forty-seven, the Nasdaq dropped three percent, and the Dow lost almost sixteen hundred points. Three things collided: the Fed's quarter point hike on Wednesday with projections for two more next year, a November core inflation print that matched forecasts but showed prices still sticky, and fresh doubts over how AI data centres get financed. Chip stocks took the brunt, with the semiconductor index down nearly five percent. Notably, Treasury yields barely moved, so this was equities repricing rather than a rates shock. Asia is following lower this morning, with the Nikkei down around three percent and Korea's Kospi down more than four percent in early trade. US futures point to a further small decline. Brent fell two percent to about eighty-eight dollars. UK GDP is out at seven GMT. Spirits and luxury names showed no verified news this morning."
+}

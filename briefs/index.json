@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-11-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-11T06:10:00Z",
+      "headline": "Hawkish Fed + AI funding fears: S&P -2.9%, Asia rout"
+    },
+    {
       "id": "2026-12-10-evening",
       "mode": "EVENING",
       "generated_at": "2026-12-10T21:50:00Z",
