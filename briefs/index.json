@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-14-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-14T21:55:00Z",
+      "headline": "Early bounce fades: S&P -1.2%, banks lead; Oracle +3% after hours"
+    },
+    {
       "id": "2026-12-14-morning",
       "mode": "MORNING",
       "generated_at": "2026-12-14T06:15:00Z",

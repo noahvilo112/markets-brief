@@ -1,0 +1,364 @@
+{
+  "id": "2026-12-14-evening",
+  "mode": "EVENING",
+  "generated_at": "2026-12-14T21:55:00Z",
+  "headline": "Early bounce fades: S&P -1.2%, banks lead; Oracle +3% after hours",
+  "notification": "S&P 500 -1.2% to 6,984.58 as an early rally reversed; banks led. Oracle +2.8% after hours despite -$24.4bn FCF.",
+  "lead": {
+    "title": "The relief rally failed: S&P -1.2% to 6,984.58 after being up almost 1% early",
+    "body": "Nasdaq fell **1.2%** to 23,308.75 and the Dow **1.0%** to 48,499.55 ([AP](https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-14-2026)). Banks were the main drag (JPMorgan down ~2-3%, ~19% below its August record) on worries that the Fed's hiking path slows the economy; AI-capex jitters persisted. Europe was flat to mixed (DAX +0.17%, FTSE -0.31%) with miners about -2.5%. **Oracle** beat and the stock is +2.8% after hours, but free cash flow was **-$24.4bn** and RPO fell to $638bn from $664bn: the funding question is not closed."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 6984.58,
+      "change_pct": -1.2,
+      "change_text": "YTD +2%",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-14-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 23308.75,
+      "change_pct": -1.2,
+      "change_text": "YTD +0.3%",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-14-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": 0.0,
+      "change_text": "Level not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://squawknews.com/news/1057893-european-markets-close-mixed-euro-stoxx-50-unchanged-dax-0-17-cac-40-0-17-ftse-100-0-3"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": null,
+      "change_pct": 0.17,
+      "change_text": "Level not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://squawknews.com/news/1057893-european-markets-close-mixed-euro-stoxx-50-unchanged-dax-0-17-cac-40-0-17-ftse-100-0-3"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": null,
+      "change_pct": -0.17,
+      "change_text": "Level not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://squawknews.com/news/1057893-european-markets-close-mixed-euro-stoxx-50-unchanged-dax-0-17-cac-40-0-17-ftse-100-0-3"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": null,
+      "change_pct": -0.31,
+      "change_text": "Level not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://squawknews.com/news/1057893-european-markets-close-mixed-euro-stoxx-50-unchanged-dax-0-17-cac-40-0-17-ftse-100-0-3"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": null,
+      "change_pct": 1.9,
+      "change_text": "Level not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec Asia close",
+      "source_url": "https://squawknews.com/news/1055837-asian-markets-close-nikkei-1-9-hang-seng-0-5-shanghai-0-1-kospi-1-3"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 22332.37,
+      "change_pct": 0.47,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-47-prozent-higher-as-policy-support-lifts-stocks/70671966"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Close not verified; 4.721% at 04:27 ET, sources conflict",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "14 Dec",
+      "source_url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Close not verified; 4.849% at 04:27 ET vs ~4.90% later",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "14 Dec",
+      "source_url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "14 Dec"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Sources conflict (5.02-5.04%)",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "14 Dec"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0754,
+      "change_pct": -0.61,
+      "change_text": "ECB fix 15:00 UTC",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec 15:00 UTC",
+      "source_url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-14"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.285,
+      "change_pct": null,
+      "change_text": "Approx, ~20-month low",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec evening",
+      "source_url": "https://finscans.com/news/2026/12/14/us-dollar-hits-cycle-tops-near-10600-as-markets-price-in"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 161.87,
+      "change_pct": 0.41,
+      "change_text": "ECB fix 15:00 UTC",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec 15:00 UTC",
+      "source_url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-14"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Mon settle not verified; Fri $84.77, ~$85.2 Mon intraday",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "14 Dec",
+      "source_url": "https://thelibraryestate.com/futures-options-market-report-fridays-oil-settlements-at-the-lowest-since-august-stand-ahead-of-todays-reopen-dec-13-2026/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Sources conflict; Fri COMEX settle $3,720.60",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "14 Dec",
+      "source_url": "https://thelibraryestate.com/futures-options-market-report-fridays-oil-settlements-at-the-lowest-since-august-stand-ahead-of-todays-reopen-dec-13-2026/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper (COMEX)",
+      "short": "Copper",
+      "level": 5.32,
+      "change_pct": -2.68,
+      "change_text": "$/lb",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "14 Dec 15:06 ET",
+      "source_url": "https://thelibraryestate.com/futures-options-market-report-fridays-oil-settlements-at-the-lowest-since-august-stand-ahead-of-todays-reopen-dec-13-2026/"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 46515,
+      "change_pct": -2.93,
+      "change_text": "24h",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "14 Dec 21:00 UTC",
+      "source_url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-14"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Rally reversal: banks and AI capex",
+      "why": "Morning futures pointed to +0.5%; the S&P erased a near-1% gain to close -1.2%. Banks were the heaviest drag as the Fed's 4.00-4.25% hike and further 2027 hikes (about 83% odds of January per CME FedWatch) feed growth fears.",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-14-2026"
+    },
+    {
+      "title": "Oracle: beat, but cash burn is the story",
+      "why": "Adj. EPS $2.04 vs $1.89 expected, revenue about $22.09bn, cloud +80%. Capex $30.8bn and FCF -$24.4bn (vs about -$14.5bn expected) keep the debt-funded build-out in focus; options had priced about 11%, the after-hours move is only about 3%.",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+    },
+    {
+      "title": "Treasuries: bid early, then faded",
+      "why": "CNBC had yields lower at 04:27 ET (10y 4.849%, 2y 4.721%) on safe-haven flows; later sources put the 10y near 4.90%. A verified close was not available, so the yield moves are not stated.",
+      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Versus the morning call",
+      "bullets": [
+        "**Wrong:** the morning brief framed Asia's bounce and S&P futures (+0.5%) as a relief tape with Oracle the test. The bounce failed in the US cash session; S&P closed -1.2%.",
+        "**Right:** Oracle was the key event and financing the focus; the Gulf-driven oil bounce did not hold (Brent about $85.2 intraday vs $85.72 this morning, Monday settle not verified).",
+        "**Right:** hawkish central-bank backdrop; banks and rate-sensitive names led the downside."
+      ]
+    },
+    {
+      "title": "Deals and corporate news",
+      "bullets": [
+        "**Oracle (FQ2):** guided FQ3 adj. EPS $2.03-2.11, FY27 revenue above $90bn; shares $101.37 after hours, +2.81% ([Benzinga](https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80)).",
+        "No verified M&A, IPO or leveraged finance announcements dated 14 Dec found this run, so none are listed."
+      ]
+    },
+    {
+      "title": "Watch tomorrow",
+      "bullets": [
+        "Oracle follow-through at the open; Accenture and Micron later this week.",
+        "US November PPI (13:30 GMT; consensus -0.2% m/m after +0.3% in October per CNBC) and UK jobs data.",
+        "Thu: BoE and ECB decisions (hikes expected); Fri: BoJ. USD/JPY at about 161.9 raises intervention risk."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "podcast",
+      "title": "Unhedged Live: Lessons from 2026 (10 Dec, 31 min)",
+      "url": "https://shows.acast.com/unhedged/episodes/unhedged-live-lessons-from-2026",
+      "why": "Year-in-review on the AI and rates themes driving this tape; the latest Unhedged episode I could verify. No verified FT article link found this run."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AP US close (WTOP)",
+      "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-14-2026"
+    },
+    {
+      "title": "Euro close (SquawkNews)",
+      "url": "https://squawknews.com/news/1057893-european-markets-close-mixed-euro-stoxx-50-unchanged-dax-0-17-cac-40-0-17-ftse-100-0-3"
+    },
+    {
+      "title": "CNBC Treasury yields",
+      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html"
+    },
+    {
+      "title": "MarketAlleys closing tape",
+      "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-14"
+    },
+    {
+      "title": "FinScans FX",
+      "url": "https://finscans.com/news/2026/12/14/us-dollar-hits-cycle-tops-near-10600-as-markets-price-in"
+    },
+    {
+      "title": "Hang Seng close",
+      "url": "https://ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-47-prozent-higher-as-policy-support-lifts-stocks/70671966"
+    },
+    {
+      "title": "Asia close (SquawkNews)",
+      "url": "https://squawknews.com/news/1055837-asian-markets-close-nikkei-1-9-hang-seng-0-5-shanghai-0-1-kospi-1-3"
+    },
+    {
+      "title": "Futures report, Fri oil/gold",
+      "url": "https://thelibraryestate.com/futures-options-market-report-fridays-oil-settlements-at-the-lowest-since-august-stand-ahead-of-todays-reopen-dec-13-2026/"
+    },
+    {
+      "title": "Benzinga Oracle",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+    },
+    {
+      "title": "Unhedged feed",
+      "url": "https://shows.acast.com/unhedged/episodes/unhedged-live-lessons-from-2026"
+    }
+  ],
+  "speech": "Good evening. The relief rally failed on Wall Street. The S&P 500 fell one point two percent to six thousand nine hundred and eighty-five, after being up almost one percent early. The Nasdaq lost one point two percent and the Dow one percent, with banks the heaviest drag on worries that the Fed's hiking path will slow the economy. That contradicts this morning's call for a futures-led bounce. Europe was mixed: the DAX rose zero point one seven percent, the FTSE fell zero point three one, and miners dropped about two and a half percent. After the close, Oracle beat estimates, with cloud revenue up eighty percent, and shares rose about three percent after hours. But free cash flow was negative twenty-four point four billion dollars, so the financing question remains open. Tomorrow brings US producer prices, then the Bank of England and ECB on Thursday and the Bank of Japan on Friday. I could not verify Treasury closes or a Financial Times link tonight."
+}
