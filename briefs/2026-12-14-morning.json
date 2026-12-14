@@ -1,0 +1,388 @@
+{
+  "id": "2026-12-14-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-14T06:15:00Z",
+  "headline": "Oracle tonight, three CB hikes Thu; Brent up on Gulf strikes",
+  "notification": "Nikkei ~+2%, S&P futures ~+0.5% after last week's -3.2%. Oracle reports after close; ECB/BoE/BoJ expected to hike Thu-Fri. Brent $85.72.",
+  "lead": {
+    "title": "Relief bid in Asia, but today's test is Oracle after the close and a Gulf flare-up",
+    "body": "Asia is rebounding from last week's AI-financing and Fed-hike rout: Nikkei **~+2%** (BoJ Tankan large-manufacturer index +27), Kospi **~+1.8%**, Hang Seng **~+0.2%**, S&P futures **~+0.6%** (S&P closed Friday at 7,066.17, **-3.16% on the week**). The rebound rests on tech, not on any fix to the funding worry: Nscale's halt on an Anthropic-linked site is unresolved, and **Oracle reports after the US close** with financing the focus. Separately, Brent is **+1.1% to $85.72** after a tanker was reported struck off Oman and the IRGC claimed strikes on a Kuwait base (unconfirmed), reversing part of Friday's oil slump. Europe closed Friday lower (DAX -1.13%, Euro Stoxx 50 -0.74%); European futures could not be verified this morning."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "Nikkei 225 (intraday)",
+      "short": "Nikkei",
+      "level": 58760,
+      "change_pct": 2.0,
+      "change_text": "Intraday, ~approx, not a close",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec Asia session",
+      "source_url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-prop-firm-costs-could-jump-116-fold"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng (intraday)",
+      "short": "Hang Seng",
+      "level": null,
+      "change_pct": 0.2,
+      "change_text": "Intraday; level not verified",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec Asia session",
+      "source_url": "https://cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+    },
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7066.17,
+      "change_pct": 0.28,
+      "change_text": "Wk -3.2%; futures ~+0.5% Mon",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 23587.96,
+      "change_pct": 1.09,
+      "change_text": "Wk -2.5%",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": 6075.43,
+      "change_pct": -0.74,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://edgeconsultancykw.com/europe-market-wrap-11-december-2026/"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 25315.6,
+      "change_pct": -1.13,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://edgeconsultancykw.com/europe-market-wrap-11-december-2026/"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8230.29,
+      "change_pct": -0.37,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://edgeconsultancykw.com/europe-market-wrap-11-december-2026/"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10790.92,
+      "change_pct": -0.79,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://edgeconsultancykw.com/europe-market-wrap-11-december-2026/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.74,
+      "change_pct": null,
+      "change_text": "-4bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "11 Dec close",
+      "source_url": "https://ceoeconomy.com/article/markets-wrap-2026-12-11"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 4.88,
+      "change_pct": null,
+      "change_text": "-5bp; ~4.91% Mon Asia",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "11 Dec close",
+      "source_url": "https://ceoeconomy.com/article/markets-wrap-2026-12-11"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.12,
+      "change_pct": null,
+      "change_text": "-2bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "11 Dec close",
+      "source_url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": 5.03,
+      "change_pct": null,
+      "change_text": "-8bp (sources vary)",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "11 Dec close",
+      "source_url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0791,
+      "change_pct": -0.93,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://ceoeconomy.com/article/markets-wrap-2026-12-11"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2908,
+      "change_pct": 0.08,
+      "change_text": "Low 1.2897, lowest since Apr 2024",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://tradingeconomics.com/united-kingdom/currency"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 161.37,
+      "change_pct": 0.17,
+      "change_text": "~161.40 Mon Asia, BoJ Fri",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec close",
+      "source_url": "https://ceoeconomy.com/article/markets-wrap-2026-12-11"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": 0.83505,
+      "change_pct": null,
+      "change_text": "ECB reference rate",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "11 Dec ECB fix",
+      "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent (intraday)",
+      "short": "Brent",
+      "level": 85.72,
+      "change_pct": 1.11,
+      "change_text": "Tanker incident off Oman",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "14 Dec 05:46 UTC",
+      "source_url": "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold (spot)",
+      "short": "Gold",
+      "level": 3705,
+      "change_pct": -0.67,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "14 Dec 05:46 UTC",
+      "source_url": "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper (LME)",
+      "short": "Copper",
+      "level": 11873,
+      "change_pct": -1.7,
+      "change_text": "$/tonne, Fri",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "11 Dec",
+      "source_url": "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 47332,
+      "change_pct": -1.14,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "14 Dec 05:46 UTC",
+      "source_url": "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Oracle after the close: the AI-financing test",
+      "why": "Oracle is the first big print since the Nscale halt and the Fed's signalled further 2027 hikes. Morningstar flags a low cash balance and reliance on vendor financing for the build-out (company says it needs about $20bn, half debt, half equity). A capex/financing surprise either way sets the tone for semis and credit this week.",
+      "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
+    },
+    {
+      "title": "Three central banks, one week: ECB, BoE, BoJ expected to hike",
+      "why": "Newsquawk's week-ahead has ECB and BoE decisions Thursday and BoJ Friday, with quarter-point hikes broadly expected (BoE the closest call). UK CPI on Wednesday is the swing input for the BoE after October GDP came in flat; sterling sits near its lowest since April 2024. US PPI Tuesday and retail sales Wednesday come first.",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+    },
+    {
+      "title": "Oil whipsaw: Friday's slump meets Gulf headlines",
+      "why": "Energy was the worst Stoxx 600 sector Friday (oil and gas -4.34%) as crude fell to its lowest since August on growth fears. Monday's Brent bounce is on unconfirmed IRGC claims and a tanker incident off Oman; it matters for European energy names and for the inflation leg of the hike narrative.",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-prop-firm-costs-could-jump-116-fold"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "**Asia:** Nikkei ~+2% to ~58,760, Topix ~+1.2%, Kospi ~+1.8%, Kosdaq ~+3.7%, Hang Seng ~+0.2%, Shanghai flat. SoftBank, Lasertec, Advantest led; SK Hynix ~+4% ([investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-prop-firm-costs-could-jump-116-fold), [CNBC](https://cnbc.com/2026/12/13/stock-market-today-live-updates.html)).",
+        "**US futures:** S&P ~+0.5-0.6%, Nasdaq-100 ~+0.4%; Friday: S&P +0.28%, Nasdaq +1.09%, Dow -0.31%, Nvidia down 8%+ on the week. Index futures rolled to March today.",
+        "**Rates:** UST 10y ~4.90% in Asia (Fri close 4.88%, 2y 4.74%). JGB 10y ~2.57%, +2bp. Bund 10y 3.12% and gilt 5.03% are Friday figures.",
+        "**FX:** USD/JPY ~161.40 with BoJ due Friday (Fed-hawk dollar, intervention risk). EUR/USD 1.0791 Friday, GBP/USD 1.2908.",
+        "**Other:** Gold -0.67% to $3,705, BTC ~$47.3k (-1.1%), iron ore -1.1% ([ABC live](https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624))."
+      ]
+    },
+    {
+      "title": "Calendar (times as given by sources; verify)",
+      "bullets": [
+        "**Mon:** Canada CPI. Oracle FQ2 results after the US close.",
+        "**Tue 13:30 GMT:** US November PPI. UK jobs data.",
+        "**Wed:** UK CPI (one source cites 3.9%), flash PMIs, US retail sales (consensus flat m/m vs +0.2% prior).",
+        "**Thu:** BoE (12:00 GMT, 4.25% priced vs 4.00%) and ECB (13:15 GMT, deposit 2.75% priced vs 2.50%). Micron earnings. **Fri:** BoJ (to 1.5% expected). G20 leaders' summit in Florida next week; Trump-Xi meeting expected there.",
+        "No Fed speakers or other major pre-market earnings verified for today."
+      ]
+    },
+    {
+      "title": "Underpriced / overlooked",
+      "bullets": [
+        "**The oil bounce may be too small for the headline.** Friday's slump priced demand fear (AI-bust, global slowdown), while Monday's Gulf reports are a supply risk the market has only nudged (Brent +1.1%). My reasoning: if the IRGC claims are even partly confirmed, energy shorts built on Friday's growth narrative get squeezed, and a higher oil leg feeds the inflation story the Fed and ECB are already hiking against. The IRGC claims are unconfirmed, so this is a risk to monitor, not a call."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Pitch: AI capex meets a hiking cycle.** The Fed has signalled further 2027 hikes just as AI data-centre financing (Nscale's halt; Oracle's vendor-financed build-out) is tested, so the marginal cost of capital for opaque, debt-funded capex is rising while the equity market had treated it as rate-immune. Oracle's balance sheet is the cleanest read-across.",
+        "**Likely follow-up:** \"How would this show up in credit markets first, and what would you watch: spreads on data-centre ABS/private credit, or Oracle's CDS?\""
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Diageo",
+      "note": "RBC cut to sector perform (TP 2,100p) while BNP Paribas Exane upgraded to Outperform (TP 2,330p) on 9 Dec; Bob Kunze-Concewitz (ex-Campari CEO) joins the board from 1 Feb 2027. No verified Pernod, Rémy, Campari or LVMH news or move.",
+      "change_text": "DEO ADR wk -3.26% to $101.62"
+    }
+  ],
+  "reading": [],
+  "sources": [
+    {
+      "title": "CNBC live updates, 13 Dec",
+      "url": "https://cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "investingLive Asia-Pacific, 14 Dec",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-prop-firm-costs-could-jump-116-fold"
+    },
+    {
+      "title": "ABC markets live, 14 Dec",
+      "url": "https://abc.net.au/news/2026-12-14/asx-markets-business-live-news/107494624"
+    },
+    {
+      "title": "CEO Economy markets wrap, 11 Dec",
+      "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-11"
+    },
+    {
+      "title": "CEO Economy S&P close, 11 Dec",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-11"
+    },
+    {
+      "title": "Europe market wrap, 11 Dec",
+      "url": "https://edgeconsultancykw.com/europe-market-wrap-11-december-2026/"
+    },
+    {
+      "title": "Newsquawk week in focus",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+    },
+    {
+      "title": "Morningstar: Oracle earnings",
+      "url": "https://www.morningstar.com/stocks/what-watch-oracle-earnings-amid-ai-financing-worries"
+    },
+    {
+      "title": "Trading Economics: Germany 10Y",
+      "url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "title": "Trading Economics: UK 10Y",
+      "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+    },
+    {
+      "title": "Trading Economics: GBP",
+      "url": "https://tradingeconomics.com/united-kingdom/currency"
+    },
+    {
+      "title": "ECB reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "title": "Eurasia Business News, 11 Dec close",
+      "url": "https://eurasiabusinessnews.com/2026/12/12/stock-market-at-close-december-11-2026-nasdaq-rebounds-1-1-but-wall-street-ends-a-rough-week/"
+    }
+  ],
+  "speech": "Good morning. Here's your Monday markets brief. Asia is rebounding from last week's rout. The Nikkei is up about two percent, helped by a record Tankan survey, and S&P futures are up about half a percent after the index lost three point two percent last week. The bounce is tech-led and doesn't resolve the funding worry, so Oracle's results after the US close are the day's real test. Separately, Brent is up about one percent to roughly eighty-six dollars after reports of a tanker incident off Oman and unconfirmed Iranian claims of strikes in Kuwait. Later this week, the ECB and Bank of England are expected to raise rates on Thursday, with the Bank of Japan following Friday. US producer prices come Tuesday, and UK inflation and US retail sales on Wednesday. I couldn't verify European futures this morning, and no verified Financial Times or podcast links this morning, so the reading list is empty."
+}

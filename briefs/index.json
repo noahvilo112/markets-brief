@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-14-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-14T06:15:00Z",
+      "headline": "Oracle tonight, three CB hikes Thu; Brent up on Gulf strikes"
+    },
+    {
       "id": "2026-12-11-weekly",
       "mode": "WEEKLY",
       "generated_at": "2026-12-11T21:38:35Z",
