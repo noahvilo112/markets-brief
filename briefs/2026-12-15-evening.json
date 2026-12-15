@@ -1,0 +1,363 @@
+{
+  "id": "2026-12-15-evening",
+  "mode": "EVENING",
+  "generated_at": "2026-12-15T21:55:00Z",
+  "headline": "Hot core PPI + Nvidia low: S&P -1.3%, banks 12th down day",
+  "notification": "S&P 500 -1.30% to 6,893, Nasdaq -0.87%; hot core PPI (+0.4%) lifts Jan Fed hike odds to ~78%. Gold +1.3%, Brent $83.17.",
+  "lead": {
+    "title": "Hot core PPI killed the Oracle bounce; S&P -1.3% as hike odds hit ~78%",
+    "body": "Futures opened higher on Oracle (+~10%), but November core PPI came in at **+0.4% m/m vs 0.2% expected** (driven by AI hardware prices), NY Fed's Williams flagged 'some further tightening' next year, and the bid faded into the close. S&P 500 **-1.30% to 6,893**, Dow -1.62% to 47,714 (fifth straight down day), Nasdaq -0.87%; all 11 sectors finished lower and US banks fell for a 12th session. January hike odds are ~78-80%. Europe closed sharply lower (STOXX 600 -1.16%, banks -2.5%, FTSE 100 -1.42%) with Nvidia's halt of China chip shipments hitting tech. Gold rose 1.3% to $3,738 as yields eased and the dollar softened; Brent fell 1.9% to $83.17 on demand worries."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 6893,
+      "change_pct": -1.3,
+      "change_text": "Closing recap; SPY -1.27%",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec close",
+      "source_url": "https://investrade.com/market-review-december-15-2026/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 23106,
+      "change_pct": -0.87,
+      "change_text": "QQQ -0.83%",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec close",
+      "source_url": "https://investrade.com/market-review-december-15-2026/"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec",
+      "source_url": "https://longbridge.com/en/news/308834297"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 25141,
+      "change_pct": -0.85,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec close",
+      "source_url": "https://longbridge.com/en/news/308834297"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8124,
+      "change_pct": -1.12,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec close",
+      "source_url": "https://longbridge.com/en/news/308834297"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10604,
+      "change_pct": -1.42,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec close",
+      "source_url": "https://longbridge.com/en/news/308834297"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 58198.21,
+      "change_pct": -0.8,
+      "change_text": "Snapshot ~14:30 GMT",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec ~14:30 GMT",
+      "source_url": "https://www.france24.com/en/live-news/20261215-asian-stocks-track-wall-st-losses-on-persistent-ai-worries"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 22126.36,
+      "change_pct": -0.9,
+      "change_text": "Snapshot ~14:30 GMT",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec ~14:30 GMT",
+      "source_url": "https://www.france24.com/en/live-news/20261215-asian-stocks-track-wall-st-losses-on-persistent-ai-worries"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified (4.67-4.74% range across sources)",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "15 Dec",
+      "source_url": "https://www.fxempire.com/forecasts/article/gold-and-silver-ease-as-hotter-core-ppi-pushes-treasury-yields-higher-1652502"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 4.839,
+      "change_pct": null,
+      "change_text": "~-1bp vs 4.851% Mon close",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "15 Dec close",
+      "source_url": "https://investrade.com/market-review-december-15-2026/"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.098,
+      "change_pct": null,
+      "change_text": "~+1bp intraday",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "15 Dec intraday",
+      "source_url": "https://www.cnbc.com/markets/bonds/"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified (4.98-5.02% across sources); fell after soft jobs data",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "15 Dec",
+      "source_url": "https://www.fxstreet.com/analysis/soft-uk-jobs-data-pares-boe-hike-odds-202612151103"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0733,
+      "change_pct": -0.2,
+      "change_text": "ECB fix; another source 1.0776",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec 15:00 UTC",
+      "source_url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-15"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified; GBP weaker after UK jobs",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec",
+      "source_url": "https://stocknow.ai/en/breaking-news/uykozktwryn0a1tfllu5ajia/newsquawk-european-market-wrap-15th-december-2026"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 162.04,
+      "change_pct": 0.11,
+      "change_text": "ECB fix; another source 161.77",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec 15:00 UTC",
+      "source_url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-15"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec",
+      "source_url": "https://stocknow.ai/en/breaking-news/uykozktwryn0a1tfllu5ajia/newsquawk-european-market-wrap-15th-december-2026"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 83.17,
+      "change_pct": -1.9,
+      "change_text": "Feb futures",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "15 Dec close",
+      "source_url": "https://investrade.com/market-review-december-15-2026/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": 3738.1,
+      "change_pct": 1.31,
+      "change_text": "Feb COMEX",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "15 Dec close",
+      "source_url": "https://investrade.com/market-review-december-15-2026/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper (LME 3M)",
+      "short": "Copper",
+      "level": 11477.88,
+      "change_pct": null,
+      "change_text": "$/t, fresh 52-week low (intraday)",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "15 Dec intraday",
+      "source_url": "https://stocknow.ai/en/breaking-news/uykozktwryn0a1tfllu5ajia/newsquawk-european-market-wrap-15th-december-2026"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 45358,
+      "change_pct": -2.51,
+      "change_text": "24h",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "15 Dec 21:00 UTC",
+      "source_url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-15"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Core PPI +0.4% vs 0.2%: hike fears override Oracle",
+      "why": "Headline PPI -0.1% matched the morning's consensus, but core doubled the estimate and Williams backed more tightening. JPMorgan and Jefferies cut 2027 S&P targets; only ~22% of S&P stocks were up at midday.",
+      "url": "https://investrade.com/market-review-december-15-2026/"
+    },
+    {
+      "title": "Banks and tech lead Europe lower: STOXX 600 -1.16%",
+      "why": "Banks -2.5% and tech -1% after Nvidia suspended AI chip shipments to Chinese customers; weak US inflation relief failed to ease Fed-hike concerns. UK jobs softness (unemployment 4.7%) hit GBP and rallied gilts ahead of Thursday's BoE.",
+      "url": "https://longbridge.com/en/news/308834297"
+    },
+    {
+      "title": "Gold +1.3%, oil -1.9%: the growth-scare leg of the tape",
+      "why": "Falling yields and a softer dollar lifted gold despite hike odds; WTI hit a four-month low intraday and LME copper a 52-week low after weak China activity data. Commodities are pricing demand, not inflation.",
+      "url": "https://investrade.com/market-review-december-15-2026/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Versus the morning call",
+      "bullets": [
+        "**Right:** PPI headline -0.1% m/m as expected; Europe opened lower and closed lower; the 'banks as transmission channel' thesis held (Europe banks -2.5%, US banks 12th straight down day).",
+        "**Wrong on core PPI:** the morning flagged headline consensus only; core +0.4% vs 0.2% was the swing factor, via AI hardware prices.",
+        "**Wrong on Oracle relief:** the morning had Oracle +1-3% after hours and futures higher; it rose ~10% but the index gave up early gains and closed near the lows. Funding worries beat the single-stock beat.",
+        "**Asia:** Kospi closed -2.4% to 5,010.04 (morning intraday read -3.3%); Nikkei -0.8%, Hang Seng -0.9% (~14:30 GMT snapshot). [France 24](https://www.france24.com/en/live-news/20261215-asian-stocks-track-wall-st-losses-on-persistent-ai-worries)",
+        "**Not verified this evening:** the Anthropic lock-up impact and US 2y close."
+      ]
+    },
+    {
+      "title": "Deals and corporate news",
+      "bullets": [
+        "**AstraZeneca / Rhythm Pharmaceuticals:** definitive agreement, ~$10.1bn upfront cash plus a CVR worth ~$1.1bn (per AZ 6-K); FT earlier reported a multibillion bank financing package. Advisers not found. [SEC filing](https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm)",
+        "**Gerresheimer:** Bloomberg reports One Rock is considering a takeover bid. **UBS:** FT reports State Street exploring joint ventures. **Santander:** sees FY26 underlying profit above EUR 15bn. **BP:** to resume buybacks once adjusted gearing is within 15-25%. [Newsquawk](https://stocknow.ai/en/breaking-news/uykozktwryn0a1tfllu5ajia/newsquawk-european-market-wrap-15th-december-2026)",
+        "**Nvidia** -3.6% to $119.18 (MarketAlleys, 21:00 UTC), a new 2026 low alongside the China shipment halt. **Oracle** ~+10% on the day.",
+        "**Melrose** (Advent/Bain GBP 8.8bn approach, deadline 6 Jan) from this morning's brief: no new development verified."
+      ]
+    },
+    {
+      "title": "Watch tomorrow",
+      "bullets": [
+        "**UK CPI** (the key input for Thursday's BoE per Newsquawk); **US retail sales**, flash PMIs, Riksbank.",
+        "**Earnings:** FedEx (time unconfirmed), Nike and Lennar after the close. [MarketAlleys](https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-15)",
+        "**Thursday:** ECB and BoE decisions, then BoJ Friday. Fed January hike odds ~78-80%; a hot UK CPI would reverse the soft-jobs pricing of the BoE."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "podcast",
+      "title": "The Indicator (NPR): How the bond market is handling AI risks (16 Sep 2026)",
+      "url": "https://www.npr.org/2026/09/16/nx-s1-5970376/how-the-bond-market-is-handling-ai-risks",
+      "why": "Older than 24h, but the closest verified fit for tonight's AI-financing and credit story; no dated Dec Odd Lots/Unhedged episode link was retrievable. No verified FT link found this run."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Investrade closing recap 15 Dec",
+      "url": "https://investrade.com/market-review-december-15-2026/"
+    },
+    {
+      "title": "Longbridge: European close",
+      "url": "https://longbridge.com/en/news/308834297"
+    },
+    {
+      "title": "MarketAlleys closing tape",
+      "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-15"
+    },
+    {
+      "title": "France 24 Asia",
+      "url": "https://www.france24.com/en/live-news/20261215-asian-stocks-track-wall-st-losses-on-persistent-ai-worries"
+    },
+    {
+      "title": "Newsquawk European wrap",
+      "url": "https://stocknow.ai/en/breaking-news/uykozktwryn0a1tfllu5ajia/newsquawk-european-market-wrap-15th-december-2026"
+    },
+    {
+      "title": "TheStreet market today",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
+    },
+    {
+      "title": "FXStreet: soft UK jobs",
+      "url": "https://www.fxstreet.com/analysis/soft-uk-jobs-data-pares-boe-hike-odds-202612151103"
+    },
+    {
+      "title": "AstraZeneca 6-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm"
+    }
+  ],
+  "speech": "Good evening. Wall Street sold off on Tuesday as a hotter than expected core producer price reading wiped out the early Oracle rally. Core PPI rose zero point four percent, double the forecast, and the New York Fed's Williams said further tightening is likely next year. The S and P 500 fell one point three percent to six thousand eight hundred and ninety three, the Nasdaq lost zero point eight seven percent, and the Dow fell one point six percent for a fifth straight down day. Banks have now fallen twelve sessions in a row. Europe closed sharply lower, with the STOXX 600 down one point one six percent and banks down two and a half percent. Gold rose one point three percent to three thousand seven hundred and thirty eight dollars, while Brent fell one point nine percent to eighty three dollars seventeen. AstraZeneca agreed to buy Rhythm Pharmaceuticals for about ten billion dollars. Tomorrow, watch UK inflation and US retail sales, ahead of Thursday's ECB and Bank of England decisions."
+}

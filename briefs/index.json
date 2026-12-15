@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-15-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-15T21:55:00Z",
+      "headline": "Hot core PPI + Nvidia low: S&P -1.3%, banks 12th down day"
+    },
+    {
       "id": "2026-12-15-morning",
       "mode": "MORNING",
       "generated_at": "2026-12-15T06:25:00Z",
