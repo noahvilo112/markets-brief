@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-15-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-15T06:25:00Z",
+      "headline": "AI-funding selloff hits Asia: Kospi -3%; PPI, Anthropic lock-up"
+    },
+    {
       "id": "2026-12-14-evening",
       "mode": "EVENING",
       "generated_at": "2026-12-14T21:55:00Z",

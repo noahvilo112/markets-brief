@@ -1,0 +1,373 @@
+{
+  "id": "2026-12-15-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-15T06:25:00Z",
+  "headline": "AI-funding selloff hits Asia: Kospi -3%; PPI, Anthropic lock-up",
+  "notification": "Kospi -3.3%, Hang Seng -1.1% after S&P -1.15% to 6,984.58. Oracle beat but FCF -$24.4bn. PPI 8:30 ET; ECB/BoE hikes Thu.",
+  "lead": {
+    "title": "AI-financing selloff extends into Asia; Oracle's beat didn't fix the funding question",
+    "body": "The Monday US fade carried into Asia: Kospi **-3.3%** to 4,966.26, Hang Seng **-1.1%** to 22,082.55, Nikkei **-0.7%** to 58,300.68 (all ~02:30 GMT, intraday), with SK Hynix down more than 5% and Nvidia at its lowest close since May 2025. The S&P closed **-1.15% at 6,984.58**, 10.7% off its 6 Oct record, with banks the heaviest weight (JPMorgan -2.9%) as the market prices further Fed hikes. Oracle beat (revenue $22.1bn, +38%; EPS $2.04 vs $1.89) and rose ~1-3% after hours, but free cash flow was **-$24.4bn** and debt is near $135bn, so the beat reads as capex-funded growth rather than relief. US futures readings conflicted across sources and are not quoted. Europe closed near flat (DAX +0.17%, STOXX 600 -0.23%) and faces a lower open."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "Nikkei 225 (intraday)",
+      "short": "Nikkei",
+      "level": 58300.68,
+      "change_pct": -0.7,
+      "change_text": "Intraday, not a close",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng (intraday)",
+      "short": "Hang Seng",
+      "level": 22082.55,
+      "change_pct": -1.1,
+      "change_text": "Intraday, not a close",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html"
+    },
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 6984.58,
+      "change_pct": -1.15,
+      "change_text": "10.7% below 6 Oct record",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 23308.75,
+      "change_pct": -1.18,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": 6075.15,
+      "change_pct": 0.0,
+      "change_text": "Flat",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 25358.32,
+      "change_pct": 0.17,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8216.08,
+      "change_pct": -0.17,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10757.71,
+      "change_pct": -0.31,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "14 Dec close",
+      "source_url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.723,
+      "change_pct": null,
+      "change_text": "-3bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "14 Dec close",
+      "source_url": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 4.851,
+      "change_pct": null,
+      "change_text": "-3bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "14 Dec close",
+      "source_url": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "Not verified",
+      "source_url": null
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "Not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.074,
+      "change_pct": -0.04,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2842,
+      "change_pct": -0.05,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 161.81,
+      "change_pct": -0.01,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": 0.8362,
+      "change_pct": -0.01,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "15 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 84.48,
+      "change_pct": -0.4,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "/bbl",
+      "as_of": "15 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold (spot)",
+      "short": "Gold",
+      "level": 3677,
+      "change_pct": 0.33,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "/oz",
+      "as_of": "15 Dec 12:16 AEDT",
+      "source_url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper (futures)",
+      "short": "Copper",
+      "level": 5.2985,
+      "change_pct": -1.7,
+      "change_text": "$/lb, Dec contract",
+      "decimals": 4,
+      "prefix": "$",
+      "unit": "/lb",
+      "as_of": "14 Dec",
+      "source_url": "https://finance.yahoo.com/markets/commodities/articles/bc-copper-futures-150018860.html"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 45641,
+      "change_pct": -1.54,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "15 Dec 12:16 AEDT",
+      "source_url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+    }
+  ],
+  "stories": [
+    {
+      "title": "AI funding and rate-hike fears keep hitting chips and banks",
+      "why": "Third leg down in the AI complex: Kospi -3.3%, SK Hynix -5%+, TSMC -2.4%, Nvidia $123.62. Bank weakness (JPM -2.9%) shows the hike path is now a credit-quality worry, not just a multiple story.",
+      "url": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Oracle: beat on revenue, but cash burn is the story",
+      "why": "Revenue $22.1bn vs $21.32bn est, cloud infrastructure +146%, capex guide kept at $90-95bn, FCF -$24.4bn, FQ3 growth guided 36-40%. Shares +1-3% after hours (sources differ). Tests whether debt-funded AI capex is rewarded or just tolerated.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+    },
+    {
+      "title": "Central-bank gauntlet: PPI today, ECB/BoE Thursday, BoJ Friday",
+      "why": "ECB hike priced at ~99% (deposit rate to 2.75%), BoE ~74% (4.00% to 4.25%), BoJ also expected to hike, after the Fed's hike last week with more signalled. A synchronised tightening with AI-capex financing strain is the combination markets are trading.",
+      "url": "https://www.tmgm.com/en/analysis/market-insight/week-ahead-after-a-hawkish-fed-boe-ecb-boj-rate-decisions-are-due"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "**Asia (~02:30 GMT, intraday):** Kospi -3.3% (4,966.26), Hang Seng -1.1%, Nikkei -0.7%, Shanghai Composite -0.2% (3,627.08). ASX 200 closed -0.31% at 8,838.30. [Yahoo/AP](https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html)",
+        "**China data soft:** November retail sales +0.5% y/y and industrial production +4.6%, both below forecast; fixed-asset investment -8.9% YTD, the sharpest fall since April 2020. [CNBC](https://cnbc.com/2026/12/14/stock-market-today-live-updates.html)",
+        "**FX:** dollar index ~105.9, a new cyclical high; EUR/USD 1.0740, GBP/USD 1.2842, USD/JPY 161.81. AUD/USD 64.4-64.6c, lowest in over a year. [ABC](https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290)",
+        "**Rates:** US 10y 4.851%, 2y 4.723% at Monday's close (both -3bp). Oil: Brent $84.78 settled Monday, ~$84.48 in Asia.",
+        "**Trade:** US and India concluded an interim trade agreement; Trump put its value above $500bn, but it is not formally signed and has no effective date."
+      ]
+    },
+    {
+      "title": "Calendar (Tue 15 Dec)",
+      "bullets": [
+        "**US PPI (Nov), 08:30 ET:** consensus -0.1% m/m, +6.0% y/y vs 6.5% prior (Dow Jones poll). [CNBC](https://cnbc.com/2026/12/14/stock-market-today-live-updates.html)",
+        "**Data also due:** UK jobs report (unemployment expected to hold at 4.6%), German/EU ZEW (Dec), Japan trade balance. No consensus retrieved for ZEW.",
+        "**Speakers:** Fed's Williams, BoC's Macklem. **Anthropic lock-up expiry:** 300m+ shares become sellable; Nasdaq-100 inclusion on 21 Dec.",
+        "**Rest of week:** Wed US retail sales, flash PMIs, UK CPI, Riksbank; Thu ECB, BoE, Norges Bank (plus Micron, Nike earnings); Fri BoJ. [Newsquawk](https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026)",
+        "**Earnings today:** none verified of note (Oracle reported last night)."
+      ]
+    },
+    {
+      "title": "Underpriced",
+      "bullets": [
+        "**Banks as the transmission channel.** JPMorgan -2.9% and 18.7% below its record on Monday while 2y yields fell: the market is discounting hikes into credit quality, defaults and loan demand, not just tech multiples. If PPI and Thursday's decisions confirm tightening into an AI-capex funding squeeze, the pressure moves from equity multiples to credit supply, which matters for LevFin and IG issuance pipelines into January. This is my inference from Monday's tape, not a reported consensus."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Pitch: Advent/Bain approach for Melrose.** A consortium proposed £8.8bn (705.4p/share: 700p cash plus 5.4p dividend); Melrose's board said it would be minded to recommend unanimously if a firm offer follows, with a deadline of 6 Jan 2027 to bid or walk. Melrose is reported advised by Goldman Sachs and Rothschild, with Simpson Thacher on legal; bidder advisers not found. [Börsen-Zeitung](https://www.boersen-zeitung.de/news/bz-all-rss/unternehmen-branchen/advent-und-bain-bieten-fuer-melrose-88-mrd-pfund)",
+        "**Your 2-sentence take:** Sponsors are bidding for a cash-generative UK aerospace pure-play while public tech multiples de-rate, which says private capital still sees defensive industrials as the safer place to deploy leverage. The test is financing: with policy rates rising and HY under pressure from AI-debt worries, the debt package decides whether it goes firm.",
+        "**Likely follow-up:** How would you structure the financing, and what leverage multiple could the aerospace cash flows support in a rising-rate market?"
+      ]
+    },
+    {
+      "title": "Reading and listening",
+      "bullets": [
+        "No verified FT article from the last 24h and no dated podcast episode could be retrieved this run (FT search is blocked to this tool), so none are listed rather than guessing links."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [],
+  "sources": [
+    {
+      "title": "CNBC live blog / snapshot",
+      "url": "https://cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "Yahoo/AP Asia wrap",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-023725299.html"
+    },
+    {
+      "title": "ABC Australia markets live",
+      "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+    },
+    {
+      "title": "Europe market wrap 14 Dec",
+      "url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    },
+    {
+      "title": "Company Chronicle US close 14 Dec",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+    },
+    {
+      "title": "Newsquawk weekly calendar",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "title": "TMGM week ahead (ECB/BoE/BoJ)",
+      "url": "https://www.tmgm.com/en/analysis/market-insight/week-ahead-after-a-hawkish-fed-boe-ecb-boj-rate-decisions-are-due"
+    },
+    {
+      "title": "Börsen-Zeitung on Melrose bid",
+      "url": "https://www.boersen-zeitung.de/news/bz-all-rss/unternehmen-branchen/advent-und-bain-bieten-fuer-melrose-88-mrd-pfund"
+    },
+    {
+      "title": "Yahoo/AP copper futures",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/bc-copper-futures-150018860.html"
+    }
+  ],
+  "speech": "Good morning. It's Tuesday the fifteenth of December. The AI financing selloff has carried into Asia. Seoul's Kospi is down three point three percent, Hong Kong's Hang Seng is down one point one percent, and the Nikkei is down zero point seven percent. On Wall Street the S and P 500 fell one point one five percent to six thousand nine hundred and eighty four, now ten point seven percent below its October record, with banks the heaviest drag. Oracle beat on revenue and earnings and rose after hours, but free cash flow was negative twenty four billion dollars, so the funding question remains open. Today, US producer prices are due at eight thirty Eastern, with the consensus for a small monthly decline. The Anthropic lock-up expires, and the Fed's Williams speaks. Then the European Central Bank and the Bank of England are expected to hike on Thursday, followed by the Bank of Japan on Friday. The overlooked angle is banks: rate hikes are now feeding into credit quality worries."
+}
