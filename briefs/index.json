@@ -1,6 +1,12 @@
 {
  "briefs": [
   {
+   "id": "2026-12-16-evening",
+   "mode": "EVENING",
+   "generated_at": "2026-12-16T21:34:46Z",
+   "headline": "Chips lift S&P 1.2%; Brent +3.6% on tanker attacks, Europe -0.9%"
+  },
+  {
    "id": "2026-12-16-morning",
    "mode": "MORNING",
    "generated_at": "2026-12-16T06:15:00Z",

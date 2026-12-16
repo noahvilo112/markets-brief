@@ -1,0 +1,403 @@
+{
+ "id": "2026-12-16-evening",
+ "mode": "EVENING",
+ "generated_at": "2026-12-16T21:34:46Z",
+ "headline": "Chips lift S&P 1.2%; Brent +3.6% on tanker attacks, Europe -0.9%",
+ "notification": "S&P 500 +1.17% to 6,974 on chip rebound; Brent +3.6% to $86.18 on tanker attacks. Europe -0.9%, dollar at 21-mth high. ECB/BoE hikes Thu.",
+ "lead": {
+  "title": "Chips drive a 1.2% S&P rebound, but Europe and the dollar tell a hawkish story",
+  "body": "The S&P 500 closed +1.17% at 6,974.08 and the Nasdaq +1.48% at 23,448.50, recovering most of Tuesday's drop on AMD (~+8%), Micron (>+7%) and Nvidia (~+3%), with Chinese state media citing US-China chip cooperation. Rate fear did not go away: the 10y rose to 4.895%, January Fed hike odds sit near 80%, and the dollar hit a 21-month high. Europe sold off (STOXX 600 -0.89%, CAC -1.37%, luxury -3% to -6%) ahead of expected ECB and BoE hikes on Thursday. Brent reversed +3.6% to $86.18 on Gulf tanker attacks and a crude draw. Gold -1.6% to $3,678. Closes for several FX, Bund, Gilt, copper and BTC figures could not be verified."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "S&P 500",
+   "short": "S&P 500",
+   "level": 6974.08,
+   "change_pct": 1.17,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Comp",
+   "short": "Nasdaq",
+   "level": 23448.5,
+   "change_pct": 1.48,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50",
+   "short": "Euro Stoxx 50",
+   "level": null,
+   "change_pct": null,
+   "change_text": "level not verified; ticker showed ~-1.0%",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": ""
+  },
+  {
+   "group": "Equities",
+   "name": "DAX",
+   "short": "DAX",
+   "level": null,
+   "change_pct": -1.27,
+   "change_text": "level not verified",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://finanzen.ch/nachrichten/aktien/major-european-markets-close-at-multi-week-lows-as-weak-data-rate-concerns-hurt-stocks-1036844615"
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": null,
+   "change_pct": -1.37,
+   "change_text": "level not verified",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://finanzen.ch/nachrichten/aktien/major-european-markets-close-at-multi-week-lows-as-weak-data-rate-concerns-hurt-stocks-1036844615"
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100",
+   "short": "FTSE 100",
+   "level": null,
+   "change_pct": -1.02,
+   "change_text": "level not verified",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://finanzen.ch/nachrichten/aktien/major-european-markets-close-at-multi-week-lows-as-weak-data-rate-concerns-hurt-stocks-1036844615"
+  },
+  {
+   "group": "Equities",
+   "name": "Nikkei 225",
+   "short": "Nikkei",
+   "level": 58033.11,
+   "change_pct": -0.28,
+   "change_text": "Asia close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://edgeconsultancykw.com/asia-market-wrap-16-december-2026/"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng",
+   "short": "Hang Seng",
+   "level": 21956.81,
+   "change_pct": -0.77,
+   "change_text": "Asia close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://edgeconsultancykw.com/asia-market-wrap-16-december-2026/"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 2y",
+   "short": "UST 2y",
+   "level": 4.711,
+   "change_pct": null,
+   "change_text": "+2bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "16 Dec late",
+   "source_url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 10y",
+   "short": "UST 10y",
+   "level": 4.895,
+   "change_pct": null,
+   "change_text": "+6bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "16 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+  },
+  {
+   "group": "Rates",
+   "name": "Bund 10y",
+   "short": "Bund 10y",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "not verified",
+   "source_url": ""
+  },
+  {
+   "group": "Rates",
+   "name": "Gilt 10y",
+   "short": "Gilt 10y",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "not verified",
+   "source_url": ""
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": null,
+   "change_pct": null,
+   "change_text": "~1.069 early Asia, 21-mth low; close not verified",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://www.cnbc.com/2026/12/16/dollar-price-today-euro-federal-reserve.html"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": null,
+   "change_pct": null,
+   "change_text": "~1.274 early Asia, Apr-25 low; close not verified",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://www.cnbc.com/2026/12/16/dollar-price-today-euro-federal-reserve.html"
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": null,
+   "change_pct": null,
+   "change_text": "~162.0 early Asia; close not verified",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://www.cnbc.com/2026/12/16/dollar-price-today-euro-federal-reserve.html"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": ""
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent",
+   "short": "Brent",
+   "level": 86.18,
+   "change_pct": 3.62,
+   "change_text": "settle",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "16 Dec settle",
+   "source_url": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold",
+   "short": "Gold",
+   "level": 3678.1,
+   "change_pct": -1.61,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper",
+   "short": "Copper",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": ""
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": null,
+   "change_pct": null,
+   "change_text": "sources conflict, ~$43-44k, down 2.6-4.3%",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "16 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Chips lead the rebound: S&P +1.17%, Nasdaq +1.48%",
+   "why": "Reversal of Tuesday's -1.3%: AMD ~+8%, Micron >+7% into earnings, Nvidia ~+3%, plus Chinese state media on US-China chip cooperation after a Trump-Xi dinner. VIX -6.4% to 23.77. Morning futures call (+0.6%) was too timid.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+  },
+  {
+   "title": "Brent +3.6% to $86.18 on tanker attacks and a surprise crude draw",
+   "why": "EIA draw of 2.1mb vs a build expected, plus attacks near Basra and Hormuz (Iran's IRGC claims unverified). It reverses the four-month-low demand-softening read from this morning; the IEA's 2027 surplus view is cut to 2.5mb/d from 3.8.",
+   "url": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
+  },
+  {
+   "title": "UK CPI 3.6% undershoots; sterling at a 20-month low, Europe -0.9%",
+   "why": "Headline 3.6% vs 3.7% consensus (BoE had 3.84%); BoE hike odds trimmed from ~89% to ~80% for Thursday. STOXX 600 -0.89% with ECB/BoE/BOJ hikes looming and a hawkish dollar at 21-month highs.",
+   "url": "https://www.fxbrokertrust.com/insights/uk-inflation-holds-at-36-in-november-boe-hike-bets-pared"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Versus the morning call",
+   "bullets": [
+    "**Wrong:** the morning framed futures (+0.6%) as a bounce test; the bounce was twice that and chip-led, so the AI-capex worry did not hold for a second day.",
+    "**Wrong:** oil at a four-month low was read as softening demand; Brent reversed +3.6% on supply shocks within a day.",
+    "**Wrong:** UK CPI expected near 3.84% (BoE figure); consensus was 3.7% and the print 3.6%, so gilts rallied and sterling fell.",
+    "**Right:** policy-error angle. Europe sold off (STOXX 600 -0.89%) into Thursday's hikes, and hike odds stayed near 80% for January (~81% per CME FedWatch via [Nexo](https://nexo.com/blog/markets-today-december-16)).",
+    "**Missed:** the dollar, at a 21-month high, was the real cross-asset story; gold reversed from the morning's +1.1% to -1.6%.",
+    "US retail sales were flat m/m, in line, with the control group +0.7% vs 0.4% expected, which kept hike pricing intact ([CNBC](https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html))."
+   ]
+  },
+  {
+   "title": "Deals and corporate news",
+   "bullets": [
+    "**Insmed/Sanofi (~$41bn):** filings reported on 14 Dec show Goldman Sachs as Insmed's exclusive financial adviser, fee about $133.8m ([Longbridge](https://longbridge.com/en/news/308729430)). Not a new announcement; no new deal of 16 Dec verified.",
+    "**Sun Pharma completes Organon;** Morgan Stanley was lead adviser to Organon ([Briefs](https://www.briefs.co/news/sun-pharma-completes-organon-acquisition-creates-larger-r-d/)).",
+    "**Europe movers:** Stellantis -9% (supplier payment delay reports), Rheinmetall -5.5%, STMicro +9%, Renishaw +12% on FY27 growth guidance (>30% revenue) ([RTT](https://finanzen.ch/nachrichten/aktien/major-european-markets-close-at-multi-week-lows-as-weak-data-rate-concerns-hurt-stocks-1036844615)).",
+    "**Asia:** SoftBank +7.2% helped the Nikkei recover from -2.4% to -0.28%."
+   ]
+  },
+  {
+   "title": "Watch tomorrow",
+   "bullets": [
+    "**ECB and BoE decisions:** both expected to hike 25bp; BOJ hike expected Friday.",
+    "**Micron earnings:** timing not verified, shares already >+7% into the print.",
+    "**Hormuz/Basra tanker headlines:** the Brent +3.6% needs follow-through.",
+    "**Fed:** January hike odds ~80%; core PPI and the dollar's 21-month high remain the pressure points."
+   ]
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "LVMH",
+   "note": "French luxury names lost 3.2-3.5% as the AI-wealth-effect worry compounded with rate fears; no spirits-specific catalyst retrieved.",
+   "change_text": "-3.2% to -3.5%"
+  },
+  {
+   "name": "Kering",
+   "note": "Worst luxury name on the day.",
+   "change_pct": -5.6
+  },
+  {
+   "name": "Pernod Ricard",
+   "note": "Closed 'notably lower' per RTT; no % figure retrieved. Diageo, Campari, Rémy not mentioned.",
+   "change_text": "n/a"
+  }
+ ],
+ "reading": [
+  {
+   "type": "article",
+   "title": "FT: no verified FT link retrieved this run",
+   "url": "https://www.ft.com/",
+   "why": "FT domain was blocked to search in this run, so I have no dated Lex/Unhedged/Alphaville link to offer and did not guess one."
+  },
+  {
+   "type": "podcast",
+   "title": "Thoughts on the Market (Morgan Stanley): Fed hike, no cuts in 2027",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/fed-rate-hike-no-rate-cuts-2027-matthew-hornbach-michael-gapen",
+   "why": "Dated 10 Dec; rates strategists on the hike path now being repriced, useful before tomorrow's ECB/BoE. Not one of your usual shows: none returned a dated episode today."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance live, US close 16 Dec",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+  },
+  {
+   "title": "RTT/finanzen.ch European close",
+   "url": "https://finanzen.ch/nachrichten/aktien/major-european-markets-close-at-multi-week-lows-as-weak-data-rate-concerns-hurt-stocks-1036844615"
+  },
+  {
+   "title": "The Edge Asia wrap 16 Dec",
+   "url": "https://edgeconsultancykw.com/asia-market-wrap-16-december-2026/"
+  },
+  {
+   "title": "CNBC Treasury yields",
+   "url": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
+  },
+  {
+   "title": "AOL/Reuters oil settle",
+   "url": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
+  },
+  {
+   "title": "CNBC dollar (early Asia)",
+   "url": "https://www.cnbc.com/2026/12/16/dollar-price-today-euro-federal-reserve.html"
+  },
+  {
+   "title": "FX Broker Trust UK CPI",
+   "url": "https://www.fxbrokertrust.com/insights/uk-inflation-holds-at-36-in-november-boe-hike-bets-pared"
+  },
+  {
+   "title": "Nexo Markets Today 16 Dec",
+   "url": "https://nexo.com/blog/markets-today-december-16"
+  },
+  {
+   "title": "Korea Times oil",
+   "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks"
+  },
+  {
+   "title": "Longbridge Goldman Insmed fee",
+   "url": "https://longbridge.com/en/news/308729430"
+  },
+  {
+   "title": "Briefs Sun Pharma Organon",
+   "url": "https://www.briefs.co/news/sun-pharma-completes-organon-acquisition-creates-larger-r-d/"
+  },
+  {
+   "title": "Morgan Stanley podcast",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/fed-rate-hike-no-rate-cuts-2027-matthew-hornbach-michael-gapen"
+  }
+ ],
+ "speech": "Good evening. Wall Street rebounded sharply after Tuesday's rout. The S and P 500 rose one point one seven percent to six thousand nine hundred seventy four, and the Nasdaq gained one point four eight percent, led by chipmakers, with AMD up about eight percent and Micron up over seven percent. That was stronger than this morning's futures suggested. Europe went the other way, with the STOXX 600 down nearly nine tenths of a percent, the CAC down one point four and luxury hit hard, Kering down five point six percent. Brent jumped three point six percent to eighty six dollars eighteen on tanker attacks and a surprise US crude draw, which reverses the morning's demand story. UK inflation came in at three point six percent, below forecast, and sterling hit its weakest since April twenty twenty five. The dollar is at a twenty one month high, gold fell one point six percent, and January Fed hike odds remain around eighty percent. Tomorrow: the ECB and Bank of England both expected to hike."
+}
