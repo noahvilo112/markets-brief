@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-16-morning",
+ "mode": "MORNING",
+ "generated_at": "2026-12-16T06:15:00Z",
+ "headline": "Hot PPI, AI wobble: S&P at April lows ahead of ECB/BoE/BOJ",
+ "notification": "S&P 500 -1.30% to 6,893, lowest close since April on hot PPI; Jan Fed hike ~80% priced. Futures bounce; UK CPI, US retail sales today.",
+ "lead": {
+  "title": "Hot core PPI drags S&P 500 to its lowest close since April; January Fed hike now ~80% priced",
+  "body": "S&P 500 closed -1.30% at 6,893.46 and the Dow fell 1.62%; the Nasdaq (-0.87%) is now negative for 2026. All 11 sectors fell, energy worst. Core wholesale inflation is the driver: January-hike odds are ~80% and March ~52%, even as the 2y fell 5bp to 4.68% (the curve is pricing the hikes as growth-negative). Layered on top: AI-spend doubts, Nvidia -3.6% to a 2026 low on a Reuters report of suspended China shipments, and a Nasdaq-100 death cross. Asia followed through: Nikkei about -1.2% and Hang Seng about -1.6% early. US futures are pointing higher (S&P +0.6%, per CNBC's overnight page), so the open is a bounce test, not a verdict."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "S&P 500",
+   "short": "S&P 500",
+   "level": 6893.46,
+   "change_pct": -1.3,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "15 Dec close",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Comp",
+   "short": "Nasdaq",
+   "level": 23106.43,
+   "change_pct": -0.87,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "15 Dec close",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50",
+   "short": "Euro Stoxx 50",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": ""
+  },
+  {
+   "group": "Equities",
+   "name": "DAX",
+   "short": "DAX",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": ""
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": 8124.02,
+   "change_pct": -1.12,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "15 Dec close",
+   "source_url": "https://armenpress.am/en/article/1268437"
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100",
+   "short": "FTSE 100",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": ""
+  },
+  {
+   "group": "Equities",
+   "name": "Nikkei 225 (early Wed)",
+   "short": "Nikkei",
+   "level": 57484.78,
+   "change_pct": -1.2,
+   "change_text": "intraday; prior close 58,198",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec early Asia",
+   "source_url": "https://sg.finance.yahoo.com/news/asian-stocks-extend-selling-traders-023757854.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng (early Wed)",
+   "short": "Hang Seng",
+   "level": 21762.31,
+   "change_pct": -1.6,
+   "change_text": "intraday; prior close 22,126",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "16 Dec early Asia",
+   "source_url": "https://sg.finance.yahoo.com/news/asian-stocks-extend-selling-traders-023757854.html"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 2y",
+   "short": "UST 2y",
+   "level": 4.683,
+   "change_pct": null,
+   "change_text": "-5.3bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "15 Dec late",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 10y",
+   "short": "UST 10y",
+   "level": 4.8372,
+   "change_pct": null,
+   "change_text": "-2.2bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "15 Dec late",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "group": "Rates",
+   "name": "Bund 10y",
+   "short": "Bund 10y",
+   "level": 3.11,
+   "change_pct": null,
+   "change_text": "+1bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "15 Dec (aggregator)",
+   "source_url": "https://tradingeconomics.com/germany/government-bond-yield"
+  },
+  {
+   "group": "Rates",
+   "name": "Gilt 10y",
+   "short": "Gilt 10y",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "not verified",
+   "source_url": ""
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": 1.077,
+   "change_pct": 0.27,
+   "change_text": "",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "15 Dec late",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": 1.2845,
+   "change_pct": -0.01,
+   "change_text": "",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "15 Dec late",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": 161.77,
+   "change_pct": -0.04,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "15 Dec late",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": ""
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent",
+   "short": "Brent",
+   "level": 83.17,
+   "change_pct": -1.9,
+   "change_text": "4-month low",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "15 Dec settle",
+   "source_url": "https://www.nationthailand.com/news/world/40074689"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold",
+   "short": "Gold",
+   "level": 3706.45,
+   "change_pct": 1.13,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "15 Dec late",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper ($/lb)",
+   "short": "Copper",
+   "level": 5.18,
+   "change_pct": -1.04,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "15 Dec",
+   "source_url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": 45271,
+   "change_pct": -0.92,
+   "change_text": "",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "15 Dec late",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Core PPI re-prices the 2027 Fed path",
+   "why": "~80% January and ~52% March hike odds. The test today is US retail sales: a firm print backs the hike case, a weak one raises stagflation talk.",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "title": "AI trade cracking: Nvidia at 2026 low, Nasdaq-100 death cross",
+   "why": "Oracle +~10% after earnings failed to lift the tape. With S&P barely above flat for the year, tech leadership is the swing factor for index levels.",
+   "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "Three central banks this week: BoE, ECB, BOJ all expected to hike",
+   "why": "UK CPI today (BoE sees 3.84% headline) feeds a near coin-flip BoE call on Thursday. Hikes into weak European activity is the policy-mistake debate.",
+   "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Overnight",
+   "bullets": [
+    "**Asia:** Nikkei about -1.2% to 57,485 and Hang Seng about -1.6% to 21,762 in early trade (intraday, not closes). Japan Nov exports +11.5% vs 15.1% expected.",
+    "**US futures:** S&P about +0.6%, Nasdaq-100 about +1% early Wednesday per [CNBC](https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html); Dow +0.24%.",
+    "**Rates/FX:** UST 2y 4.683%, 10y 4.837% at Tuesday's close; EUR/USD 1.0770, USD/JPY 161.77. Gold +1.1% to $3,706, Brent -1.9% to $83.17 on 2027 surplus fears."
+   ]
+  },
+  {
+   "title": "Calendar (Wed 16 Dec)",
+   "bullets": [
+    "**UK CPI (Nov):** BoE expects headline 3.84% y/y (Oct 3.6%), core 2.9%.",
+    "**Flash PMIs (Dec):** no consensus retrieved; eurozone activity described as tepid.",
+    "**US retail sales (Nov):** Chicago Fed CARTS +0.5% m/m ex-autos; CNBC/NRF monitor +0.2% m/m. 8:30am ET.",
+    "**Also:** Riksbank (hold at 2.00% expected), US industrial production. Major earnings not verified."
+   ]
+  },
+  {
+   "title": "Underpriced / overlooked",
+   "bullets": [
+    "Yields fell on a hot PPI: the front end is reading hikes as a growth risk, not just an inflation response. If Thursday's ECB and BoE hikes land into weak PMIs, the policy-error trade shows up in curves and credit before equities. Copper at 1-year lows ($5.18/lb) and Brent at 4-month lows say demand is softening while central banks tighten. My read; not a forecast."
+   ]
+  },
+  {
+   "title": "Interview angle",
+   "bullets": [
+    "**Pitch:** A synchronised hiking cycle (Fed, ECB, BoE, BOJ) into an AI-capex wobble. Higher funding costs and compressed equity multiples hit sponsor-led LBO and IPO windows first, while strategic, stock-funded M&A holds up better.",
+    "**Likely follow-up:** How would a 100bp higher base rate change leverage capacity and returns on a 6x LBO, and what would sponsors do about it?"
+   ]
+  }
+ ],
+ "watchlist": [],
+ "reading": [
+  {
+   "type": "article",
+   "title": "FT: no verified FT link retrieved this run",
+   "url": "https://www.ft.com/",
+   "why": "Searches returned no dated FT Lex/Unhedged/Alphaville piece from the last 24h and I do not guess URLs. Alphaville's Substack mirror exists but was undated."
+  },
+  {
+   "type": "podcast",
+   "title": "Thoughts on the Market (Morgan Stanley): Fed hike, no cuts in 2027",
+   "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/fed-rate-hike-no-rate-cuts-2027-matthew-hornbach-michael-gapen",
+   "why": "Dated 10 Dec: rates strategist view on 25bp hikes in Jan/Mar/Apr, directly relevant to today's repricing."
+  }
+ ],
+ "sources": [
+  {
+   "title": "investingLive Americas wrap 15 Dec",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "title": "Armenpress European stocks 15 Dec",
+   "url": "https://armenpress.am/en/article/1268437"
+  },
+  {
+   "title": "CNBC live updates",
+   "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "Yahoo Asian stocks",
+   "url": "https://sg.finance.yahoo.com/news/asian-stocks-extend-selling-traders-023757854.html"
+  },
+  {
+   "title": "Nation Thailand oil",
+   "url": "https://www.nationthailand.com/news/world/40074689"
+  },
+  {
+   "title": "Trading Economics Bund",
+   "url": "https://tradingeconomics.com/germany/government-bond-yield"
+  },
+  {
+   "title": "Trading Economics copper",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "title": "Newsquawk week in focus",
+   "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+  },
+  {
+   "title": "The Company Chronicle US close",
+   "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+  }
+ ],
+ "speech": "Good morning. US stocks had their worst session in months. The S and P 500 fell one point three percent to six thousand eight hundred ninety three, its lowest close since April, and the Nasdaq is now negative for the year. Hot core producer prices pushed January Fed hike odds to about eighty percent, and AI worries hit Nvidia, which dropped to a new twenty twenty six low. Asia followed, with the Nikkei down about one point two percent early. US futures are pointing higher, so today's open is a test of whether the selling was exhausted. On the calendar, UK inflation is expected near three point eight percent ahead of Thursday's Bank of England decision, and US retail sales land at eight thirty Eastern. The ECB and Bank of Japan are also expected to hike this week. Oil is at a four month low near eighty three dollars, and gold is up above three thousand seven hundred."
+}
