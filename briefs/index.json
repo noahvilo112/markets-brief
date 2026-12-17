@@ -1,82 +1,88 @@
 {
- "briefs": [
-  {
-   "id": "2026-12-16-evening",
-   "mode": "EVENING",
-   "generated_at": "2026-12-16T21:34:46Z",
-   "headline": "Chips lift S&P 1.2%; Brent +3.6% on tanker attacks, Europe -0.9%"
-  },
-  {
-   "id": "2026-12-16-morning",
-   "mode": "MORNING",
-   "generated_at": "2026-12-16T06:15:00Z",
-   "headline": "Hot PPI, AI wobble: S&P at April lows ahead of ECB/BoE/BOJ"
-  },
-  {
-   "id": "2026-12-15-evening",
-   "mode": "EVENING",
-   "generated_at": "2026-12-15T21:55:00Z",
-   "headline": "Hot core PPI + Nvidia low: S&P -1.3%, banks 12th down day"
-  },
-  {
-   "id": "2026-12-15-morning",
-   "mode": "MORNING",
-   "generated_at": "2026-12-15T06:25:00Z",
-   "headline": "AI-funding selloff hits Asia: Kospi -3%; PPI, Anthropic lock-up"
-  },
-  {
-   "id": "2026-12-14-evening",
-   "mode": "EVENING",
-   "generated_at": "2026-12-14T21:55:00Z",
-   "headline": "Early bounce fades: S&P -1.2%, banks lead; Oracle +3% after hours"
-  },
-  {
-   "id": "2026-12-14-morning",
-   "mode": "MORNING",
-   "generated_at": "2026-12-14T06:15:00Z",
-   "headline": "Oracle tonight, three CB hikes Thu; Brent up on Gulf strikes"
-  },
-  {
-   "id": "2026-12-11-weekly",
-   "mode": "WEEKLY",
-   "generated_at": "2026-12-11T21:38:35Z",
-   "headline": "Fed hike + AI funding fears: S&P -3.2% on week, Brent -6% Fri"
-  },
-  {
-   "id": "2026-12-11-morning",
-   "mode": "MORNING",
-   "generated_at": "2026-12-11T06:10:00Z",
-   "headline": "Hawkish Fed + AI funding fears: S&P -2.9%, Asia rout"
-  },
-  {
-   "id": "2026-12-10-evening",
-   "mode": "EVENING",
-   "generated_at": "2026-12-10T21:50:00Z",
-   "headline": "CPI in line, S&P -2.9% as AI financing fear hits"
-  },
-  {
-   "id": "2026-12-10-morning",
-   "mode": "MORNING",
-   "generated_at": "2026-12-10T06:09:51Z",
-   "headline": "Fed hiked, flags more in 2027; US CPI is today's test"
-  },
-  {
-   "id": "2026-12-09-evening",
-   "mode": "EVENING",
-   "generated_at": "2026-12-09T21:45:00Z",
-   "headline": "Fed hikes, signals two more in 2027; S&P ends flat after reversal"
-  },
-  {
-   "id": "2026-12-09-morning",
-   "mode": "MORNING",
-   "generated_at": "2026-12-09T14:06:00Z",
-   "headline": "Fed hikes at 19:00 GMT; Nvidia 10-Q is the side risk"
-  },
-  {
-   "id": "2026-12-08-morning",
-   "mode": "MORNING",
-   "generated_at": "2026-12-08T17:37:00Z",
-   "headline": "Fed hike priced; dots and 2027 path are the trade"
-  }
- ]
+  "briefs": [
+    {
+      "id": "2026-12-17-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-17T06:15:00Z",
+      "headline": "BoE and ECB both due to hike; pound near 20-month low"
+    },
+    {
+      "id": "2026-12-16-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-16T21:34:46Z",
+      "headline": "Chips lift S&P 1.2%; Brent +3.6% on tanker attacks, Europe -0.9%"
+    },
+    {
+      "id": "2026-12-16-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-16T06:15:00Z",
+      "headline": "Hot PPI, AI wobble: S&P at April lows ahead of ECB/BoE/BOJ"
+    },
+    {
+      "id": "2026-12-15-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-15T21:55:00Z",
+      "headline": "Hot core PPI + Nvidia low: S&P -1.3%, banks 12th down day"
+    },
+    {
+      "id": "2026-12-15-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-15T06:25:00Z",
+      "headline": "AI-funding selloff hits Asia: Kospi -3%; PPI, Anthropic lock-up"
+    },
+    {
+      "id": "2026-12-14-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-14T21:55:00Z",
+      "headline": "Early bounce fades: S&P -1.2%, banks lead; Oracle +3% after hours"
+    },
+    {
+      "id": "2026-12-14-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-14T06:15:00Z",
+      "headline": "Oracle tonight, three CB hikes Thu; Brent up on Gulf strikes"
+    },
+    {
+      "id": "2026-12-11-weekly",
+      "mode": "WEEKLY",
+      "generated_at": "2026-12-11T21:38:35Z",
+      "headline": "Fed hike + AI funding fears: S&P -3.2% on week, Brent -6% Fri"
+    },
+    {
+      "id": "2026-12-11-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-11T06:10:00Z",
+      "headline": "Hawkish Fed + AI funding fears: S&P -2.9%, Asia rout"
+    },
+    {
+      "id": "2026-12-10-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-10T21:50:00Z",
+      "headline": "CPI in line, S&P -2.9% as AI financing fear hits"
+    },
+    {
+      "id": "2026-12-10-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-10T06:09:51Z",
+      "headline": "Fed hiked, flags more in 2027; US CPI is today's test"
+    },
+    {
+      "id": "2026-12-09-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-09T21:45:00Z",
+      "headline": "Fed hikes, signals two more in 2027; S&P ends flat after reversal"
+    },
+    {
+      "id": "2026-12-09-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-09T14:06:00Z",
+      "headline": "Fed hikes at 19:00 GMT; Nvidia 10-Q is the side risk"
+    },
+    {
+      "id": "2026-12-08-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-08T17:37:00Z",
+      "headline": "Fed hike priced; dots and 2027 path are the trade"
+    }
+  ]
 }

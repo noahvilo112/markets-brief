@@ -1,0 +1,367 @@
+{
+  "id": "2026-12-17-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-17T06:15:00Z",
+  "headline": "BoE and ECB both due to hike; pound near 20-month low",
+  "notification": "BoE (13:00 CET) and ECB (14:15) due to hike; BoE only ~74% priced, GBP/USD 1.2761. S&P +1.17% to 6,974 on chips.",
+  "lead": {
+    "title": "BoE and ECB decide today: ECB hike is locked in, the BoE's is not",
+    "body": "ECB is expected to lift the deposit rate 25bp to 2.75% (14:15 CET, presser 14:45). The **BoE (13:00 CET) is the live one**: a 25bp rise to 4.25% was ~74% priced, down from ~80% a day earlier after soft UK data (services CPI 3.7% vs 3.8% expected), with a forecast 5-4 vote, so one MPC member changing their mind leaves Bank Rate at 4.00%. GBP/USD sits near 1.276, the weakest since April 2025. A hold or dovish hike likely pushes sterling lower, and a hike with a hawkish split is the squeeze risk. BoJ follows Friday (hike to 1.5% expected)."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 6974.08,
+      "change_pct": 1.17,
+      "change_text": "16 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "16 Dec close",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 23448.5,
+      "change_pct": 1.48,
+      "change_text": "16 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "16 Dec close",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": null,
+      "change_pct": -1.27,
+      "change_text": "16 Dec close",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "16 Dec close",
+      "source_url": "https://finance.yahoo.com/economy/policy/articles/key-european-markets-end-lower-184831073.html"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": null,
+      "change_pct": -1.37,
+      "change_text": "16 Dec close",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "16 Dec close",
+      "source_url": "https://finance.yahoo.com/economy/policy/articles/key-european-markets-end-lower-184831073.html"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": null,
+      "change_pct": -1.02,
+      "change_text": "16 Dec close",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "16 Dec close",
+      "source_url": "https://finance.yahoo.com/economy/policy/articles/key-european-markets-end-lower-184831073.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 59600,
+      "change_pct": 2.7,
+      "change_text": "intraday, ~level",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec ~04:30 UTC, intraday",
+      "source_url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": null,
+      "change_pct": -0.3,
+      "change_text": "intraday",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec ~04:30 UTC, intraday",
+      "source_url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.708,
+      "change_pct": null,
+      "change_text": "+2bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "16 Dec close",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 4.899,
+      "change_pct": null,
+      "change_text": "+6bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "16 Dec close",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.1,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "16 Dec (rounded)",
+      "source_url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0674,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec early Asia",
+      "source_url": "https://www.ndfxbonus.com/boe-ecb-rate-decision-daily-market-update-dec-17-2026/"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2761,
+      "change_pct": null,
+      "change_text": "near lowest since Apr 2025",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec early Asia",
+      "source_url": "https://www.ndfxbonus.com/boe-ecb-rate-decision-daily-market-update-dec-17-2026/"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 162.1,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec early Asia",
+      "source_url": "https://www.ndfxbonus.com/boe-ecb-rate-decision-daily-market-update-dec-17-2026/"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 86.18,
+      "change_pct": 3.62,
+      "change_text": "16 Dec settle; ~$88 in Asia today",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "16 Dec settle",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": 3659.6,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "16 Dec evening bid",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 44000,
+      "change_pct": -2.2,
+      "change_text": "approx.",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "16 Dec evening",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    }
+  ],
+  "stories": [
+    {
+      "title": "BoE/ECB double header",
+      "why": "ECB hike is consensus; the BoE vote split and guidance decide gilts and sterling. Fed funds markets still price ~80% odds of a January Fed hike, so the global tightening cycle is the backdrop.",
+      "url": "https://www.fxstreet.com/news/british-pound-lags-euro-as-weak-uk-economic-data-fuels-boe-policy-uncertainty-202612161216"
+    },
+    {
+      "title": "Chip rebound: Apple $8.5bn US memory deal lifts Micron ~8%",
+      "why": "S&P 500 +1.17% and Nasdaq +1.48% on chips after a two-day slide, despite 10y UST rising 6bp to 4.899%. Micron reports after the US close tonight, so the rally gets its next test; one analyst called it a dead-cat bounce.",
+      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/dow-jones-industrial-average-snaps-losing-streak-on-a-chip-rebound-202612162150"
+    },
+    {
+      "title": "Oil bounces off four-month lows on Gulf tanker attacks",
+      "why": "Brent settled $86.18 (+3.6%) and traded ~$88 in Asia on reports of tankers on fire in Hormuz (IRGC claim, not independently verified) and a surprise 2.1m bbl US crude draw. IEA's 2027 surplus estimate (2.5m b/d) caps the upside.",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-17-2026-brent-crude-jumps-1-7percent-to-87-7-on-supply-fears"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "**Asia:** Nikkei ~+2.7% (~59,600) and Kospi +1.7% as chips rebounded; Hang Seng -0.3%, Shanghai -0.1% ([investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/)).",
+        "**Yuan:** PBOC fix at 6.7087 vs 6.7241 est., the first stronger-than-expected fix since March, yet CNY was heading for an 11th straight daily loss.",
+        "**FX/rates:** USD/JPY ~162.1, EUR/USD ~1.0674, DXY +0.74% on Wednesday as US retail sales control group beat (+0.7% vs 0.4%) while services PMI missed (51.7 vs 54.5) ([TMGM/FXStreet](https://www.tmgm.com/en-eu/analysis/market-news/article/dow-jones-industrial-average-snaps-losing-streak-on-a-chip-rebound-202612162150)).",
+        "**US futures:** no verified level found this run.",
+        "**Europe Wednesday:** no major index closed higher; Stoxx 600 -0.89% to 629.05 ([source](https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/))."
+      ]
+    },
+    {
+      "title": "Calendar (CET = GMT+1)",
+      "bullets": [
+        "**13:00** BoE decision; consensus 4.25% from 4.00% ([source](https://www.ndfxbonus.com/boe-ecb-rate-decision-daily-market-update-dec-17-2026/)).",
+        "**14:15** ECB decision; consensus deposit rate 2.75% from 2.50%, MRO 2.90%. **14:45** press conference.",
+        "**14:30** US jobless claims (cons. 194K vs 193K prior), Philly Fed (cons. 12 vs 6.3), housing starts (cons. 1.255m vs 1.309m). **16:00** pending home sales.",
+        "**After US close:** Micron and Nike earnings.",
+        "**Friday:** BoJ (hike to 1.5% expected), Japan CPI, UK retail sales, UMich 1y inflation expectations (cons. 3.5%)."
+      ]
+    },
+    {
+      "title": "Underpriced / overlooked",
+      "bullets": [
+        "**The BoE no-hike or dovish-hike tail.** Pricing slid from ~80% to ~74% in a day, yet the vote forecast is 5-4: the outcome rests on a single vote. Sterling is already oversold (RSI ~29, per [FinScans](https://finscans.com/news/2026/12/17/gbpusd-trades-near-12765-as-markets-await-boe-decision)), so a hike with a split vote could squeeze GBP/USD sharply, while a hold would extend the move. I'm reading it as roughly symmetric risk with fatter tails than a 74% headline probability suggests."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Story:** AI financing is moving into high-yield credit: TeraWulf sold $5.25bn of bonds at a yield of nearly 11% to fund an Anthropic data centre (advisers not reported in sources I retrieved) ([investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/)).",
+        "**Take:** With central banks hiking, an ~11% coupon for AI infrastructure shows lenders are pricing data-centre cash flow as high-yield risk rather than IG, which is a funding-cost problem for the capex cycle that Micron, Apple and Oracle are leaning on. The equity rally on chips ignores that the marginal financing is getting dearer.",
+        "**Likely follow-up:** How would you structure the financing to bring that coupon down, and what protections (take-or-pay, offtake counterparty credit) would investors need?"
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [],
+  "sources": [
+    {
+      "title": "Eurasia Business News: US close 16 Dec",
+      "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    },
+    {
+      "title": "investingLive Asia-Pacific wrap",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+    },
+    {
+      "title": "NDFX BoE/ECB daily update",
+      "url": "https://www.ndfxbonus.com/boe-ecb-rate-decision-daily-market-update-dec-17-2026/"
+    },
+    {
+      "title": "Yahoo Finance: European close",
+      "url": "https://finance.yahoo.com/economy/policy/articles/key-european-markets-end-lower-184831073.html"
+    },
+    {
+      "title": "Trading Economics: Germany 10y",
+      "url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "title": "FinScans: GBP/USD",
+      "url": "https://finscans.com/news/2026/12/17/gbpusd-trades-near-12765-as-markets-await-boe-decision"
+    },
+    {
+      "title": "FXStreet: GBP lags euro",
+      "url": "https://www.fxstreet.com/news/british-pound-lags-euro-as-weak-uk-economic-data-fuels-boe-policy-uncertainty-202612161216"
+    },
+    {
+      "title": "TMGM/FXStreet: Dow",
+      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/dow-jones-industrial-average-snaps-losing-streak-on-a-chip-rebound-202612162150"
+    },
+    {
+      "title": "HDFC Sky: Brent",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-17-2026-brent-crude-jumps-1-7percent-to-87-7-on-supply-fears"
+    },
+    {
+      "title": "Rio Times: global briefing 17 Dec",
+      "url": "https://www.riotimesonline.com/global-economy-briefing-december-17-2026/"
+    }
+  ],
+  "speech": "Good morning. It's Thursday the seventeenth of December. Today is a central bank double header. The European Central Bank is widely expected to raise its deposit rate by twenty five basis points to two point seven five percent, with the decision at fourteen fifteen Luxembourg time. The Bank of England, at thirteen hundred, is the live one. A hike to four point two five percent was about seventy four percent priced, down from around eighty, and the vote is forecast at five to four, so one change of mind means a hold. Sterling is near one point two seven six against the dollar, its weakest since April twenty twenty five. Overnight, Wall Street rallied on chips, with the S and P five hundred up one point one seven percent, and the Nikkei jumped about two point seven percent. Brent is around eighty eight dollars on reports of tanker attacks near Hormuz. Micron reports after the US close tonight. I could not verify a Financial Times link or a podcast episode this morning."
+}
