@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-17-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-17T21:50:00Z",
+      "headline": "Chips lift S&P 3.2%; BoE holds 5-4, ECB hikes to 2.75%"
+    },
+    {
       "id": "2026-12-17-morning",
       "mode": "MORNING",
       "generated_at": "2026-12-17T06:15:00Z",

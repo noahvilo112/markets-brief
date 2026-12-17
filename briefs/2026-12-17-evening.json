@@ -1,0 +1,366 @@
+{
+  "id": "2026-12-17-evening",
+  "mode": "EVENING",
+  "generated_at": "2026-12-17T21:50:00Z",
+  "headline": "Chips lift S&P 3.2%; BoE holds 5-4, ECB hikes to 2.75%",
+  "notification": "S&P 500 +3.19% to 7,196.60, Nasdaq +4.14% on Nvidia (+11.75%). BoE shocked with a 5-4 hold at 4%; ECB hiked to 2.75%. 10y UST ~4.98%.",
+  "lead": {
+    "title": "Chip squeeze lifts S&P 3.2%, but 10y UST ~4.98% and a BoE hold are the real signals",
+    "body": "S&P 500 +3.19% to 7,196.60 and Nasdaq +4.14% to 24,420.18, the second day of a chip rebound: Nvidia +11.75%, AMD +11.6%, Intel +9.2%, Broadcom +7.9%, Micron +7.2% to $859.81. Rates did not cooperate: 10y UST traded ~4.975%, a whisker under 5%, after claims fell to 181K. **The BoE held at 4.00% on a 5-4 vote** (Greene, Lombardelli, Mann, Pill for a hike) against ~74-80% priced; the ECB hiked 25bp to 2.75% as expected. Micron then slipped ~4% after hours despite guiding FQ1 revenue to $61.5bn."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7196.6,
+      "change_pct": 3.19,
+      "change_text": "17 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec US close",
+      "source_url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 24420.18,
+      "change_pct": 4.14,
+      "change_text": "17 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec US close",
+      "source_url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": 0.98,
+      "change_text": "17 Dec close, level not verified",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec Europe close",
+      "source_url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 25172.39,
+      "change_pct": 1.41,
+      "change_text": "17 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec Europe close",
+      "source_url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8077.4,
+      "change_pct": 0.8,
+      "change_text": "17 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec Europe close",
+      "source_url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10584.16,
+      "change_pct": 0.83,
+      "change_text": "17 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec Europe close",
+      "source_url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 59765.96,
+      "change_pct": 2.99,
+      "change_text": "17 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec Tokyo close",
+      "source_url": "https://longbridge.com/en/news/309027862"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 21872.67,
+      "change_pct": -0.38,
+      "change_text": "17 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec HK close",
+      "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-38-prozent-lower-at-21-872-67-on-thursday/70682366"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 4.975,
+      "change_pct": null,
+      "change_text": "~+8bp, intraday, not a verified close",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "17 Dec US session",
+      "source_url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.196,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "17 Dec Europe session",
+      "source_url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": 5.056,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "17 Dec Europe session",
+      "source_url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2762,
+      "change_pct": null,
+      "change_text": "post-BoE hold, intraday",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec post-BoE",
+      "source_url": "https://www.tradingnews.com/news/gbp-usd-1-2762-sinks-to-12-month-low-as-boe-holds-at-4-percent-on-5-4-vote-1-2900-usd-target-needs-1-2815"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 161.56,
+      "change_pct": -0.37,
+      "change_text": "vs 162.15 prior close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "17 Dec 16:08 UTC",
+      "source_url": "https://www.google.com/finance/quote/USD-JPY"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 88.07,
+      "change_pct": null,
+      "change_text": "intraday, +2% on tanker attacks; not a settle",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "17 Dec US session",
+      "source_url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": 3676.28,
+      "change_pct": 0.43,
+      "change_text": "spot, 06:00 ET, not a close",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "17 Dec 06:00 ET",
+      "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-17-110904457.html"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 45540,
+      "change_pct": 4.1,
+      "change_text": "24h, early 17 Dec, Coinbase",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "17 Dec early",
+      "source_url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Nvidia-led chip rebound: S&P +3.19%, Nasdaq +4.14%",
+      "why": "Nvidia +11.75% and AMD +11.6% as reports said the US may ease chip exports to China; Wells Fargo cut Micron to equal weight (PT $860 from $1,400) and the stock still rose 7.2%. The S&P is still ~8% below its record, so this is a squeeze off a 5-day slide, not a regime change.",
+      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "BoE holds at 4% on a 5-4 vote; ECB hikes to 2.75%",
+      "why": "Pricing had a BoE hike at ~74-80%; Bailey said evidence was too weak for December and the Bank flagged February as possible. Sterling ~1.276 (near a 12-month low), FTSE 100 +0.83% to 10,584. ECB raised 2027 inflation forecast to 3.1% from 2.5% and Lagarde stayed data-dependent.",
+      "url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/"
+    },
+    {
+      "title": "Yields near 5% cap the rally",
+      "why": "10y UST ~4.975% and gilts 5.056% while claims dropped to 181K (cons. ~194K) and Fed speakers Hammack and Goolsbee flagged possible 2027 hikes; January Fed hike odds were cited around 80-85%. A break above 5% is the obvious risk to the equity bounce.",
+      "url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Versus the morning call",
+      "bullets": [
+        "**Wrong: the BoE.** The morning brief led on a 25bp hike to 4.25% (~74% priced) with a 5-4 forecast vote. The Bank held 5-4 the other way. The brief's tail risk was flagged but the base case was a hike.",
+        "**Right: ECB** hike to 2.75% and the 14:15 timing; the 5-4 split risk was correctly identified as the swing factor.",
+        "**Underestimated: size of the chip rebound.** Morning framed Micron as the next test after a +1.17% S&P day; the S&P instead rose 3.19% before the print, with Europe following (DAX +1.41%, Stoxx 600 +1.18% to 636.48).",
+        "**Broadly right: oil** bounce on Gulf tanker attacks (Brent ~$88); Micron reaction after hours is negative, so the 'dead-cat' warning is still live.",
+        "Not verified this run: Euro Stoxx 50 level, UST 2y, EUR/USD, EUR/GBP, copper, official closes for Brent, gold and 10y UST."
+      ]
+    },
+    {
+      "title": "Deals and corporate news",
+      "bullets": [
+        "**Micron (after close):** FQ1 revenue guide $61.5bn +/-$1.5bn, adj. EPS $38.15; shares -4.3% after hours.",
+        "**Nike (after close):** FQ2 revenue -11% to $11.0bn, full-year outlook reaffirmed; shares ~-2.6% after hours.",
+        "**AppLovin / Criteo (16 Dec):** binding offer at $27.50/share cash, ~$1.5bn equity value; AppLovin advised by Allen & Company, Citigroup and Debevoise & Plimpton ([B2BNN](https://www.b2bnn.com/2026/12/applovin-criteo-acquisition-binding-offer/)). Not yet a signed merger agreement.",
+        "**Rocket Lab / Iridium:** $8bn acquisition completed; advisers not reported in what I retrieved.",
+        "No verified spirits or luxury moves above 2% or news today."
+      ]
+    },
+    {
+      "title": "Watch tomorrow",
+      "bullets": [
+        "**BoJ decision** (hike to 1.5% expected per the morning calendar); USD/JPY ~161.6.",
+        "Micron and Nike follow-through at the open, and whether the chip rally holds without a Micron lift.",
+        "10y UST vs 5%; UMich inflation expectations (cons. 3.5%); UK retail sales.",
+        "Sterling after the dovish hold, with Feb BoE hike flagged as possible."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [],
+  "sources": [
+    {
+      "title": "CNBC live blog, 17 Dec close",
+      "url": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html"
+    },
+    {
+      "title": "MLQ: European close",
+      "url": "https://mlq.ai/news/european-stocks-close-up-12-as-chipmakers-rally-and-the-ecb-hikes/"
+    },
+    {
+      "title": "investingLive: ECB hikes, BoE holds",
+      "url": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/"
+    },
+    {
+      "title": "Longbridge: Nikkei/ETF report",
+      "url": "https://longbridge.com/en/news/309027862"
+    },
+    {
+      "title": "ad-hoc-news: Hang Seng close",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-38-prozent-lower-at-21-872-67-on-thursday/70682366"
+    },
+    {
+      "title": "TradingNews: GBP/USD after BoE",
+      "url": "https://www.tradingnews.com/news/gbp-usd-1-2762-sinks-to-12-month-low-as-boe-holds-at-4-percent-on-5-4-vote-1-2900-usd-target-needs-1-2815"
+    },
+    {
+      "title": "Google Finance USD/JPY",
+      "url": "https://www.google.com/finance/quote/USD-JPY"
+    },
+    {
+      "title": "Yahoo Finance: gold price 17 Dec",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-17-110904457.html"
+    },
+    {
+      "title": "Company Chronicle: crypto 17 Dec",
+      "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026"
+    },
+    {
+      "title": "HeyGoTrade: Micron and Nike tonight",
+      "url": "https://www.heygotrade.com/en/news/micron-and-nike-report-tonight-after-the-chip-rally/"
+    },
+    {
+      "title": "B2BNN: AppLovin/Criteo",
+      "url": "https://www.b2bnn.com/2026/12/applovin-criteo-acquisition-binding-offer/"
+    }
+  ],
+  "speech": "Good evening. Chips did the work today. The S and P five hundred rose three point one nine percent to seven thousand one hundred and ninety seven, and the Nasdaq jumped four point one four percent. Nvidia gained almost twelve percent. Europe followed, with the DAX up one point four percent and the FTSE one hundred up point eight percent. The central banks were the other story. The European Central Bank raised its deposit rate to two point seven five percent, as expected, but the Bank of England held at four percent in a five to four vote, when markets had priced a hike. That was the morning call that went wrong. Sterling sits near one point two seven six. Ten year Treasury yields traded around four point nine eight percent, just under five, which is the main risk to this rally. After the close, Micron guided revenue to sixty one point five billion dollars but slipped about four percent, and Nike fell on an eleven percent revenue decline. Tomorrow the Bank of Japan decides. I could not verify a Financial Times link or a podcast episode tonight."
+}
