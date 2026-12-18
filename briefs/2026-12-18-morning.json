@@ -1,0 +1,311 @@
+{
+  "id": "2026-12-18-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-18T06:09:57Z",
+  "headline": "Chips rip S&P +3.2%; BoJ hikes, futures fade on Micron",
+  "notification": "S&P +3.19% to 7,196.60 on chip rally; futures -0.4% after Micron. BoJ hiked to 1.5%, USD/JPY ~160.9.",
+  "lead": {
+    "title": "Thursday's 3.2% S&P rally is already being faded in futures",
+    "body": "S&P closed at **7,196.60 (+3.19%)** and Nasdaq **+4.14%**, with Nvidia up ~12% on Trump's comments on less-advanced AI chip sales to China. Overnight, S&P futures are about **-0.4%** and Nasdaq 100 **-0.8%** after Micron beat but guided flat on margins, so the memory leg of the AI trade is where the rebound is being tested. Backdrop: US 10y just under 5% (4.98% on 17 Dec per Trading Economics) while equities rip."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "Nikkei 225 (Fri intraday)",
+      "short": "Nikkei",
+      "level": 60487.55,
+      "change_pct": 1.2,
+      "decimals": 2,
+      "as_of": "18 Dec intraday, not a close",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng (Fri intraday)",
+      "short": "Hang Seng",
+      "level": 22052.81,
+      "change_pct": 0.8,
+      "decimals": 2,
+      "as_of": "18 Dec intraday, not a close",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html"
+    },
+    {
+      "group": "Equities",
+      "name": "S&P 500 (Thu close)",
+      "short": "S&P 500",
+      "level": 7196.6,
+      "change_pct": 3.19,
+      "decimals": 2,
+      "as_of": "17 Dec close",
+      "source_url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Comp (Thu close)",
+      "short": "Nasdaq",
+      "level": 24420.18,
+      "change_pct": 4.14,
+      "decimals": 2,
+      "as_of": "17 Dec close",
+      "source_url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50 (Thu close)",
+      "short": "Euro Stoxx 50",
+      "level": 6051.28,
+      "change_pct": 1.72,
+      "decimals": 2,
+      "as_of": "17 Dec close",
+      "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-1-72-prozent-higher-at-6-051-28-on-thursday/70683504"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX (Thu close)",
+      "short": "DAX",
+      "level": 25175.51,
+      "change_pct": 1.42,
+      "decimals": 2,
+      "as_of": "17 Dec close",
+      "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-1-72-prozent-higher-at-6-051-28-on-thursday/70683504"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40 (Thu close)",
+      "short": "CAC 40",
+      "level": 8074.45,
+      "change_pct": 0.77,
+      "decimals": 2,
+      "as_of": "17 Dec close",
+      "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-1-72-prozent-higher-at-6-051-28-on-thursday/70683504"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100 (Thu close)",
+      "short": "FTSE 100",
+      "level": 10596.25,
+      "change_pct": 0.95,
+      "decimals": 2,
+      "as_of": "17 Dec close",
+      "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-1-72-prozent-higher-at-6-051-28-on-thursday/70683504"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": null,
+      "change_pct": null,
+      "decimals": 3,
+      "as_of": "not verified",
+      "unit": "%"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 4.98,
+      "change_pct": null,
+      "decimals": 3,
+      "as_of": "17 Dec",
+      "change_text": "+8bp",
+      "unit": "%",
+      "source_url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": null,
+      "change_pct": null,
+      "decimals": 3,
+      "as_of": "not verified",
+      "unit": "%"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "decimals": 3,
+      "as_of": "not verified",
+      "unit": "%"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0706,
+      "change_pct": 0.36,
+      "decimals": 4,
+      "as_of": "17 Dec",
+      "source_url": "https://fxstreet.com/news/euro-shows-little-reaction-to-ecb-rate-hike-softer-us-dollar-lends-support-202612171356"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": null,
+      "change_pct": null,
+      "decimals": 4,
+      "as_of": "not verified"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 160.9,
+      "change_pct": null,
+      "decimals": 2,
+      "as_of": "18 Dec Asia",
+      "change_text": "Yen firmer post-BoJ",
+      "source_url": "https://www.fxstreet.com/news/usd-jpy-price-forecast-extends-correction-in-aftermath-of-bojs-hawkish-policy-202612180554"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "decimals": 4,
+      "as_of": "not verified"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 88.82,
+      "change_pct": 3.07,
+      "decimals": 2,
+      "as_of": "17 Dec",
+      "prefix": "$",
+      "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": 3672.28,
+      "change_pct": 0.4,
+      "decimals": 2,
+      "as_of": "17 Dec (sources differ: $3,703 elsewhere)",
+      "prefix": "$",
+      "source_url": "https://tradingeconomics.com/commodity/copper"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper ($/lb)",
+      "short": "Copper",
+      "level": 5.38,
+      "change_pct": 2.98,
+      "decimals": 2,
+      "as_of": "17 Dec",
+      "prefix": "$",
+      "source_url": "https://tradingeconomics.com/commodity/copper"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": null,
+      "change_pct": null,
+      "decimals": 0,
+      "as_of": "not verified",
+      "prefix": "$"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Chip-led rebound meets Micron's flat margin guide",
+      "why": "Second day of tech rebound (all 11 S&P sectors up). Micron beat but fell after hours; futures reversed part of Thursday. Sets whether Thursday was a squeeze or a regime change.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+    },
+    {
+      "title": "BoJ hikes to 1.5% (7-2), third hike of 2026",
+      "why": "Highest in 31 years, more hikes flagged, no timetable. Yet the yen barely moved (USD/JPY ~160.9-161.1), so the policy path isn't doing the work the carry-unwind narrative needs.",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high"
+    },
+    {
+      "title": "ECB hike, BoE hold: European divergence",
+      "why": "Per FXStreet the euro showed little reaction to the ECB hike (EUR/USD ~1.0706, +0.36%), and European indices rose 0.8-1.7% regardless. Rates-level and vote details not verified in this run.",
+      "url": "https://fxstreet.com/news/euro-shows-little-reaction-to-ecb-rate-hike-softer-us-dollar-lends-support-202612171356"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "**Asia (Fri, intraday, not closes):** Nikkei ~60,488 (+1.2%) after +2.99% Thursday close at 59,765.96; Hang Seng ~22,053 (+0.8%) after a 21,872.67 close on Thursday, its lowest in over a year.",
+        "**US futures:** S&P -0.4%, Nasdaq 100 -0.8% (investinglive, Asia hours).",
+        "**BoJ:** 1.25% to 1.5%, 7-2 (Asada, Sato dissent). Core CPI 2.6% y/y in Nov; ex-energy 2.2%. JGB 10y ~2.7%.",
+        "**Commodities (Thu):** Brent $88.82 (+3.07%) on Gulf tanker attacks; copper +2.98%. Gold sources disagree ($3,672 vs $3,703), so treat as approximate."
+      ]
+    },
+    {
+      "title": "Calendar",
+      "bullets": [
+        "**Darden (DRI):** results ~07:00 ET, call 08:30 ET (CNBC).",
+        "**Micron:** first read on the post-earnings reaction at the US open.",
+        "Data consensus for today: not verified in this run. Next PCE print is listed for **Wed 23 Dec** (Schwab calendar, per search summary)."
+      ]
+    },
+    {
+      "title": "Underpriced",
+      "bullets": [
+        "**A hawkish BoJ with a flat yen.** Three hikes in 2026, more signalled, JGB 10y ~2.7%, and USD/JPY still ~161 near its weakest-dollar level since July only by a hair. If the yen won't respond to policy, the adjustment comes via a sharper, gappier move later (or MoF action), and US 10y near 5% is the funding side. My read, not a verified forecast."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Pitch:** BoJ at 1.5% and the yen carry trade. Take: the hikes are narrowing the funding advantage but at USD/JPY ~161 the carry is still paid handsomely, so the risk is a nonlinear unwind rather than a gradual one. For corporates, hedging costs for Japanese acquirers of US assets is the M&A transmission channel.",
+        "**Likely follow-up:** What would trigger a disorderly yen move, and who gets hurt first?"
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [],
+  "sources": [
+    {
+      "title": "Thursday US close: S&P +3.2%, Nasdaq +4.1%",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+    },
+    {
+      "title": "Euro Stoxx 50 close",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-1-72-prozent-higher-at-6-051-28-on-thursday/70683504"
+    },
+    {
+      "title": "Asia-Pacific wrap: BoJ hikes to 1.5%",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high"
+    },
+    {
+      "title": "FXStreet: euro after ECB hike",
+      "url": "https://fxstreet.com/news/euro-shows-little-reaction-to-ecb-rate-hike-softer-us-dollar-lends-support-202612171356"
+    },
+    {
+      "title": "FXStreet: USD/JPY post-BoJ",
+      "url": "https://www.fxstreet.com/news/usd-jpy-price-forecast-extends-correction-in-aftermath-of-bojs-hawkish-policy-202612180554"
+    },
+    {
+      "title": "Trading Economics: Brent",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "title": "Trading Economics: copper",
+      "url": "https://tradingeconomics.com/commodity/copper"
+    },
+    {
+      "title": "Trading Economics: US 10y",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "title": "CNBC: Friday's big stock stories",
+      "url": "https://cnbc.com/2026/12/17/fridays-big-stock-stories-whats-likely-to-move-the-market.html"
+    },
+    {
+      "title": "Yahoo Finance: Asian markets into weekend",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html"
+    }
+  ],
+  "speech": "Good morning. Wall Street had a huge day on Thursday. The S and P 500 closed at 7,196, up three point one nine percent, and the Nasdaq rose four point one percent as chip stocks surged, with Nvidia up around twelve percent. This morning, futures are giving some of it back, S and P down about zero point four percent and Nasdaq down about zero point eight, after Micron beat but guided flat on margins. In Asia, the Bank of Japan raised rates to one point five percent, the highest in thirty one years, by seven votes to two, and signalled more to come. The yen barely reacted, with dollar yen around one sixty one. In Europe, indices closed higher on Thursday, with the Euro Stoxx 50 up one point seven percent. Brent rose to about eighty nine dollars on tanker attacks in the Gulf. The US ten year yield is just under five percent. Today, watch Micron's reaction at the open and Darden's earnings before the bell."
+}

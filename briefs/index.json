@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-18-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-18T06:09:57Z",
+      "headline": "Chips rip S&P +3.2%; BoJ hikes, futures fade on Micron"
+    },
+    {
       "id": "2026-12-17-evening",
       "mode": "EVENING",
       "generated_at": "2026-12-17T21:50:00Z",
