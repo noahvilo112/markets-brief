@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-18-weekly",
+      "mode": "WEEKLY",
+      "generated_at": "2026-12-18T21:45:00Z",
+      "headline": "S&P +3.2% on week as chips rebound; 10y pinned at 4.97%"
+    },
+    {
       "id": "2026-12-18-morning",
       "mode": "MORNING",
       "generated_at": "2026-12-18T06:09:57Z",

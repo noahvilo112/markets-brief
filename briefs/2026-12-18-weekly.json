@@ -1,0 +1,406 @@
+{
+  "id": "2026-12-18-weekly",
+  "mode": "WEEKLY",
+  "generated_at": "2026-12-18T21:45:00Z",
+  "headline": "S&P +3.2% on week as chips rebound; 10y pinned at 4.97%",
+  "notification": "S&P 500 +3.2% on the week to 7,292.94, Nasdaq +5.1%; 10y UST 4.974%. Next: US PCE Wed. Micron -6% on Friday.",
+  "lead": {
+    "title": "A 5.9% three-day squeeze recovered the week, but yields are the problem",
+    "body": "The S&P 500 closed at **7,292.94 (+1.34% Friday, +3.2% on the week, derived from 7,066.17)** and the Nasdaq at 24,798.46 (**+5.1%**), snapping losing streaks; the Dow closed 49,605.84. All 11 sectors rose, with consumer discretionary leading. Micron (-6.3%) and cooling chips show the AI trade is being tested, and triple witching plus slowing tax-loss selling helped. Europe ended mixed: DAX 25,479 (+1.21% Friday), CAC and FTSE both down on the week. Yields did not follow equities down: UST 10y 4.974%, 2y 4.804%, with the Fed guiding to more hikes, ECB at 2.75% and BoJ at 1.50%. The dollar is near a 21-month high (EUR/USD eighth weekly loss, USD/JPY ~161.7). Brent bounced above $88 intraday on tanker attacks. Weekly changes are computed against my 11 Dec brief closes; YTD and several settles were not verifiable."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7292.94,
+      "change_pct": 3.21,
+      "change_text": "Wk vs 7,066.17 on 11 Dec (derived); YTD not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec close",
+      "source_url": "https://piqmarkets.com/story/s-p-500-ends-friday-1-34-higher-as-all-11-sectors-rise"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 24798.46,
+      "change_pct": 5.13,
+      "change_text": "Wk vs 23,587.96 (derived); YTD not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec close",
+      "source_url": "https://piqmarkets.com/story/s-p-500-ends-friday-1-34-higher-as-all-11-sectors-rise"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 25479.0,
+      "change_pct": 0.83,
+      "change_text": "Wk vs 25,268.49 (derived; sources say ~+0.6%); YTD not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8154.32,
+      "change_pct": -0.74,
+      "change_text": "Wk vs 8,215.42 (derived); YTD not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10684.83,
+      "change_pct": -0.89,
+      "change_text": "Wk vs 10,780.24 (derived; one source has close 10,707); YTD not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 60482.35,
+      "change_pct": 5.07,
+      "change_text": "Day +1.20%; YTD not verified",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec close",
+      "source_url": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng (sources differ 21,948-22,007)",
+      "short": "Hang Seng",
+      "level": 22006.64,
+      "change_pct": null,
+      "change_text": "Day +0.61%; weekly slightly down; YTD not verified",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec close",
+      "source_url": "https://baystreet.ca/foreignmarketwrap/5089/Asia-Uniformly-Up-to-End-Week"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.804,
+      "change_pct": null,
+      "change_text": "+~4bp wk vs 4.761% on 11 Dec",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "18 Dec",
+      "source_url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 4.974,
+      "change_pct": null,
+      "change_text": "+~8bp wk vs 4.895% on 11 Dec",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "18 Dec",
+      "source_url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.176,
+      "change_pct": null,
+      "change_text": "Intraday, slightly lower; weekly not verified",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "18 Dec intraday",
+      "source_url": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-european-bond-yields-fall-update-ce7850ddd088ff2d"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": 5.015,
+      "change_pct": null,
+      "change_text": "Intraday; weekly not verified",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "18 Dec intraday",
+      "source_url": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-european-bond-yields-fall-update-ce7850ddd088ff2d"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0687,
+      "change_pct": null,
+      "change_text": "Eighth straight weekly loss (FXStreet); intraday",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec intraday",
+      "source_url": "https://www.fxstreet.com/news/euro-heads-for-eighth-straight-weekly-loss-as-hawkish-fed-contrasts-with-cautious-ecb-202612181538"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.277,
+      "change_pct": -1.2,
+      "change_text": "Intraday; ~-1.2% on week (Investing.com)",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec intraday",
+      "source_url": "https://fxstreet.com/news/pound-struggles-to-overcome-128-despite-stronger-uk-retail-sales-202612181647"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 161.68,
+      "change_pct": null,
+      "change_text": "Fourth straight weekly gain; intraday",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec intraday",
+      "source_url": "https://fxstreet.com/news/japanese-yen-heads-for-fourth-weekly-loss-despite-boj-rate-hike-202612181732"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": 0.838,
+      "change_pct": null,
+      "change_text": "Minor weekly gain; European hours",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "18 Dec intraday",
+      "source_url": "https://fxstreet.com/news/pound-struggles-to-overcome-128-despite-stronger-uk-retail-sales-202612181647"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 88.47,
+      "change_pct": null,
+      "change_text": "Intraday, not a settle; on track for >5% weekly gain",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "18 Dec 09:29 GMT",
+      "source_url": "https://unbiasedheadlines.com/article/brent-eases-to-8847-friday-still-set-for-5-weekly-gain-after-eight-tanker-day"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": 3652.0,
+      "change_pct": -2.1,
+      "change_text": "Spot 06:00 ET, vs 3,730.35 a week earlier; not a close",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "18 Dec 06:00 ET",
+      "source_url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-18-110926001.html"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 44442.08,
+      "change_pct": null,
+      "change_text": "06:30 ET; -$1,193 on the day",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "18 Dec 06:30 ET",
+      "source_url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
+    }
+  ],
+  "stories": [
+    {
+      "title": "AI/chip rebound: strengthening on price, wobbling on quality",
+      "why": "S&P +5.9% from Tuesday's close (6,893) to Friday, best three-day run since April 2025, Nasdaq +7.7%. But Friday's leader was cybersecurity (CRWD +6%), while Micron fell 6.3-6.7% on a flat guide and export-control warnings and the SOX stalled after +15.2% in two sessions. Oversold bounce plus triple witching ($8.3tn expiring) flatters it; the financing doubt that started the rout is unresolved.",
+      "url": "https://piqmarkets.com/story/s-p-500-ends-friday-1-34-higher-as-all-11-sectors-rise"
+    },
+    {
+      "title": "Global tightening: strengthening",
+      "why": "Fed at 4.00-4.25% with two more hikes expected in 2027, ECB hiked to 2.75% (third of 2026), BoJ to 1.50%, BoE held 5-4. US 10y sits at 4.974%, a hair under 5%, and November import prices +9.7% y/y keeps the hawks fed; Williams said the inflation drivers point to tighter policy. Dollar near a 21-month high.",
+      "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+    },
+    {
+      "title": "Oil and Hormuz risk premium: whipsaw, now fading as a shock",
+      "why": "Brent rebounded about 3% Wednesday and 4% Thursday off four-month lows, trading $88.47 intraday Friday and on course for a >5% weekly gain, but an analyst quoted says the tanker attacks add risk premium rather than disrupt Hormuz flows. Flow data, not headlines, is the tell.",
+      "url": "https://unbiasedheadlines.com/article/brent-eases-to-8847-friday-still-set-for-5-weekly-gain-after-eight-tanker-day"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Biggest surprise",
+      "bullets": [
+        "**Equities ripped while the 10y sat at ~4.97%.** A 5.9% three-day S&P rally with a hiking Fed, ECB and BoJ is a positioning squeeze (oversold, tax-loss selling slowing) more than a repricing of discount rates.",
+        "**BoE held 5-4** (four voted to hike) when roughly three-quarters was priced for a move, per my Thursday evening brief; sterling still near a 20-month low."
+      ]
+    },
+    {
+      "title": "Deal roundup",
+      "bullets": [
+        "**AstraZeneca / Rhythm Pharmaceuticals**: $128/share cash, ~$10.1bn equity value, plus CVR up to $14/share (~$1.1bn); 48% premium to the 3 Nov close, debt-financed, close expected H1 2027. Freshfields advises AstraZeneca; financial advisers not found in sources. Rationale: rare obesity franchise with blockbuster potential ([Fierce Pharma](https://www.fiercepharma.com/pharma/astrazeneca-inks-101b-rhythm-buyout-rare-obesity-franchise)).",
+        "**Baker Hughes subsea and flexibles sale to Expro**, $3.5bn, reported 14 Dec (advisers not found).",
+        "**First Majestic / Endeavour Silver**: US$2.6bn all-share (advisers not found).",
+        "**Renesas / Aras** (PLM software): $2.25bn definitive agreement (advisers not found). Aggregator-sourced; verify against filings.",
+        "Rocket Lab / Iridium ($8bn) cleared the FCC for a 17 Dec close ([source](https://www.acquisitionsnews.com/top-mergers-and-acquisitions/americas-december-2026))."
+      ]
+    },
+    {
+      "title": "Next week",
+      "bullets": [
+        "**The one that matters: US PCE (BEA), Wed 23 Dec**, consensus +0.3% m/m per CNBC. With the Fed guiding to two more hikes and the 10y at 5%, a hot print tests the equity bounce.",
+        "Holiday-thinned liquidity into Christmas; Euro/Gilt follow-through after ECB hike and BoE 5-4 hold.",
+        "Micron/chip follow-through and neocloud financing headlines remain the equity swing factor."
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "name": "Pernod Ricard",
+      "note": "Down about 5.3% over the week to ~€69.64 on 16 Dec, short interest rising; dividend balance paid 18 Dec",
+      "change_pct": -5.3
+    },
+    {
+      "name": "LVMH",
+      "note": "Hit six-year low 16 Dec (-3.43%), rebounded +1.5% Friday to ~€368; China demand weak",
+      "change_pct": 1.5
+    },
+    {
+      "name": "Diageo, Campari, Rémy Cointreau",
+      "note": "No verified moves or news this week",
+      "change_text": "n/a"
+    }
+  ],
+  "reading": [],
+  "sources": [
+    {
+      "title": "S&P/Nasdaq/Dow close",
+      "url": "https://piqmarkets.com/story/s-p-500-ends-friday-1-34-higher-as-all-11-sectors-rise"
+    },
+    {
+      "title": "European close",
+      "url": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/"
+    },
+    {
+      "title": "CNBC Treasury yields",
+      "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
+    },
+    {
+      "title": "Company Chronicle intraday",
+      "url": "https://thecompanychronicle.com/story/stocks-rally-third-day-sp500-up-1-5-percent-micron-slides-6-7-percent-december-18-2026"
+    },
+    {
+      "title": "Asia wrap (Nikkei)",
+      "url": "https://edgeconsultancykw.com/asia-market-wrap-18-december-2026"
+    },
+    {
+      "title": "Asia wrap (Hang Seng)",
+      "url": "https://baystreet.ca/foreignmarketwrap/5089/Asia-Uniformly-Up-to-End-Week"
+    },
+    {
+      "title": "MarketScreener yields",
+      "url": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-european-bond-yields-fall-update-ce7850ddd088ff2d"
+    },
+    {
+      "title": "Brent intraday",
+      "url": "https://unbiasedheadlines.com/article/brent-eases-to-8847-friday-still-set-for-5-weekly-gain-after-eight-tanker-day"
+    },
+    {
+      "title": "Gold",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-18-110926001.html"
+    },
+    {
+      "title": "Bitcoin",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026/"
+    },
+    {
+      "title": "FX: EUR/USD",
+      "url": "https://www.fxstreet.com/news/euro-heads-for-eighth-straight-weekly-loss-as-hawkish-fed-contrasts-with-cautious-ecb-202612181538"
+    },
+    {
+      "title": "FX: GBP/USD",
+      "url": "https://fxstreet.com/news/pound-struggles-to-overcome-128-despite-stronger-uk-retail-sales-202612181647"
+    },
+    {
+      "title": "FX: USD/JPY",
+      "url": "https://fxstreet.com/news/japanese-yen-heads-for-fourth-weekly-loss-despite-boj-rate-hike-202612181732"
+    },
+    {
+      "title": "AstraZeneca/Rhythm",
+      "url": "https://www.freshfields.com/en/our-thinking/news/news-search/2026/12/freshfields-advises-astrazeneca-on-its-$10.1bn-acquisition-of-rhythm-pharmaceuticals"
+    },
+    {
+      "title": "Deals list",
+      "url": "https://www.acquisitionsnews.com/top-mergers-and-acquisitions/americas-december-2026"
+    },
+    {
+      "title": "Pernod Ricard",
+      "url": "https://www.ideal-investisseur.fr/en/stock-news/pernod-ricard-shares-drop-5-5-in-one-week-as-short-bets-rise/31948.html"
+    },
+    {
+      "title": "LVMH",
+      "url": "https://www.ideal-investisseur.fr/en/stock-news/lvmh-shares-rebound-1-5-this-friday-as-kering-finishes-last-in-the-cac-40/32080.html"
+    }
+  ],
+  "speech": "Good evening. Here is your weekly wrap. The S&P 500 closed Friday at seven thousand two hundred ninety three, up about three point two percent on the week, with the Nasdaq up about five percent. The rally was a three day squeeze of nearly six percent from Tuesday's close, helped by oversold conditions and triple witching, even as Micron fell more than six percent on a cautious outlook. The problem is rates. The ten year Treasury yield is four point nine seven percent, just under five, with the Fed guiding to more hikes, the ECB at two point seven five, and the Bank of Japan at one point five. The Bank of England held on a five to four vote. The dollar is near a twenty one month high. Brent bounced above eighty eight dollars on tanker attacks. In deals, AstraZeneca agreed to buy Rhythm Pharmaceuticals for about ten point one billion dollars, with Freshfields advising. Next week, the key release is US PCE on Wednesday, expected at plus zero point three percent. Financial Times links and podcasts could not be verified this run."
+}
