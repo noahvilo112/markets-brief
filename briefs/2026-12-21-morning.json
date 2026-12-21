@@ -1,0 +1,395 @@
+{
+ "id": "2026-12-21-morning",
+ "mode": "MORNING",
+ "generated_at": "2026-12-21T06:10:00Z",
+ "headline": "Risk-on into Anthropic's Nasdaq-100 entry; 10y at 4.98%",
+ "notification": "Asia up: Nikkei +1.3%, HSI +0.7% after S&P +1.46% Fri. 10y UST 4.98%, USD/JPY 161.7. Anthropic joins Nasdaq-100 today.",
+ "lead": {
+  "title": "Third straight Wall St rally carries into Asia; rates, not equities, are the constraint",
+  "body": "S&P 500 closed Friday at **7,301.33 (+1.46%, +3.33% on the week)** and Nasdaq at **24,888.18 (+1.92%)**; Nikkei and Hang Seng are +1.3% and +0.7% as of ~02:30 GMT. The backdrop is unchanged: **10y UST 4.98%, 2y 4.81%**, Fed hiked this month, BOJ hiked to 1.5%, yet USD/JPY sits at 161.73 and the dollar index near 106. Equities are rallying through a ~5% 10y; Wednesday's PCE is the next test."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "S&P 500",
+   "short": "S&P 500",
+   "level": 7301.33,
+   "change_pct": 1.46,
+   "change_text": "+3.33% w/w",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Fri 18 Dec close",
+   "source_url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Composite",
+   "short": "Nasdaq",
+   "level": 24888.18,
+   "change_pct": 1.92,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Fri 18 Dec close",
+   "source_url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50",
+   "short": "Euro Stoxx 50",
+   "level": 6121,
+   "change_pct": 1.15,
+   "change_text": "",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Fri 18 Dec close",
+   "source_url": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides"
+  },
+  {
+   "group": "Equities",
+   "name": "DAX",
+   "short": "DAX",
+   "level": null,
+   "change_pct": null,
+   "change_text": "Sources conflict",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": null
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": null,
+   "change_pct": null,
+   "change_text": "Sources conflict",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": null
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100",
+   "short": "FTSE 100",
+   "level": 10684.84,
+   "change_pct": 0.8,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Fri 18 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Nikkei 225",
+   "short": "Nikkei",
+   "level": 61236.37,
+   "change_pct": 1.3,
+   "change_text": "Intraday",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec ~02:30 GMT",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng",
+   "short": "Hang Seng",
+   "level": 22153.33,
+   "change_pct": 0.7,
+   "change_text": "Intraday",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec ~02:30 GMT",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 2y",
+   "short": "UST 2y",
+   "level": 4.81,
+   "change_pct": null,
+   "change_text": "0bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "Fri 18 Dec close",
+   "source_url": "https://www.bondstats.org/daily/2026-12-18/"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 10y",
+   "short": "UST 10y",
+   "level": 4.98,
+   "change_pct": null,
+   "change_text": "-1bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "Fri 18 Dec close",
+   "source_url": "https://www.bondstats.org/daily/2026-12-18/"
+  },
+  {
+   "group": "Rates",
+   "name": "Bund 10y",
+   "short": "Bund 10y",
+   "level": 3.18,
+   "change_pct": null,
+   "change_text": "0bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "Fri 18 Dec close",
+   "source_url": "https://tradingeconomics.com/germany/government-bond-yield"
+  },
+  {
+   "group": "Rates",
+   "name": "Gilt 10y",
+   "short": "Gilt 10y",
+   "level": 5.02,
+   "change_pct": null,
+   "change_text": "-3bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "Fri 18 Dec ~16:00",
+   "source_url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": 1.0684,
+   "change_pct": null,
+   "change_text": "vs 1.0686 prior",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec early Asia",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": 1.2781,
+   "change_pct": null,
+   "change_text": "vs 1.2783 prior",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec early Asia",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": 161.73,
+   "change_pct": null,
+   "change_text": "vs 161.64 prior",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec early Asia",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": 0.836,
+   "change_pct": null,
+   "change_text": "83.60p vs 83.59p",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec early Asia",
+   "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent",
+   "short": "Brent",
+   "level": 90.69,
+   "change_pct": 0.7,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "Mon 21 Dec 05:15 GMT",
+   "source_url": "https://abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold",
+   "short": "Gold",
+   "level": 3667,
+   "change_pct": 0.3,
+   "change_text": "Second weekly loss",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "Mon 21 Dec 05:15 GMT",
+   "source_url": "https://abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper",
+   "short": "Copper",
+   "level": 5.4469,
+   "change_pct": 0.82,
+   "change_text": "$/lb",
+   "decimals": 4,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "Mon 21 Dec 06:05 GMT",
+   "source_url": "https://tickerprofile.com/commodities"
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": 45627,
+   "change_pct": -1.7,
+   "change_text": "",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "Mon 21 Dec 05:15 GMT",
+   "source_url": "https://abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Chip export curbs: House vote expected today",
+   "why": "US senators passed three bills tightening chip-export controls; House outcome uncertain. Micron fell 6.2% Friday despite a record quarter (guide $68.0bn ±1.5bn). Markets shrugged so far, but Chinese retaliation is the tail risk for the AI trade.",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "title": "Anthropic enters the Nasdaq-100 before today's open",
+   "why": "Fast-entry inclusion; ANT closed +12.8% Friday. JPMorgan est. ~$12.7bn of passive buying. SpaceX fell nearly 7% on its own inclusion day, so front-running risk is two-way.",
+   "url": "https://news.bloombergtax.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
+  },
+  {
+   "title": "Rates and yen: BOJ hiked, yen still weak",
+   "why": "BOJ raised to highest in ~three decades; USD/JPY is still 161.73. With the 10y near 5% and the Fed still tightening, carry is intact. Brent ~$90.7 on Red Sea/Houthi escalation adds an inflation leg ahead of Wednesday's PCE.",
+   "url": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Overnight",
+   "bullets": [
+    "Asia up after Wall St: **Nikkei 61,236 (+1.3%)**, **Hang Seng 22,153 (+0.7%)**, Kospi +1.0%, Shanghai +0.2% (~02:30 GMT) ([Yahoo](https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html)).",
+    "FX flat: EUR/USD 1.0684, GBP/USD 1.2781, USD/JPY 161.73, EUR/GBP 0.8360.",
+    "Brent $90.69 (+0.7%) on Houthi/Saudi-coalition strikes; gold ~$3,667, weighed by dollar and yields ([ABC](https://abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310)); BTC $45,627 (-1.7%).",
+    "US futures: not verified (conflicting widget data), so omitted.",
+    "Credit: nothing material verified."
+   ]
+  },
+  {
+   "title": "Calendar",
+   "bullets": [
+    "Thin day: **China LPR** (expected unchanged at 3% / 3.5%, 19th month) and **ECB's Lane** speaking ([Newsquawk](https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026)).",
+    "No major US release or consensus verified for today; House chip-export vote expected.",
+    "Wed: US **PCE** (headline flat m/m, core +0.2% forecast), final Q3 GDP 4.3% forecast ([Trading Economics](https://tradingeconomics.com/articles/12182026183700.htm)). US early close Thu, shut Fri."
+   ]
+  },
+  {
+   "title": "Underpriced / overlooked",
+   "bullets": [
+    "**Yen intervention risk.** My read: BOJ hiked and USD/JPY still rose to 161.7, so the market is treating the hike as insufficient versus a ~5% US 10y. Spot at these levels with a freshly hawkish BOJ makes a sharp reversal on thin holiday liquidity a plausible tail that carry positioning doesn't price. Judgment, not a sourced consensus."
+   ]
+  },
+  {
+   "title": "Interview angle",
+   "bullets": [
+    "**Anthropic's Nasdaq-100 fast entry.** Take: Fast Entry compresses the usual seasoning period, so index demand (~$12.7bn est.) arrives while float is still small and a lock-up has just expired; the pop is already in Friday's +12.8%, so the trade is flow, not fundamentals. It also shows how passive vehicles concentrate AI risk in cap-weighted benchmarks.",
+    "Likely follow-up: *Why did SpaceX fall ~7% on its inclusion day, and what does that say about front-running index events?*"
+   ]
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Diageo",
+   "note": "Guinness distribution deal with Carlsberg; shares -1.11% on 15/17 Dec per one source (below 2% threshold, price data conflicting)",
+   "change_text": "-1.1%"
+  }
+ ],
+ "reading": [
+  {
+   "type": "article",
+   "title": "FT: no verified link this run",
+   "url": "https://www.ft.com",
+   "why": "FT search/fetch was not accessible in this run, so no FT article link could be verified. Not guessing one."
+  },
+  {
+   "type": "podcast",
+   "title": "Odd Lots: Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027 (18 Dec)",
+   "url": "https://podscan.fm/podcasts/odd-lots-1/episodes/goldmans-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-1",
+   "why": "Goldman's house view on 2027 equities and growth: useful framing for outlook questions in IB interviews."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo: Asian stocks start week on front foot",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html"
+  },
+  {
+   "title": "ABC live markets blog 21 Dec",
+   "url": "https://abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+  },
+  {
+   "title": "Company Chronicle: US close 18 Dec",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+  },
+  {
+   "title": "Hyperdash: close 18 Dec",
+   "url": "https://hyperdash.com/news/tech-leads-stocks-higher-as-bank-of-japan-hikes-and-gold-slides"
+  },
+  {
+   "title": "Bondstats: UST yields 18 Dec",
+   "url": "https://www.bondstats.org/daily/2026-12-18/"
+  },
+  {
+   "title": "Ticker Profile commodities",
+   "url": "https://tickerprofile.com/commodities"
+  },
+  {
+   "title": "Trading Economics: Germany 10y",
+   "url": "https://tradingeconomics.com/germany/government-bond-yield"
+  },
+  {
+   "title": "Trading Economics: UK 10y",
+   "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+  },
+  {
+   "title": "Newsquawk weekly calendar",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+  },
+  {
+   "title": "Trading Economics week ahead",
+   "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+  },
+  {
+   "title": "Bloomberg Tax: Anthropic Nasdaq-100",
+   "url": "https://news.bloombergtax.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
+  },
+  {
+   "title": "Podscan Odd Lots",
+   "url": "https://podscan.fm/podcasts/3975525"
+  }
+ ],
+ "speech": "Good morning. Asia is higher after a third straight Wall Street rally. The S and P 500 closed Friday at seven thousand three hundred and one, up one point four six percent, and the Nasdaq rose one point nine percent. The Nikkei is up about one point three percent and the Hang Seng about zero point seven. The constraint remains rates. The ten year Treasury yield is four point nine eight percent, the two year four point eight one, even after the Fed and the Bank of Japan both hiked. Dollar yen is around one sixty one point seven, so the yen has not responded to the B.O.J. Brent is near ninety dollars seventy on Red Sea tensions. Today is thin on data, with China's loan prime rate and the E.C.B.'s Lane. Watch the House vote on chip export controls, and Anthropic joining the Nasdaq one hundred at the open. Wednesday's P.C.E. inflation print is the next big test. I could not verify an F.T. link this morning."
+}
