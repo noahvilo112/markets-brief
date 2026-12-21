@@ -1,0 +1,376 @@
+{
+ "id": "2026-12-21-evening",
+ "mode": "EVENING",
+ "generated_at": "2026-12-21T21:45:00Z",
+ "headline": "10y UST tops 5% but S&P +0.66%; Anthropic sinks on debut",
+ "notification": "S&P 500 +0.66% to 7,349, 4th straight gain, as 10y UST topped 5.01%. Anthropic slid ~7-10% on Nasdaq-100 debut. Gold -1.13%, BTC -3.4%.",
+ "lead": {
+  "title": "Equities shrug off a 5% 10-year; the index-inclusion trade cracked in Anthropic",
+  "body": "S&P 500 closed at **7,349.16 (+0.66%)** and Nasdaq at **25,017.28 (+0.52%)**, a fourth straight gain, while the **10y UST rose to 5.01% (+3bp)**, above 5% for the first time in two weeks, with the 30y at 5.40%. Gold fell 1.13% to $3,636 and bitcoin 3.39% to $44,790: the rates and dollar squeeze is hitting non-yielders, not equities. In Europe the DAX led (+1.26%, 25,786.97). Anthropic fell roughly 7-10% on its first day in the Nasdaq-100: front-run index buying faded, as SpaceX also showed. The test is Wednesday's PCE (Fed hike odds for January ~83% per CME FedWatch, cited by ProfileNews)."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "S&P 500",
+   "short": "S&P 500",
+   "level": 7349.16,
+   "change_pct": 0.66,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Composite",
+   "short": "Nasdaq",
+   "level": 25017.28,
+   "change_pct": 0.52,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50",
+   "short": "Euro Stoxx 50",
+   "level": 6160.26,
+   "change_pct": 0.65,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec close",
+   "source_url": "https://edgeconsultancykw.com/europe-market-wrap-21-december-2026/"
+  },
+  {
+   "group": "Equities",
+   "name": "DAX",
+   "short": "DAX",
+   "level": 25786.97,
+   "change_pct": 1.26,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec close",
+   "source_url": "https://edgeconsultancykw.com/europe-market-wrap-21-december-2026/"
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": 8221.56,
+   "change_pct": 0.82,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec close",
+   "source_url": "https://edgeconsultancykw.com/europe-market-wrap-21-december-2026/"
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100",
+   "short": "FTSE 100",
+   "level": 10753.45,
+   "change_pct": 0.64,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec close",
+   "source_url": "https://edgeconsultancykw.com/europe-market-wrap-21-december-2026/"
+  },
+  {
+   "group": "Equities",
+   "name": "Nikkei 225",
+   "short": "Nikkei",
+   "level": null,
+   "change_pct": 1.6,
+   "change_text": "Level not verified",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec, ~16:15 AEDT",
+   "source_url": "https://abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng",
+   "short": "Hang Seng",
+   "level": null,
+   "change_pct": 0.9,
+   "change_text": "Level not verified",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec, ~16:15 AEDT",
+   "source_url": "https://abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 2y",
+   "short": "UST 2y",
+   "level": null,
+   "change_pct": null,
+   "change_text": "Not verified",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "not verified",
+   "source_url": null
+  },
+  {
+   "group": "Rates",
+   "name": "UST 10y",
+   "short": "UST 10y",
+   "level": 5.01,
+   "change_pct": null,
+   "change_text": "+3bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "Mon 21 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
+  },
+  {
+   "group": "Rates",
+   "name": "Bund 10y",
+   "short": "Bund 10y",
+   "level": null,
+   "change_pct": null,
+   "change_text": "Not verified",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "not verified",
+   "source_url": null
+  },
+  {
+   "group": "Rates",
+   "name": "Gilt 10y",
+   "short": "Gilt 10y",
+   "level": null,
+   "change_pct": null,
+   "change_text": "Not verified",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "not verified",
+   "source_url": null
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": 1.0686,
+   "change_pct": null,
+   "change_text": "21-month low area",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec, intraday (untimed)",
+   "source_url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": 1.278,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec, intraday (untimed)",
+   "source_url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982"
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": 161.7,
+   "change_pct": null,
+   "change_text": "162 hit last week",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "Mon 21 Dec, intraday (untimed)",
+   "source_url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": null,
+   "change_pct": null,
+   "change_text": "Not verified",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": null
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent",
+   "short": "Brent",
+   "level": 90.08,
+   "change_pct": null,
+   "change_text": "Intraday, 07:11 EST",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "Mon 21 Dec 07:11 EST (not a settle)",
+   "source_url": "https://www.profilenews.com/en/gold-and-oil-prices-december-21-2026/"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold",
+   "short": "Gold",
+   "level": 3636.3,
+   "change_pct": -1.13,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "Mon 21 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper (LME 3m)",
+   "short": "Copper",
+   "level": 12056,
+   "change_pct": null,
+   "change_text": "$/t, intraday",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "Mon 21 Dec 11:35 CET",
+   "source_url": "https://aktiencheck.de/en/artikel/industriemetalle-zinn-kupfer-aluminium-lme-weihnachtswoche-21-12-2026"
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": 44789.89,
+   "change_pct": -3.39,
+   "change_text": "",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "Mon 21 Dec close",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
+  }
+ ],
+ "stories": [
+  {
+   "title": "10y UST above 5% and equities still rise",
+   "why": "Yield +3bp to 5.01%, 30y 5.40%, with January hike odds ~83% (CME FedWatch via ProfileNews). Equity multiples are being sustained by tech; the pressure showed up in gold (-1.13%) and BTC (-3.39%). Fragile ahead of Wednesday's PCE.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
+  },
+  {
+   "title": "Anthropic's Nasdaq-100 debut: index buying fades",
+   "why": "Down about 7% by afternoon (down 10%+ early), after +13% Friday into inclusion; JPMorgan had estimated ~$12.7bn of forced buying. Pop-then-drop pattern: the flow was priced in before the effective date. No verified closing price.",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/"
+  },
+  {
+   "title": "Imperial Brands rejects fourth Altria/JT approach",
+   "why": "\u00a339.77/share (\u00a338.50 cash plus up to \u00a31.27 dividends), about \u00a329.87bn, 31.3% premium to the pre-approach price; board said it significantly undervalues. Shares fell nearly 5% to \u00a334.01, so the market doubts a deal at this level. Deadline Thursday; Jefferies expects agreement above \u00a340.",
+   "url": "https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-38bn-takeover-bid-from-altria-japan-tobacco-328920"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Versus the morning call",
+   "bullets": [
+    "Morning framed rates, not equities, as the constraint and flagged Wednesday's PCE. **Right on direction:** the 10y broke 5% (5.01%) and gold/BTC sold off. **Wrong on the equity read-through:** it implied limited upside through a 5% 10y, yet the S&P rose again (+0.66%) and the DAX jumped 1.26%.",
+    "**Anthropic**: the morning interview angle (flow, not fundamentals; SpaceX precedent) played out: the stock fell about 7-10% intraday.",
+    "**Brent**: morning cited ~$90.7 on Red Sea/Houthi escalation. Intraday Brent was $90.08 (07:11 EST); WTI closed at 81.78 (+1.35%) on Iran/Houthi attacks ([Yahoo](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html)).",
+    "**Yen intervention tail**: USD/JPY ~161.70, below the 162 high from last week; not triggered today.",
+    "Not verified: Nikkei/HSI levels, UST 2y, Bund, Gilt, EUR/GBP, Brent settlement, closing Anthropic price."
+   ]
+  },
+  {
+   "title": "Deals and corporate news",
+   "bullets": [
+    "**Imperial Brands**: fourth Altria/Japan Tobacco proposal rejected, see above. Advisers not named in the source ([ESM](https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-38bn-takeover-bid-from-altria-japan-tobacco-328920)).",
+    "**Capital One** to buy Cars.com for about $993m in cash; Cars.com +33% early. Advisers not reported ([Yahoo](https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html)).",
+    "**Berkshire Hathaway** bought ~3.8m Delta shares (~$308m), stake now ~10.6%.",
+    "**AST SpaceMobile** up as much as 20% on a partnership with an AT&T/Verizon/T-Mobile joint venture.",
+    "**Chip export controls**: Senate-passed bill tightening China curbs goes to the House; the market shrugged."
+   ]
+  },
+  {
+   "title": "Watch tomorrow",
+   "bullets": [
+    "Imperial Brands: any raised Altria/JT proposal before Thursday's deadline.",
+    "10y UST holding above 5%; Wednesday 13:30 GMT US November PCE (headline forecast 3.6% y/y) and final Q3 GDP ([DailyForex](https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982)).",
+    "USD/JPY near 162: intervention risk on thin holiday liquidity.",
+    "Anthropic day two: does index-flow selling continue?",
+    "US early close Wednesday, closed Thursday for Christmas."
+   ]
+  }
+ ],
+ "watchlist": [],
+ "reading": [
+  {
+   "type": "article",
+   "title": "FT: no verified link this run",
+   "url": "https://www.ft.com",
+   "why": "FT could not be searched or fetched in this run, so no FT article link could be verified. Not guessing one."
+  },
+  {
+   "type": "podcast",
+   "title": "FT Unhedged: Do dead robots bounce? (17 Dec)",
+   "url": "https://shows.acast.com/unhedged/episodes",
+   "why": "Martin and Armstrong on whether the AI/tech rally is a turnaround or a bounce, the same question Anthropic's debut raised today. Episode list page; the specific episode is not a verified direct link, and it is older than 24h."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance live: US close 21 Dec",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
+  },
+  {
+   "title": "The Edge: Europe market wrap 21 Dec",
+   "url": "https://edgeconsultancykw.com/europe-market-wrap-21-december-2026/"
+  },
+  {
+   "title": "ABC: Asia and commodities snapshot",
+   "url": "https://abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+  },
+  {
+   "title": "ProfileNews: gold and oil 21 Dec",
+   "url": "https://www.profilenews.com/en/gold-and-oil-prices-december-21-2026/"
+  },
+  {
+   "title": "DailyForex: Forex today 21 Dec",
+   "url": "https://www.dailyforex.com/forex-news/2026/12/forex-today-21-december-2026/252982"
+  },
+  {
+   "title": "Aktiencheck: LME copper 21 Dec",
+   "url": "https://aktiencheck.de/en/artikel/industriemetalle-zinn-kupfer-aluminium-lme-weihnachtswoche-21-12-2026"
+  },
+  {
+   "title": "ESM: Imperial Brands rejects bid",
+   "url": "https://www.esmmagazine.com/a-brands/imperial-brands-rejects-latest-38bn-takeover-bid-from-altria-japan-tobacco-328920"
+  },
+  {
+   "title": "BNN Bloomberg: Anthropic Nasdaq-100 debut",
+   "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test/"
+  },
+  {
+   "title": "Unhedged episodes (Acast)",
+   "url": "https://shows.acast.com/unhedged/episodes"
+  }
+ ],
+ "speech": "Good evening. Wall Street closed higher for a fourth straight session. The S and P 500 rose point six six percent to seven thousand three hundred and forty nine, and the Nasdaq added half a percent to just over twenty five thousand. The surprise was the ten year Treasury yield, which climbed above five percent for the first time in two weeks, to five point oh one. Equities ignored it. Gold fell one point one percent and bitcoin dropped more than three percent, so the pressure landed on assets that pay nothing. In Europe the DAX led with a one point two six percent gain. Anthropic fell roughly seven to ten percent on its first day in the Nasdaq one hundred, as the index buying that had driven Friday's rally faded. Imperial Brands rejected a fourth bid from Altria and Japan Tobacco, valued at about thirty billion pounds, and its shares fell nearly five percent. Tomorrow, watch whether Altria raises before Thursday's deadline, and Wednesday's PCE inflation print, with markets pricing about an eighty three percent chance of a January Fed hike."
+}
