@@ -1,0 +1,388 @@
+{
+ "id": "2026-12-22-evening",
+ "mode": "EVENING",
+ "generated_at": "2026-12-22T21:55:00Z",
+ "headline": "Chips drag Nasdaq -1.08%; 10y holds 5%; confidence misses",
+ "notification": "Nasdaq -1.08%, S&P -0.42% as chip export bills pass; 10y UST ~5.01% ahead of Wed PCE. Consumer confidence 92.2 vs 103.3 exp.",
+ "lead": {
+  "title": "Chip export bills end the Nasdaq's four-day run; 10y stays above 5% into PCE",
+  "body": "Congress cleared the chip export-control bills and the SMH ETF fell 4% (AMD -5%+); Nvidia lost 4% after S&P Global cut its rating to AA- from AA. **Nasdaq -1.08% to 24,745.98, S&P 500 -0.42% to 7,318.07**, Dow flat (-0.04%). Rates were the second leg: the 10y held just above **5%** with a January hike priced at ~85% (CME FedWatch), and December consumer confidence printed **92.2 vs 103.3 expected**, a stagflation-flavoured miss. Wednesday's November PCE (consensus flat m/m, 3.7% y/y) is now the swing event. Europe shrugged off the chip hit: STOXX 600 +0.53%, banks offsetting tech."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "Nikkei 225",
+   "short": "Nikkei",
+   "level": 61013.6,
+   "change_pct": -0.69,
+   "change_text": "Tue close",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://squawknews.com/news/1131807-asian-markets-close-nikkei-0-7-hang-seng-0-1-shanghai-0-6-kospi-2-2"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng",
+   "short": "Hang Seng",
+   "level": 22230.68,
+   "change_pct": 0.07,
+   "change_text": "Tue close; HS Tech -2.66%",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://squawknews.com/news/1131807-asian-markets-close-nikkei-0-7-hang-seng-0-1-shanghai-0-6-kospi-2-2"
+  },
+  {
+   "group": "Equities",
+   "name": "S&P 500",
+   "short": "S&P 500",
+   "level": 7318.07,
+   "change_pct": -0.42,
+   "change_text": "Tue close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close (4:21pm ET)",
+   "source_url": "https://cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Composite",
+   "short": "Nasdaq",
+   "level": 24745.98,
+   "change_pct": -1.08,
+   "change_text": "Tue close; ends 4-day run",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close (4:21pm ET)",
+   "source_url": "https://cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50",
+   "short": "Euro Stoxx 50",
+   "level": 6173.03,
+   "change_pct": 0.21,
+   "change_text": "Tue close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://finanzen.at/nachrichten/aktien/aktien-europa-schluss-anleger-bleiben-optimistisch-1036850850"
+  },
+  {
+   "group": "Equities",
+   "name": "DAX",
+   "short": "DAX",
+   "level": null,
+   "change_pct": 0.64,
+   "change_text": "Tue close; level not verified",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us"
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": null,
+   "change_pct": 0.55,
+   "change_text": "Tue close; level not verified",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us"
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100",
+   "short": "FTSE 100",
+   "level": 10802.32,
+   "change_pct": 0.45,
+   "change_text": "Tue close; Reckitt -7.7%",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://finanzen.at/nachrichten/aktien/aktien-europa-schluss-anleger-bleiben-optimistisch-1036850850"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 2y",
+   "short": "UST 2y",
+   "level": 4.848,
+   "change_pct": null,
+   "change_text": "<1bp lower; morning quote, close not verified",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "22 Dec (CNBC AM update)",
+   "source_url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 10y",
+   "short": "UST 10y",
+   "level": 5.011,
+   "change_pct": null,
+   "change_text": "<1bp higher; held just above 5% at close",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "22 Dec (CNBC AM update)",
+   "source_url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+  },
+  {
+   "group": "Rates",
+   "name": "Bund 10y",
+   "short": "Bund 10y",
+   "level": 3.224,
+   "change_pct": null,
+   "change_text": "+1.8bp; midday, not close",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "22 Dec ~10:14 CET (Tradeweb)",
+   "source_url": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-eurozone-bond-yields-edge-higher-ce7850d3de8bf326"
+  },
+  {
+   "group": "Rates",
+   "name": "Gilt 10y",
+   "short": "Gilt 10y",
+   "level": 5.039,
+   "change_pct": null,
+   "change_text": "+0.8bp; midday, not close",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "22 Dec midday",
+   "source_url": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-eurozone-bond-yields-edge-higher-ce7850d3de8bf326"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": 1.0687,
+   "change_pct": 0.21,
+   "change_text": "early Europe, not close",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec early Europe",
+   "source_url": "https://fxstreet.com/news/eur-usd-price-forecast-ai-inflows-into-us-warn-of-10th-straight-weekly-loss-202612220549"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified"
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": 161.65,
+   "change_pct": null,
+   "change_text": "intraday, intervention wariness below 162",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec intraday",
+   "source_url": "https://fxstreet.com/news/japanese-yen-struggles-for-traction-amid-hawkish-fed-outlook-202612221256"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified"
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent",
+   "short": "Brent",
+   "level": 93.9,
+   "change_pct": 3.6,
+   "change_text": "settle per single source; Hormuz/tanker attacks",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "22 Dec settle",
+   "source_url": "https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold",
+   "short": "Gold",
+   "level": 3599.84,
+   "change_pct": -0.51,
+   "change_text": "snapshot, not settle; near 3-week low",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "22 Dec snapshot (TE)",
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper",
+   "short": "Copper",
+   "level": 5.41,
+   "change_pct": -0.09,
+   "change_text": "$/lb snapshot, not settle",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "22 Dec snapshot (TE)",
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": 44884,
+   "change_pct": null,
+   "change_text": "intraday; ETF outflows ~$902m on the week",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "22 Dec intraday",
+   "source_url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-22-2026-btc-trades-at-4153-lakh-44884-is-bitcoin-heading-for-a-major-price-move-next-check-latest-bitcoin-price-market-trends-more-339477/"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Chip export bills pass; SMH -4%, Nvidia downgraded by S&P",
+   "why": "Senate and House cleared the bills; ASML warned of supply-chain disruption in China, Kospi -2.2%, HS Tech -2.66%. Rating cut on Nvidia over alleged export-control violations adds a credit angle to the AI-capex story.",
+   "url": "https://cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "10y stays above 5%; consumer confidence 92.2 vs 103.3",
+   "why": "Weak demand data against a Fed expected to hike in January (~85%) means PCE can't be read as a clean 'good news is bad news' day; a hot print validates the hike, a soft one meets a weakening consumer.",
+   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+  },
+  {
+   "title": "Imperial Brands rejects fourth Altria/JT approach (up to £29.87bn)",
+   "why": "£38.50 cash plus up to £1.27 dividends per share; shares closed -4.7% Monday at ~£34 as a top-100 holder demanded ~£52. Bidders must firm up or walk by 17:00 GMT on 24 Dec.",
+   "url": "https://www.japantimes.co.jp/business/2026/12/22/companies/imperial-rejects-jt-fourth-takeover-offer/"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Versus the morning call",
+   "bullets": [
+    "**Tech downside was underestimated.** Morning flagged Nasdaq-100 futures -0.57% and S&P -0.13%; cash closed Nasdaq **-1.08%**, S&P **-0.42%**, so the pre-market discount roughly doubled by the close.",
+    "**Wrong on the Imperial detail:** the morning brief called Monday's approach the third (~£28.8bn). Reports now describe it as the fourth, at up to £29.87bn.",
+    "**Right:** 10y held above 5% (~5.01%); Asia closes landed close to provisional (Nikkei -0.69% vs -0.48% intraday; Hang Seng +0.07% vs +0.13%). Consumer confidence had no consensus in the morning; the 92.2 vs 103.3 miss was the unflagged macro surprise.",
+    "Morning's 'credit underpriced' thesis gains support from the Nvidia downgrade, though I did not verify any HY/IG spread move today."
+   ]
+  },
+  {
+   "title": "Deals and corporate news",
+   "bullets": [
+    "**Imperial Brands:** fourth Altria/Japan Tobacco proposal rejected; chair John Rishton said it fails to reflect value ([Japan Times](https://www.japantimes.co.jp/business/2026/12/22/companies/imperial-rejects-jt-fourth-takeover-offer/)). No advisers named in what I retrieved.",
+    "**Capital One / Cars.com:** merger agreement, $1.46bn, signed 21 Dec; advisers not reported in the source retrieved.",
+    "**Sprott / Yellow Cake:** advanced talks at £1.46bn cash; Bacchus Capital advises Yellow Cake, Cantor Fitzgerald Canada advises Sprott.",
+    "**Elliott / Amrize:** 3.26% stake disclosed, shares +~6% pre-market ([CNBC](https://cnbc.com/2026/12/21/stock-market-today-live-updates.html)).",
+    "**Reckitt** -7.7% on a China-led 2026 revenue cut; **ASML** warned on China service disruption."
+   ]
+  },
+  {
+   "title": "Watch tomorrow",
+   "bullets": [
+    "**November PCE:** consensus flat m/m, 3.7% y/y headline; core consensus not retrieved.",
+    "Chip follow-through: whether the SMH -4% day extends, and presidential signature on the export bills.",
+    "Brent after the tanker-attack spike (~$93.90 on one source); USD/JPY near 162 intervention zone.",
+    "Imperial: bidder response ahead of the 24 Dec 17:00 GMT deadline; US cash closes 2pm ET Thursday."
+   ]
+  }
+ ],
+ "watchlist": [],
+ "reading": [
+  {
+   "type": "article",
+   "title": "No verified FT link this run",
+   "url": "https://www.ft.com/",
+   "why": "No Lex, Unhedged or Alphaville piece dated in the last 24h came back from search; not guessing a link."
+  },
+  {
+   "type": "podcast",
+   "title": "Odd Lots: Goldman's Hatzius and Snider on the 2027 outlook (18 Dec)",
+   "url": "https://www.bloomberg.com/originals/series/odd-lots",
+   "why": "Goldman's macro view on stocks and the economy into 2027, useful framing for the rates/AI-capex tension. Link is the series page; the specific episode URL was not verified."
+  }
+ ],
+ "sources": [
+  {
+   "title": "CNBC live blog, close 22 Dec",
+   "url": "https://cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "CNBC Treasury yields 22 Dec",
+   "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html"
+  },
+  {
+   "title": "Squawk Asian close",
+   "url": "https://squawknews.com/news/1131807-asian-markets-close-nikkei-0-7-hang-seng-0-1-shanghai-0-6-kospi-2-2"
+  },
+  {
+   "title": "finanzen.at / dpa-AFX Europe close",
+   "url": "https://finanzen.at/nachrichten/aktien/aktien-europa-schluss-anleger-bleiben-optimistisch-1036850850"
+  },
+  {
+   "title": "investingLive European close",
+   "url": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us"
+  },
+  {
+   "title": "MarketScreener bond yields",
+   "url": "https://www.marketscreener.com/news/u-s-treasury-yields-little-changed-eurozone-bond-yields-edge-higher-ce7850d3de8bf326"
+  },
+  {
+   "title": "FXStreet EUR/USD",
+   "url": "https://fxstreet.com/news/eur-usd-price-forecast-ai-inflows-into-us-warn-of-10th-straight-weekly-loss-202612220549"
+  },
+  {
+   "title": "FXStreet USD/JPY",
+   "url": "https://fxstreet.com/news/japanese-yen-struggles-for-traction-amid-hawkish-fed-outlook-202612221256"
+  },
+  {
+   "title": "GlobalEye24 Brent",
+   "url": "https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566"
+  },
+  {
+   "title": "Trading Economics commodities",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "title": "Sunday Guardian BTC",
+   "url": "https://sundayguardianlive.com/business/bitcoin-price-today-december-22-2026-btc-trades-at-4153-lakh-44884-is-bitcoin-heading-for-a-major-price-move-next-check-latest-bitcoin-price-market-trends-more-339477/"
+  },
+  {
+   "title": "Japan Times Imperial",
+   "url": "https://www.japantimes.co.jp/business/2026/12/22/companies/imperial-rejects-jt-fourth-takeover-offer/"
+  },
+  {
+   "title": "Marketscreener Sprott/Yellow Cake",
+   "url": "https://www.marketscreener.com/news/sprott-asset-management-lp-announces-advanced-discussions-to-acquire-yellow-cake-plc-ce7850d3d188f523"
+  }
+ ],
+ "speech": "Good evening. Chip stocks led Wall Street lower after Congress passed export control bills. The Nasdaq fell one point oh eight percent to twenty four thousand seven hundred forty six, ending a four day winning streak, and the S and P five hundred lost point four two percent to seven thousand three hundred eighteen. The semiconductor ETF dropped four percent, and S and P Global cut Nvidia's credit rating a notch to double A minus. The ten year Treasury yield held just above five percent, and consumer confidence came in at ninety two point two, far below the one hundred three expected. This morning's call underestimated the tech selloff, since Nasdaq futures were down only about half a percent. Europe held up, with the Euro Stoxx fifty up point two one percent. In deals, Imperial Brands rejected a fourth approach from Altria and Japan Tobacco, valued at up to twenty nine point nine billion pounds, with a Christmas Eve deadline. Tomorrow, November PCE inflation is the key release, expected at three point seven percent year on year."
+}
