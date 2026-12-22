@@ -1,0 +1,377 @@
+{
+ "id": "2026-12-22-morning",
+ "mode": "MORNING",
+ "generated_at": "2026-12-22T06:12:00Z",
+ "headline": "10y UST back above 5%; PCE Wed; Imperial bid deadline Thu",
+ "notification": "UST 10y 5.016%, 2y 4.86% ahead of Wed PCE; Nasdaq futs -0.57% on chip export curbs. Imperial bid deadline Thu.",
+ "lead": {
+  "title": "Yields back above 5% into Wednesday's PCE, while chip export curbs hit Asian tech",
+  "body": "UST 10y closed Monday at **5.016%** (+4bp) and the 2y at **4.860%**, with the Fed having hiked in December and CME FedWatch showing ~85% odds of another quarter-point in January. November PCE (Wed) is expected at **3.7% y/y**, so the print matters more than anything today. Overnight, the Senate unanimously passed chip export-control legislation; Kospi fell 2.24% (SK Hynix -5.17%) and Nasdaq-100 futures are **-0.57%** vs S&P -0.13%. Cash S&P closed Monday at 7,349.16 (+0.66%), a fourth straight gain."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "Nikkei 225",
+   "short": "Nikkei",
+   "level": null,
+   "change_pct": -0.48,
+   "change_text": "Tue intraday, provisional",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec early (provisional)",
+   "source_url": "https://cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng",
+   "short": "Hang Seng",
+   "level": null,
+   "change_pct": 0.13,
+   "change_text": "Tue intraday, provisional",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec early (provisional)",
+   "source_url": "https://cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+  },
+  {
+   "group": "Equities",
+   "name": "S&P 500",
+   "short": "S&P 500",
+   "level": 7349.16,
+   "change_pct": 0.66,
+   "change_text": "Mon close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "21 Dec close",
+   "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Composite",
+   "short": "Nasdaq",
+   "level": 25017.28,
+   "change_pct": 0.52,
+   "change_text": "Mon close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "21 Dec close",
+   "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50",
+   "short": "Euro Stoxx 50",
+   "level": 6160.26,
+   "change_pct": 0.65,
+   "change_text": "Mon close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "21 Dec close",
+   "source_url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-monday-0-65-prozent-higher-at-6-160-26/70693497"
+  },
+  {
+   "group": "Equities",
+   "name": "DAX",
+   "short": "DAX",
+   "level": null,
+   "change_pct": 1.26,
+   "change_text": "Mon close; level conflicting across sources",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "21 Dec close",
+   "source_url": "https://squawknews.com/news/1122942-european-markets-close-higher-euro-stoxx-50-0-65-dax-1-26-cac-40-0-82-ftse-100-0-64"
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": null,
+   "change_pct": 0.82,
+   "change_text": "Mon close; level conflicting across sources",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "21 Dec close",
+   "source_url": "https://squawknews.com/news/1122942-european-markets-close-higher-euro-stoxx-50-0-65-dax-1-26-cac-40-0-82-ftse-100-0-64"
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100",
+   "short": "FTSE 100",
+   "level": null,
+   "change_pct": 0.64,
+   "change_text": "Mon close; level conflicting across sources",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "21 Dec close",
+   "source_url": "https://squawknews.com/news/1122942-european-markets-close-higher-euro-stoxx-50-0-65-dax-1-26-cac-40-0-82-ftse-100-0-64"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 2y",
+   "short": "UST 2y",
+   "level": 4.86,
+   "change_pct": null,
+   "change_text": "+4bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "21 Dec close",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 10y",
+   "short": "UST 10y",
+   "level": 5.016,
+   "change_pct": null,
+   "change_text": "+4bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "21 Dec close",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/"
+  },
+  {
+   "group": "Rates",
+   "name": "Bund 10y",
+   "short": "Bund 10y",
+   "level": 3.2,
+   "change_pct": null,
+   "change_text": "+3bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "21 Dec (Trading Economics)",
+   "source_url": "https://tradingeconomics.com/germany/government-bond-yield"
+  },
+  {
+   "group": "Rates",
+   "name": "Gilt 10y",
+   "short": "Gilt 10y",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "not verified"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": 1.0696,
+   "change_pct": 0.29,
+   "change_text": "",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "21 Dec close",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": 1.2769,
+   "change_pct": -0.02,
+   "change_text": "",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "21 Dec close",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/"
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": 161.69,
+   "change_pct": -0.06,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "21 Dec close",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified"
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent",
+   "short": "Brent",
+   "level": 90.78,
+   "change_pct": 0.18,
+   "change_text": "22 Dec snapshot",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "22 Dec snapshot",
+   "source_url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold",
+   "short": "Gold",
+   "level": 3619.31,
+   "change_pct": -1.05,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "21 Dec late session",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper",
+   "short": "Copper",
+   "level": null,
+   "change_pct": null,
+   "change_text": "",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "not verified"
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": 44819,
+   "change_pct": -3.42,
+   "change_text": "",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "21 Dec late NA session",
+   "source_url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Chip export-control bill clears Senate; Asian semis sell off",
+   "why": "Samsung -3.34%, SK Hynix -5.17%, Kospi -2.24%; Nasdaq-100 futures -0.57% show the rotation risk into a thin holiday tape after Monday's tech rebound.",
+   "url": "https://cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "10y UST above 5% again with PCE and a January hike in play",
+   "why": "2y at 4.86% sits >50bp above the 4.00-4.25% funds range, so the curve is pricing further tightening; Williams flagged AI capex as inflationary. A hot PCE pushes odds of a January hike toward certainty.",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+  },
+  {
+   "title": "Imperial Brands rejects third Altria/Japan Tobacco approach (~£28.8bn)",
+   "why": "Bidders face a 5pm 24 Dec UK takeover-rule deadline to firm up or walk. Read-across to consolidation appetite in consumer staples, including spirits.",
+   "url": "https://www.ajbell.co.uk/news/articles/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Overnight",
+   "bullets": [
+    "Nikkei 225 **-0.48%** and Hang Seng **+0.13%** at the time of the [CNBC update](https://cnbc.com/2026/12/21/stock-market-today-live-updates.html) (1:06am ET), so provisional, not closes; CSI 300 -0.48%, ASX 200 +0.04%.",
+    "US futures: Dow +0.16%, S&P -0.13%, Nasdaq-100 -0.57%.",
+    "Monday FX close: EUR/USD 1.0696 (+0.29%), GBP/USD 1.2769, USD/JPY 161.69; gold -1.05% to $3,619; BTC -3.4% to ~$44.8k ([source](https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/))."
+   ]
+  },
+  {
+   "title": "Calendar",
+   "bullets": [
+    "**Tue 10:00 ET:** Conference Board December consumer confidence (consensus not retrieved).",
+    "**Wed:** November PCE; headline expected flat m/m, 3.7% y/y ([CNBC](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html)). Q3 GDP third estimate is listed by BEA for 23 Dec per one preview, unconfirmed.",
+    "**Thu:** jobless claims; US markets close 2pm ET for Christmas Eve; Imperial Brands put-up-or-shut-up deadline 5pm UK.",
+    "Earnings: thin; KB Home only, date unconfirmed."
+   ]
+  },
+  {
+   "title": "Underpriced",
+   "bullets": [
+    "**Credit under the equity rally.** US HY spreads were 377bp on 11 Dec, up 117bp in three months to the widest since April 2025, driven by AI-related issuance ([Reuters via GBAF](https://globalbankingandfinance.com/analysis-ai-debt-binge-starting-rattle-credit-markets)). I could not verify a post-11 Dec level. With the 10y above 5% and equities up four sessions running, equities look to be discounting less rate and funding risk than credit already does. Inference, not a verified spread move today."
+   ]
+  },
+  {
+   "title": "Interview angle",
+   "bullets": [
+    "**Pitch: Imperial Brands vs Altria/JT.** Three rejected cash approaches at ~£37-38/share signal the board is holding out for a higher premium; a joint bid lets the bidders split antitrust and financing risk, though 5%+ UST yields raise the cost of acquisition debt.",
+    "**Likely follow-up:** How would you finance a ~£29bn cash offer in this rate environment, and what would the board's defence advisers argue on value?"
+   ]
+  }
+ ],
+ "watchlist": [],
+ "reading": [
+  {
+   "type": "article",
+   "title": "FT reading: no verified FT link retrieved this run",
+   "url": "https://www.ft.com/",
+   "why": "Searches returned no dated FT Lex/Unhedged/Alphaville page from the last 24h; not guessing a link."
+  },
+  {
+   "type": "podcast",
+   "title": "Unhedged: We wish you a miserable Christmas (15 Dec)",
+   "url": "https://shows.acast.com/unhedged",
+   "why": "Katie Martin and Robert Armstrong on the December sell-off and the Fed. Link is the show page; the specific episode URL was not verified."
+  }
+ ],
+ "sources": [
+  {
+   "title": "CNBC live blog 22 Dec",
+   "url": "https://cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "CNBC Treasury yields",
+   "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+  },
+  {
+   "title": "investingLive wrap 21 Dec",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/"
+  },
+  {
+   "title": "CEO Economy NYSE close",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
+  },
+  {
+   "title": "Ad-hoc-news Euro Stoxx close",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/euro-stoxx-50-closes-monday-0-65-prozent-higher-at-6-160-26/70693497"
+  },
+  {
+   "title": "Squawk European close",
+   "url": "https://squawknews.com/news/1122942-european-markets-close-higher-euro-stoxx-50-0-65-dax-1-26-cac-40-0-82-ftse-100-0-64"
+  },
+  {
+   "title": "Trading Economics Brent",
+   "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+  },
+  {
+   "title": "Trading Economics Bund",
+   "url": "https://tradingeconomics.com/germany/government-bond-yield"
+  },
+  {
+   "title": "AJ Bell Imperial Brands",
+   "url": "https://www.ajbell.co.uk/news/articles/imperial-brands-rejects-gbp288-billion-altriajapan-tobacco-bid-plan"
+  },
+  {
+   "title": "GBAF AI debt/credit",
+   "url": "https://globalbankingandfinance.com/analysis-ai-debt-binge-starting-rattle-credit-markets"
+  }
+ ],
+ "speech": "Good morning. Treasury yields are back above five percent. The ten year closed Monday at five point zero one six percent and the two year at four point eight six, ahead of Wednesday's November PCE, which is expected at three point seven percent year on year. Futures point to a softer tech open: Nasdaq one hundred futures are down about half a percent after the Senate passed chip export controls, which hit Korean chipmakers, with SK Hynix down more than five percent. The S and P five hundred closed Monday at seven thousand three hundred forty nine, up point six six percent. Euro Stoxx fifty closed up point six five percent. The dollar yen rate sits near one sixty two. In deals, Imperial Brands has rejected a third approach from Altria and Japan Tobacco, and the bidders have until five p m on Thursday to firm up or walk away. Credit looks like the overlooked signal, with high yield spreads at their widest since April last year. The calendar is light until PCE."
+}
