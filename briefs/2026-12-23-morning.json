@@ -1,0 +1,393 @@
+{
+ "id": "2026-12-23-morning",
+ "mode": "MORNING",
+ "generated_at": "2026-12-23T06:09:48Z",
+ "headline": "Core PCE 13:30 UK; chip curbs hit Nikkei; Brent $93 on Gulf",
+ "notification": "Core PCE at 14:30 CET (cons. 0.2% m/m, ~3.3% y/y) with 10y at 5.02%. Nasdaq -1.08%, Brent ~$93 on Gulf attacks.",
+ "lead": {
+  "title": "PCE at 14:30 CET decides whether 5% on the 10y holds, with chips and oil adding noise",
+  "body": "November PCE lands at 8:30 ET (14:30 CET). Core consensus is **+0.2% m/m**, with y/y split between **3.3%** (most surveys), 3.2% (FactSet) and 3.4% (high end, which would be the highest since Nov 2023); headline ~3.7% y/y. The 10y closed Tuesday at **5.02%**, flat, so a 3.4% print is the risk case. Overlay: the chip export-control package pushed the SOX down **4.57%** and Nasdaq **-1.08%** (S&P -0.42% to 7,318.07), and Brent jumped ~3.6% to ~$94 early in Asia on Gulf shipping attacks before easing to $93.08. Europe closed up Tuesday for a fourth day (DAX +0.59%) but the US tech lead is negative into the open."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "Nikkei 225",
+   "short": "Nikkei",
+   "level": 60240,
+   "change_pct": -1.3,
+   "change_text": "23 Dec, provisional",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec Asia, provisional",
+   "source_url": "https://www.fxstreet.com/news/asian-stocks-diverge-as-chip-bill-jitters-meet-ai-rebounds-202612230416"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng",
+   "short": "Hang Seng",
+   "level": 22690,
+   "change_pct": 2.08,
+   "change_text": "23 Dec, provisional",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec Asia, provisional",
+   "source_url": "https://www.fxstreet.com/news/asian-stocks-diverge-as-chip-bill-jitters-meet-ai-rebounds-202612230416"
+  },
+  {
+   "group": "Equities",
+   "name": "S&P 500",
+   "short": "S&P 500",
+   "level": 7318.07,
+   "change_pct": -0.42,
+   "change_text": "22 Dec close; futures -0.2% (4pm AEDT)",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Composite",
+   "short": "Nasdaq",
+   "level": 24745.98,
+   "change_pct": -1.08,
+   "change_text": "22 Dec close; futures -0.5% (4pm AEDT)",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50",
+   "short": "Euro Stoxx 50",
+   "level": null,
+   "change_pct": null,
+   "change_text": "22 Dec close conflicts across sources; not verified",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec",
+   "source_url": "https://edgeconsultancykw.com/europe-market-wrap-22-december-2026/"
+  },
+  {
+   "group": "Equities",
+   "name": "DAX",
+   "short": "DAX",
+   "level": 25939.93,
+   "change_pct": 0.59,
+   "change_text": "22 Dec close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day"
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": 8267.09,
+   "change_pct": 0.55,
+   "change_text": "22 Dec close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day"
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100",
+   "short": "FTSE 100",
+   "level": 10802.32,
+   "change_pct": 0.45,
+   "change_text": "22 Dec close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec close",
+   "source_url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day"
+  },
+  {
+   "group": "Rates",
+   "name": "US 2y Treasury",
+   "short": "UST 2y",
+   "level": 4.856,
+   "change_pct": null,
+   "change_text": "22 Dec early; bp move n/a",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "22 Dec early",
+   "source_url": "https://www.samuelandcotrading.com/morning-market-brief-22-december-2026-us-chip-curbs-hit-asia-tech-yields-top-5/"
+  },
+  {
+   "group": "Rates",
+   "name": "US 10y Treasury",
+   "short": "UST 10y",
+   "level": 5.02,
+   "change_pct": null,
+   "change_text": "0bp, 22 Dec close",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "22 Dec close",
+   "source_url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-22-2026"
+  },
+  {
+   "group": "Rates",
+   "name": "German 10y Bund",
+   "short": "Bund 10y",
+   "level": 3.205,
+   "change_pct": null,
+   "change_text": "22 Dec, untimed; bp n/a",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "22 Dec untimed",
+   "source_url": "https://www.samuelandcotrading.com/morning-market-brief-22-december-2026-us-chip-curbs-hit-asia-tech-yields-top-5/"
+  },
+  {
+   "group": "Rates",
+   "name": "UK 10y Gilt",
+   "short": "Gilt 10y",
+   "level": 5.035,
+   "change_pct": null,
+   "change_text": "22 Dec, untimed; bp n/a",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "22 Dec untimed",
+   "source_url": "https://www.samuelandcotrading.com/morning-market-brief-22-december-2026-us-chip-curbs-hit-asia-tech-yields-top-5/"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": 1.0704,
+   "change_pct": 0.0,
+   "change_text": "22 Dec 4pm ET",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec 16:00 ET",
+   "source_url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-22-2026"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": 1.2795,
+   "change_pct": 0.17,
+   "change_text": "22 Dec 4pm ET",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec 16:00 ET",
+   "source_url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-22-2026"
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": 161.67,
+   "change_pct": -0.04,
+   "change_text": "22 Dec 4pm ET",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec 16:00 ET",
+   "source_url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-22-2026"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": 0.83609,
+   "change_pct": null,
+   "change_text": "ECB reference rate 22 Dec",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "22 Dec ECB fix",
+   "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent crude",
+   "short": "Brent",
+   "level": 93.08,
+   "change_pct": -0.4,
+   "change_text": "23 Dec 4:15pm AEDT; +3.6% earlier in Asia on Gulf attacks",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "/bbl",
+   "as_of": "23 Dec 16:15 AEDT",
+   "source_url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold (spot)",
+   "short": "Gold",
+   "level": 3584,
+   "change_pct": -0.4,
+   "change_text": "23 Dec 4:15pm AEDT",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "/oz",
+   "as_of": "23 Dec 16:15 AEDT",
+   "source_url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper (CME)",
+   "short": "Copper",
+   "level": 5.44,
+   "change_pct": -0.2,
+   "change_text": "23 Dec 4:15pm AEDT",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "/lb",
+   "as_of": "23 Dec 16:15 AEDT",
+   "source_url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": 47214,
+   "change_pct": -1.6,
+   "change_text": "23 Dec 4:15pm AEDT; peaked ~$48.3k",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "23 Dec 16:15 AEDT",
+   "source_url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Chip export controls and an Nvidia rating cut hammer semis",
+   "why": "Per one recap, the House passed the AI chip export package 331-0 and S&P cut Nvidia to AA- (negative outlook) at 12:04 ET Tuesday; another source still showed the vote as pending, so the vote tally is unconfirmed. SOX -4.57%, Nikkei -1.3% overnight, ASML -3.2% Tuesday. Europe's tech-heavy names are exposed at the open.",
+   "url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-22-2026"
+  },
+  {
+   "title": "Core PCE with the Fed in hiking mode",
+   "why": "The Fed hiked this month and the 10y sits at 5.02%; a 3.4% core y/y would be a three-year high and test the hike path into January. Note the data is not yet out, so levels shown are pre-print.",
+   "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+  },
+  {
+   "title": "Oil back on the Gulf: Brent ~$93",
+   "why": "Gulf tanker and shipping attacks lifted WTI +3.34% to $85.23 Tuesday and Brent +3.6% in early Asia. Energy was the only strong US sector (Chevron +1.96%). Oil feeds directly into the inflation-expectation leg of the PCE story.",
+   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Overnight",
+   "bullets": [
+    "**Asia (provisional):** Nikkei about **-1.3%** to ~60,240 on the chip bill; Hang Seng about **+2.1%** to ~22,690 ([FXStreet](https://www.fxstreet.com/news/asian-stocks-diverge-as-chip-bill-jitters-meet-ai-rebounds-202612230416)). Tuesday closes were Nikkei 61,013.60 (-0.69%) and Hang Seng 22,230.68 (+0.07%).",
+    "**US futures (4pm AEDT):** S&P **-0.2%**, Nasdaq **-0.5%**, Dow flat ([ABC](https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044)).",
+    "**FX/rates:** EUR/USD 1.0704, GBP/USD 1.2795, USD/JPY 161.67 at Tuesday's 16:00 ET, all near flat ([Finwire](https://finwire.io/news/forex-news/financial-forex-market-recap-dec-22-2026)). UST 10y 5.02%, Bund 10y ~3.205%, Gilt 10y ~5.035% (untimed 22 Dec).",
+    "**Gold** ~$3,584 (-0.4%), **copper** CME $5.44/lb, **BTC** ~$47.2k after touching ~$48.3k ([ABC](https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044))."
+   ]
+  },
+  {
+   "title": "Calendar",
+   "bullets": [
+    "**14:30 CET:** US November PCE: core +0.2% m/m consensus, y/y 3.3% (range 3.2-3.4%), headline ~3.7% y/y ([InvestingLive preview](https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/)).",
+    "**Same time:** Q3 GDP third estimate cons. 4.3% annualised; November durable goods cons. -0.5% (core +0.4%); new home sales cons. 655K; jobless claims timing disputed (Wed per ActionForex, cons. 190K; Thu per TD) ([ActionForex](https://www.actionforex.com/economic-calendar/664649-summary-12-21-12-25-2/), [TD](https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-18/upcoming.htm)).",
+    "**Deal clock:** Altria/JT deadline on Imperial Brands is 17:00 London **Thursday**, third approach at £38.00/share cash after two rejections ([Euronext](https://live.euronext.com/en/financial-news/altria-japan-tobacco-sweeten-imperial-bid-364-billion-after-two-rejections)).",
+    "No major earnings or central bank speakers verified for today."
+   ]
+  },
+  {
+   "title": "Underpriced",
+   "bullets": [
+    "**Oil into the PCE tail risk.** The core print is mostly priced, but Brent's +3.6% early move is a Q1 headline-inflation input that a Fed already hiking cannot ignore. Consensus headline PCE is easing on lower gasoline; if Gulf disruption holds, that reverses in the January data, and the market is pricing the chip story, not this. This is my read, not a sourced forecast."
+   ]
+  },
+  {
+   "title": "Interview angle",
+   "bullets": [
+    "**Pitch:** Altria/JT's third £38.00 cash approach for Imperial Brands. Take: repeated bumps without a firm offer look like price discovery under the Rule 2.6 clock, and the board rejecting £37.40 signals it wants a premium for tobacco cash flows that debt-funded buyers face at ~5% risk-free. Another bump or walk-away is a binary at 17:00 Thursday.",
+    "**Follow-up:** How would you finance a ~£28bn-plus cash bid when the 10y is at 5%, and does that change the maximum price Altria can pay? (Think leverage capacity, JT balance sheet, ratings.)"
+   ]
+  }
+ ],
+ "watchlist": [],
+ "reading": [
+  {
+   "type": "article",
+   "title": "FT articles: not verified this run",
+   "url": "https://www.ft.com",
+   "why": "FT is blocked from search and fetch in this environment, so no verified FT link is offered; I won't guess one."
+  },
+  {
+   "type": "podcast",
+   "title": "Unhedged: The Unhedged 2026 year-end quiz (22 Dec)",
+   "url": "https://shows.acast.com/unhedged/episodes/the-unhedged-2026-year-end-quiz",
+   "why": "Latest episode; light recap of the year's market calls, useful for interview colour. The 17 Dec 'Do dead robots bounce?' is the more substantive AI-trade listen."
+  }
+ ],
+ "sources": [
+  {
+   "title": "ABC live markets 23 Dec",
+   "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+  },
+  {
+   "title": "FXStreet Asia stocks 23 Dec",
+   "url": "https://www.fxstreet.com/news/asian-stocks-diverge-as-chip-bill-jitters-meet-ai-rebounds-202612230416"
+  },
+  {
+   "title": "CEO Economy NYSE close 22 Dec",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+  },
+  {
+   "title": "Finwire market recap 22 Dec",
+   "url": "https://finwire.io/news/forex-news/financial-forex-market-recap-dec-22-2026"
+  },
+  {
+   "title": "Samuel & Co morning brief 22 Dec",
+   "url": "https://www.samuelandcotrading.com/morning-market-brief-22-december-2026-us-chip-curbs-hit-asia-tech-yields-top-5/"
+  },
+  {
+   "title": "MLQ European close 22 Dec",
+   "url": "https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day"
+  },
+  {
+   "title": "The Edge Europe wrap 22 Dec",
+   "url": "https://edgeconsultancykw.com/europe-market-wrap-22-december-2026/"
+  },
+  {
+   "title": "ECB reference rates",
+   "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+  },
+  {
+   "title": "InvestingLive PCE preview",
+   "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/"
+  },
+  {
+   "title": "ActionForex calendar",
+   "url": "https://www.actionforex.com/economic-calendar/664649-summary-12-21-12-25-2/"
+  },
+  {
+   "title": "TD upcoming",
+   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-18/upcoming.htm"
+  },
+  {
+   "title": "Euronext Imperial bid",
+   "url": "https://live.euronext.com/en/financial-news/altria-japan-tobacco-sweeten-imperial-bid-364-billion-after-two-rejections"
+  },
+  {
+   "title": "Unhedged on Acast",
+   "url": "https://shows.acast.com/unhedged"
+  }
+ ],
+ "speech": "Good morning. The number that matters today is November PCE, out at two thirty central European time. Core is expected at plus point two percent on the month, with the annual rate around three point three, and a three point four print would be the highest since late twenty twenty three. The ten year Treasury closed Tuesday at five point oh two percent, so the Fed's hiking path is the live question. Overnight, chip export controls kept weighing on tech. The semiconductor index fell four and a half percent on Tuesday, Nasdaq lost one point one percent, and the Nikkei is down about one point three percent today. Hang Seng is up around two percent. US futures are modestly lower. Brent is near ninety three dollars after jumping early in Asia on Gulf shipping attacks, which matters for inflation expectations. In deals, Altria and Japan Tobacco face a Thursday deadline on Imperial Brands after their third cash approach at thirty eight pounds a share."
+}
