@@ -1,6 +1,12 @@
 {
  "briefs": [
   {
+   "id": "2026-12-23-evening",
+   "mode": "EVENING",
+   "generated_at": "2026-12-23T21:55:00Z",
+   "headline": "Core PCE 3.4% hits 3-yr high, yet S&P +0.8% as chips rebound"
+  },
+  {
    "id": "2026-12-23-morning",
    "mode": "MORNING",
    "generated_at": "2026-12-23T06:09:48Z",

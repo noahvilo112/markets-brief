@@ -1,0 +1,367 @@
+{
+ "id": "2026-12-23-evening",
+ "mode": "EVENING",
+ "generated_at": "2026-12-23T21:55:00Z",
+ "headline": "Core PCE 3.4% hits 3-yr high, yet S&P +0.8% as chips rebound",
+ "notification": "Core PCE 3.4% y/y (cons. 3.3%), Jan hike odds ~83%, but S&P +0.82% to 7,378 on chip rebound. Brent -3.5% to $90.65.",
+ "lead": {
+  "title": "Hot core PCE (3.4%) didn't dent equities: Nvidia-led chip rebound, Jan hike now ~83% priced",
+  "body": "November core PCE came in at **+0.2% m/m, 3.4% y/y** vs 3.3% expected, the highest since Nov 2023; headline **3.8%** vs 3.7%. Traders put a January Fed hike at about **82.7%**. The 10y ended at about **5.03%** (+2bp) and the dollar firmed (EUR/USD 1.0673, GBP/USD 1.2744 near a 20-month low). Equities looked through it: S&P **+0.82%** to 7,378.44, Nasdaq **+1.14%**, with Nvidia up ~4% after Tuesday's chip-curb rout. Europe led into Christmas (DAX **+1.41%**, banks and defence) while Brent fell **3.46%** to $90.65, giving back the Gulf-attack spike."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "Nikkei 225",
+   "short": "Nikkei",
+   "level": 60197,
+   "change_pct": -1.3,
+   "change_text": "23 Dec close",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec close",
+   "source_url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-132-5102005"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng",
+   "short": "Hang Seng",
+   "level": 22581,
+   "change_pct": 1.58,
+   "change_text": "23 Dec close",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec close",
+   "source_url": "https://squawknews.com/news/1144750-asian-markets-close-nikkei-1-3-hang-seng-1-6-shanghai-0-7-kospi-1-0"
+  },
+  {
+   "group": "Equities",
+   "name": "S&P 500",
+   "short": "S&P 500",
+   "level": 7378.44,
+   "change_pct": 0.82,
+   "change_text": "23 Dec close (ticker)",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec 3:02pm CST",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Composite",
+   "short": "Nasdaq",
+   "level": 25028.96,
+   "change_pct": 1.14,
+   "change_text": "23 Dec close (ticker)",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec 3:02pm CST",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50",
+   "short": "Euro Stoxx 50",
+   "level": null,
+   "change_pct": 1.11,
+   "change_text": "23 Dec close; level not verified",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec close",
+   "source_url": "https://squawknews.com/news/1148445-european-markets-close-higher-euro-stoxx-50-1-11-dax-1-41-cac-40-1-07-ftse-100-0-97"
+  },
+  {
+   "group": "Equities",
+   "name": "DAX",
+   "short": "DAX",
+   "level": 26305.63,
+   "change_pct": 1.41,
+   "change_text": "23 Dec close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": 8355.69,
+   "change_pct": 1.07,
+   "change_text": "23 Dec close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100",
+   "short": "FTSE 100",
+   "level": 10907.43,
+   "change_pct": 0.97,
+   "change_text": "23 Dec close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  },
+  {
+   "group": "Rates",
+   "name": "US 2y Treasury",
+   "short": "UST 2y",
+   "level": 4.845,
+   "change_pct": null,
+   "change_text": "bp move n/a; early-session quote",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "23 Dec early",
+   "source_url": "https://tokenpost.com/news/investing/81088"
+  },
+  {
+   "group": "Rates",
+   "name": "US 10y Treasury",
+   "short": "UST 10y",
+   "level": 5.03,
+   "change_pct": null,
+   "change_text": "+2bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "23 Dec close (ticker)",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "group": "Rates",
+   "name": "German 10y Bund",
+   "short": "Bund 10y",
+   "level": 3.253,
+   "change_pct": null,
+   "change_text": "+1.3bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "23 Dec, European close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  },
+  {
+   "group": "Rates",
+   "name": "UK 10y Gilt",
+   "short": "Gilt 10y",
+   "level": 5.051,
+   "change_pct": null,
+   "change_text": "+1.8bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "23 Dec, European close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": 1.0673,
+   "change_pct": -0.23,
+   "change_text": "at European close",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec, European close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": 1.2744,
+   "change_pct": -0.36,
+   "change_text": "at European close",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec, European close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": 161.78,
+   "change_pct": 0.07,
+   "change_text": "at European close",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec, European close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": null,
+   "change_pct": null,
+   "change_text": "not verified",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "23 Dec",
+   "source_url": "https://fxstreet.com/news/british-pound-nears-20-month-low-as-us-dollar-strengthens-after-pce-data-202612231457"
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent crude",
+   "short": "Brent",
+   "level": 90.65,
+   "change_pct": -3.46,
+   "change_text": "settle",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "/bbl",
+   "as_of": "23 Dec settle, 20:37 UTC",
+   "source_url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold",
+   "short": "Gold",
+   "level": 3638.1,
+   "change_pct": 0.85,
+   "change_text": "ticker, 3:02pm CST",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "/oz",
+   "as_of": "23 Dec 3:02pm CST",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper",
+   "short": "Copper",
+   "level": 5.465,
+   "change_pct": 0.2,
+   "change_text": "COMEX, at European close",
+   "decimals": 3,
+   "prefix": "$",
+   "unit": "/lb",
+   "as_of": "23 Dec, European close",
+   "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": 46909.37,
+   "change_pct": -2.23,
+   "change_text": "ticker, 3:02pm CST",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "23 Dec 3:02pm CST",
+   "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Core PCE 3.4%: hot, but in the range markets had flagged",
+   "why": "Highest core reading since Nov 2023 and headline 3.8% vs 3.7%; Jan hike odds ~83%. Rates absorbed it with 10y only +2bp; the dollar did the work, with GBP/USD near a 20-month low.",
+   "url": "https://fxstreet.com/news/british-pound-nears-20-month-low-as-us-dollar-strengthens-after-pce-data-202612231457"
+  },
+  {
+   "title": "Chips rebound after Tuesday's export-curb rout",
+   "why": "Nvidia ~+4% and Nasdaq +1.14% reversed Tuesday's SOX -4.57%. Uncertainty over whether Trump signs the chip bill is the swing factor, and the Hang Seng rose 1.58% on reported Intel AI chip orders from Chinese tech groups.",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "title": "Oil gives back the Gulf spike; Europe rallies into Christmas",
+   "why": "Brent settled $90.65, -3.46%, after Tuesday's jump. Energy lagged while banks and defence lifted the DAX 1.41%, CAC 1.07% and FTSE 100 0.97%; thin holiday liquidity amplifies moves.",
+   "url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Versus the morning call",
+   "bullets": [
+    "**Right:** core PCE m/m at 0.2% and the 3.4% y/y high end was the flagged risk case; 10y stayed around 5.0%, as the morning set it up.",
+    "**Wrong on equities:** the morning framed the US tech lead as negative into the open (Nasdaq -1.08% Tuesday, futures down). Instead the S&P closed +0.82% and Nasdaq +1.14% on a chip rebound, despite the hot print.",
+    "**Wrong on oil:** the morning had Brent at ~$93 on Gulf shipping attacks; it settled $90.65, -3.46%.",
+    "**Asia:** Hang Seng closed +1.58%, below the ~+2.1% provisional the morning cited; Nikkei -1.3% matched."
+   ]
+  },
+  {
+   "title": "Deals and corporate news",
+   "bullets": [
+    "**Imperial Brands:** Altria and Japan Tobacco's 'best and final' proposal was rejected as significantly undervaluing the company; firm-offer deadline is 17:00 London on 24 Dec, after which a walk-away bars a new approach for six months. Imperial shares were reported up ~6.7% in Europe. Adviser names not found. See [Imperial's statement](https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth).",
+    "**Anthropic (ANT):** shares up roughly 9-11% after a two-day selloff, best Nasdaq-100 performer, with the IPO lockup expiry adding supply ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html)).",
+    "**Rare earths:** MP Materials and USA Rare Earth rallied on reports Beijing may tighten exports.",
+    "No other deal with verified size and advisers found today."
+   ]
+  },
+  {
+   "title": "Watch tomorrow",
+   "bullets": [
+    "**Imperial Brands PUSU deadline, 17:00 London:** firm offer, extension or walk-away.",
+    "US markets close early (1pm ET) on 24 Dec; closed 25 Dec. Thin liquidity.",
+    "Chip export bill: whether Trump signs.",
+    "USD/JPY at 161.78 with 162 as the cited ceiling and intervention risk."
+   ]
+  }
+ ],
+ "watchlist": [],
+ "reading": [
+  {
+   "type": "article",
+   "title": "Economic data spotlight: Fed rate hike bets survived Warsh, but can they survive US PCE inflation?",
+   "url": "https://investinglive.com/news/economic-data-spotlight-fed-rate-hike-bets-survived-warsh-but-can-they-survive-us-pce-inflation/",
+   "why": "PCE and hike-pricing setup, useful context for today's print (not an FT piece; no FT link was verified this run, and no dated podcast episode was found)."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance live blog 23 Dec",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+  },
+  {
+   "title": "investinglive European close",
+   "url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+  },
+  {
+   "title": "Squawk News European close",
+   "url": "https://squawknews.com/news/1148445-european-markets-close-higher-euro-stoxx-50-1-11-dax-1-41-cac-40-1-07-ftse-100-0-97"
+  },
+  {
+   "title": "Squawk News Asian close",
+   "url": "https://squawknews.com/news/1144750-asian-markets-close-nikkei-1-3-hang-seng-1-6-shanghai-0-7-kospi-1-0"
+  },
+  {
+   "title": "Investing.com Nikkei close",
+   "url": "https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-132-5102005"
+  },
+  {
+   "title": "Global Eye 24 oil settle",
+   "url": "https://globaleye24.com/news/oil-falls-about-3-5-pct-on-wednesday-23-december-6746"
+  },
+  {
+   "title": "FXStreet pound after PCE",
+   "url": "https://fxstreet.com/news/british-pound-nears-20-month-low-as-us-dollar-strengthens-after-pce-data-202612231457"
+  },
+  {
+   "title": "Tokenpost yields",
+   "url": "https://tokenpost.com/news/investing/81088"
+  },
+  {
+   "title": "Imperial Brands statement",
+   "url": "https://www.imperialbrandsplc.com/news/key-announcements/2026/imperial-brands-response-to-statement-from-altria--acting-togeth"
+  }
+ ],
+ "speech": "Good evening. Hot inflation, but stocks shrugged it off. November core PCE came in at three point four percent year on year, against three point three expected, the highest since late 2023. Headline was three point eight. Traders now price about an eighty three percent chance of a Fed hike in January. The ten year Treasury ended around five point oh three percent, and the dollar firmed, with sterling near a twenty month low. Equities looked through it. The S and P 500 rose point eight percent to seven thousand three hundred seventy eight, and the Nasdaq gained one point one percent as Nvidia rebounded about four percent after Tuesday's chip rout. Europe rallied into Christmas, with the DAX up one point four percent. Brent fell three and a half percent to ninety dollars sixty five. Our morning call was wrong on tech and oil. Tomorrow, watch the Imperial Brands deadline at five p m London, an early US close, and thin liquidity."
+}
