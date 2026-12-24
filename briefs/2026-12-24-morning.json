@@ -1,0 +1,369 @@
+{
+  "id": "2026-12-24-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-24T06:30:00Z",
+  "headline": "Hot PCE, Jan hike ~85% priced; equities shrug it off",
+  "notification": "Jan Fed hike ~85% priced after core PCE 3.4%. S&P 7,378 (+0.82%); Nikkei +0.5% to 60,501; Brent ~$90.",
+  "lead": {
+    "title": "Core PCE at a 3-year high, Jan hike ~85% priced, yet equities rallied into Christmas",
+    "body": "November core PCE ran **3.4% y/y**, the fastest since Nov 2023 (headline **3.8%** vs 3.7% expected). CME FedWatch has an **85%** chance of a quarter-point hike on 26-27 Jan; UST 10y sits at **5.02%**, 2y at **4.863%**. Equities ignored it: S&P 500 **+0.82%** to 7,378.44 on a chip rebound, DAX **+1.41%**. The disconnect is a thin-liquidity, year-end tape; consumer confidence fell to 92.2 (cons. 103.3), so the stagflation read is building underneath. Asia is quiet this morning, Nikkei +0.5% to 60,501 intraday."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 60501,
+      "change_pct": 0.5,
+      "change_text": "intraday, 12:35 AEDT",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec Asia, intraday",
+      "source_url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 22574,
+      "change_pct": -0.1,
+      "change_text": "intraday, 13:05 AEDT",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec Asia, intraday",
+      "source_url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+    },
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7378.44,
+      "change_pct": 0.82,
+      "change_text": "23 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "23 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 25028.96,
+      "change_pct": 1.14,
+      "change_text": "23 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "23 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 26305.63,
+      "change_pct": 1.41,
+      "change_text": "23 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "23 Dec close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8355.69,
+      "change_pct": 1.07,
+      "change_text": "23 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "23 Dec close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10907.43,
+      "change_pct": 0.97,
+      "change_text": "23 Dec close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "23 Dec close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+    },
+    {
+      "group": "Rates",
+      "name": "US 2y Treasury",
+      "short": "UST 2y",
+      "level": 4.863,
+      "change_pct": null,
+      "change_text": "+2bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "23 Dec, CNBC 4:10pm ET",
+      "source_url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+    },
+    {
+      "group": "Rates",
+      "name": "US 10y Treasury",
+      "short": "UST 10y",
+      "level": 5.02,
+      "change_pct": null,
+      "change_text": "<+1bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "23 Dec, CNBC 4:10pm ET",
+      "source_url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+    },
+    {
+      "group": "Rates",
+      "name": "German 10y Bund",
+      "short": "Bund 10y",
+      "level": 3.253,
+      "change_pct": null,
+      "change_text": "+1.3bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "23 Dec, European close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+    },
+    {
+      "group": "Rates",
+      "name": "UK 10y Gilt",
+      "short": "Gilt 10y",
+      "level": 5.051,
+      "change_pct": null,
+      "change_text": "+1.8bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "23 Dec, European close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0673,
+      "change_pct": -0.23,
+      "change_text": "at European close",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "23 Dec, European close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2744,
+      "change_pct": -0.36,
+      "change_text": "at European close",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "23 Dec, European close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 161.78,
+      "change_pct": 0.07,
+      "change_text": "at European close",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "23 Dec, European close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent crude",
+      "short": "Brent",
+      "level": 90.2,
+      "change_pct": -0.5,
+      "change_text": "14:15 AEDT",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "24 Dec Asia, intraday",
+      "source_url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold (spot)",
+      "short": "Gold",
+      "level": 3628,
+      "change_pct": 0.1,
+      "change_text": "14:15 AEDT",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "24 Dec Asia, intraday",
+      "source_url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper (COMEX, $/lb)",
+      "short": "Copper",
+      "level": 5.465,
+      "change_pct": 0.2,
+      "change_text": "23 Dec European close",
+      "decimals": 3,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "23 Dec, European close",
+      "source_url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 47096,
+      "change_pct": 0.4,
+      "change_text": "14:15 AEDT",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "24 Dec Asia, intraday",
+      "source_url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Hot PCE and the January hike",
+      "why": "Core PCE 3.4% y/y is the last big print of the year. A hike is ~85% priced, so the debate shifts to how many in 2027. With consumer confidence collapsing, hikes into weakening demand is the risk.",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+    },
+    {
+      "title": "Chips rebound after Tuesday's export-control rout",
+      "why": "Congress passed a chip export-control bill; Trump has said 'we'll see' on signing and the White House opposed it. Nvidia-led chips drove Wednesday's Nasdaq +1.14%. A veto or signature is a headline risk for the tape.",
+      "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+    },
+    {
+      "title": "Oil gives back the Iran premium",
+      "why": "Brent fell 3.5% to settle $90.65 on Wednesday after Trump said he had no immediate plan to act against Iran; it is ~$90.20 in Asia. Energy is the swing factor for the inflation path the Fed is reacting to.",
+      "url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "**Asia (intraday, provisional):** Nikkei +0.5% to 60,501, Kospi +0.6% to 5,255, Hang Seng -0.1% to 22,574, Shanghai -0.2%. Many markets are on half-days. [ABC live blog](https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058)",
+        "**US:** US and China agreed to extend the Busan trade agreement six months to 10 Jul 2027, per the same live blog. S&P 500, Nasdaq and Dow closed Wednesday at 7,378.44, 25,028.96 and 50,106.46. US futures: not verified.",
+        "**FX/rates:** EUR/USD 1.0673 and GBP/USD 1.2744 at Wednesday's European close, USD/JPY 161.78. The dollar firmed against all majors and Bund and Gilt yields rose (Bund 3.253%, Gilt 5.051%). [investingLive](https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/)",
+        "**Yen:** USD/JPY near 162 is where SMBC Nikko sees 162-163 as the intervention danger zone, after the BOJ's hike to 1.50% on a 7-2 vote."
+      ]
+    },
+    {
+      "title": "Calendar",
+      "bullets": [
+        "Today's data consensus (e.g. US jobless claims) and any central bank speakers: **not verified in this run.** Expect thin, holiday-shortened trading with early closes.",
+        "Core PCE was described as the last substantial US release of the year. Next hard event: FOMC 26-27 Jan."
+      ]
+    },
+    {
+      "title": "Underpriced or overlooked",
+      "bullets": [
+        "**Yen tail risk in thin liquidity.** USD/JPY at 161.78 sits just below the 162-163 zone where intervention is seen, while Fed hike odds are ~85% and the BOJ is guiding to a slow path. A holiday-thin tape amplifies a Ministry of Finance move, and an intervention would hit the Nikkei and carry trades. Reasoning is mine, not a sourced forecast."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Story:** 10y UST at 5.02% with a Fed still hiking. **Take:** Financing costs reset sponsor maths: at these yields, LBO returns lean on EBITDA growth and exit multiples rather than leverage, which favours operational-improvement stories and larger equity cheques. Strategic buyers with stock currency gain relative advantage.",
+        "**Likely follow-up:** How would you adjust an LBO model for a 100bp rise in the base rate, and what happens to the debt paydown schedule and covenant headroom?"
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "FT articles: no verified link retrieved",
+      "url": "https://www.ft.com/",
+      "why": "FT search returned no verifiable article from the last 24h in this run, so none is recommended rather than guessing a link."
+    },
+    {
+      "type": "podcast",
+      "title": "FT Unhedged: The Unhedged 2026 year-end quiz (22 Dec)",
+      "url": "https://shows.acast.com/unhedged/episodes",
+      "why": "Light year-end recap with Armstrong, Foley and Martin; the 17 Dec 'Do dead robots bounce?' episode on whether a tech-led rally is a turn or a bounce is the more substantive listen. Both are on the episode list."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ABC News live blog, 24 Dec",
+      "url": "https://abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+    },
+    {
+      "title": "CNBC: Treasury yields, 23 Dec",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+    },
+    {
+      "title": "investingLive: European close, 23 Dec",
+      "url": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/"
+    },
+    {
+      "title": "Yahoo Finance: US indexes 23 Dec",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html"
+    },
+    {
+      "title": "The Edge: Europe wrap 23 Dec",
+      "url": "https://edgeconsultancykw.com/europe-market-wrap-23-december-2026/"
+    },
+    {
+      "title": "SCMP: chip export controls",
+      "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+    },
+    {
+      "title": "Unhedged episode list (Acast)",
+      "url": "https://shows.acast.com/unhedged/episodes"
+    },
+    {
+      "title": "FXStreet: BOJ takes rates to a 31-year high",
+      "url": "https://www.fxstreet.com/news/boj-takes-rates-to-a-31-year-high-and-the-yen-falls-202612182245"
+    }
+  ],
+  "speech": "Good morning. It's Thursday the twenty fourth of December. The main story is inflation. November core PCE came in at three point four percent, the fastest in three years, and traders now price about an eighty five percent chance of a Fed hike in January. The ten year Treasury yield is around five point oh two percent. Even so, stocks rallied: the S and P five hundred rose point eight percent to seven thousand three hundred seventy eight, and the DAX gained one point four percent. In Asia this morning the Nikkei is up about half a percent near sixty thousand five hundred. Brent is around ninety dollars after falling on Wednesday. Watch the yen: dollar yen is near one hundred sixty two, where intervention risk rises, and holiday liquidity is thin. Trading is quiet and shortened today, with few verified data points on the calendar. Enjoy the break."
+}
