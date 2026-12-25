@@ -1,0 +1,390 @@
+{
+  "id": "2026-12-25-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-25T06:20:00Z",
+  "headline": "Christmas Day: US/EU shut; Fed hike odds, 162 USDJPY next",
+  "notification": "Markets shut for Christmas. Last close: S&P 500 +0.71% to 7,431 on US-China truce. UST 10y ~5.04%; USD/JPY 161.92 near 162.",
+  "lead": {
+    "title": "Nothing trades today; the Dec 24 tape is thin and carries over to Monday",
+    "body": "NYSE/Nasdaq are closed Friday 25 Dec and reopen Monday 28 Dec; Xetra and most European venues are also shut, and oil does not settle. Last prints: S&P 500 **+0.71%** to 7,430.93 on the six-month US-China truce extension, Nikkei **+0.70%** to 60,615.39, Hang Seng **+0.46%** to 22,697.41 (half-day). Rates are the real constraint: UST 10y ~5.04% and 2y ~4.85% (one source) after core PCE of 3.4%, with a January Fed hike heavily priced per the previous brief. Equity gains came on holiday volume, so treat them as weak signal. Imperial Brands (Altria/JT £40/share) is the live deal into 15 Jan."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 60615.39,
+      "change_pct": 0.7,
+      "change_text": "24 Dec close",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close",
+      "source_url": "https://kalkine.com/news/general-news/how-did-asia-and-europe-close-christmas-eve-as-the-nikkei-rose-070"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 22697.41,
+      "change_pct": 0.46,
+      "change_text": "24 Dec close (half-day)",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close",
+      "source_url": "https://kalkine.com/news/general-news/how-did-asia-and-europe-close-christmas-eve-as-the-nikkei-rose-070"
+    },
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7430.93,
+      "change_pct": 0.71,
+      "change_text": "24 Dec close (1pm ET); US shut 25 Dec",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close",
+      "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Level not verified this run",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified this run",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Xetra closed 24 Dec",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified this run",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified this run",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Rates",
+      "name": "US 2y Treasury",
+      "short": "UST 2y",
+      "level": 4.85,
+      "change_pct": null,
+      "change_text": "-1bp (single source)",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "24 Dec",
+      "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+    },
+    {
+      "group": "Rates",
+      "name": "US 10y Treasury",
+      "short": "UST 10y",
+      "level": 5.04,
+      "change_pct": null,
+      "change_text": "+1bp (single source)",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "24 Dec",
+      "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+    },
+    {
+      "group": "Rates",
+      "name": "German 10y Bund",
+      "short": "Bund 10y",
+      "level": 3.26,
+      "change_pct": null,
+      "change_text": "Not trading 24 Dec; last 23 Dec",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "23 Dec",
+      "source_url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "group": "Rates",
+      "name": "UK 10y Gilt",
+      "short": "Gilt 10y",
+      "level": 5.03,
+      "change_pct": null,
+      "change_text": "-2.3bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "24 Dec",
+      "source_url": "https://www.nasdaq.com/articles/stocks-supported-us-china-trade-truce-extension"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0695,
+      "change_pct": null,
+      "change_text": "ECB reference rate 24 Dec",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec",
+      "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2775,
+      "change_pct": null,
+      "change_text": "ECB-derived, 24 Dec",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec",
+      "source_url": "https://www.stl.news/us-dollar-index-today-december-24-2026-11-am-et/"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 161.92,
+      "change_pct": null,
+      "change_text": "24 Dec; 162 is the watch level",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec",
+      "source_url": "https://tradingeconomics.com/japan/currency"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent crude",
+      "short": "Brent",
+      "level": 90.59,
+      "change_pct": -0.1,
+      "change_text": "Kitco afternoon, 24 Dec (no settle on 25 Dec)",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "24 Dec",
+      "source_url": "http://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold (spot)",
+      "short": "Gold",
+      "level": 3638.64,
+      "change_pct": 0.39,
+      "change_text": "24 Dec",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "24 Dec",
+      "source_url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": 5.46,
+      "change_pct": 0.82,
+      "change_text": "USD/lb, 24 Dec",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec",
+      "source_url": "https://tradingeconomics.com/commodity/copper"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 47189.33,
+      "change_pct": null,
+      "change_text": "7am ET 23 Dec; no 25 Dec quote found",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "23 Dec 7am ET",
+      "source_url": "https://fortune.com/article/price-of-bitcoin-12-23-2026"
+    }
+  ],
+  "stories": [
+    {
+      "title": "US-China truce extended six months, lifts risk on holiday volume",
+      "why": "Removes a tariff cliff and drove broad Christmas Eve gains, but thin liquidity means Monday 28 Dec is the first real test.",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+    },
+    {
+      "title": "Rates cap the rally: UST 10y ~5.04%, gilt 10y 5.03%",
+      "why": "Core PCE 3.4% keeps a January hike in play; equities rising against a 5% 10y is the fragile part. Gilt fell 2.3bp on 24 Dec.",
+      "url": "https://www.nasdaq.com/articles/stocks-supported-us-china-trade-truce-extension"
+    },
+    {
+      "title": "USD/JPY 161.92, a hair under 162",
+      "why": "Thin holiday liquidity plus a firm dollar (DXY reported ~106.2-106.35) leaves intervention risk as the tail for Monday's open.",
+      "url": "https://tradingeconomics.com/japan/currency"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "Asia: most venues shut or on holiday schedules 25 Dec; no Nikkei/Hang Seng close for today found. Last: Nikkei 60,615.39 (+0.70%), Hang Seng 22,697.41 (+0.46%) on 24 Dec. [Kalkine](https://kalkine.com/news/general-news/how-did-asia-and-europe-close-christmas-eve-as-the-nikkei-rose-070)",
+        "US futures: no Christmas Day quote found; 24 Dec pre-holiday S&P futures were +0.46% in the morning. [Premarket Daily](https://premarketdaily.com/2026/12/24/stock-futures-climb-on-china-trade-truce-while-crude-oil-extends-its-slide/)",
+        "Brent ~$90.5 and gold ~$3,637-3,639 on 24 Dec; copper +0.82% to $5.46/lb on an extended Anglo American Chile mine suspension. [Kitco](https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts)",
+        "BTC: $47,189 at 7am ET on 23 Dec; ~$9.9bn of options expire 25 Dec 08:00 UTC. [Fortune](https://fortune.com/article/price-of-bitcoin-12-23-2026)"
+      ]
+    },
+    {
+      "title": "Calendar",
+      "bullets": [
+        "No data, central bank speakers or earnings: US, UK and euro-area markets closed.",
+        "Next: markets reopen Monday 28 Dec; the holiday week has only three full sessions. [Admirals](https://admiralmarkets.com/analytics/traders-blog/stock-market-holiday-hours-christmas-new-year-2026)",
+        "Consensus figures for next week not retrieved."
+      ]
+    },
+    {
+      "title": "Underpriced",
+      "bullets": [
+        "**Holiday-liquidity gap risk.** Equities rallied into a ~5% 10y with a January hike priced; with desks empty, a single yield or yen move can gap on Monday. USD/JPY at 161.92 and the 162 level is the cleanest trigger. This is my read, not a sourced forecast."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Imperial Brands: Altria/JT £40/share (~£30bn), board 'minded to recommend'.** Fifth proposal, still conditional, firm-offer deadline 15 Jan 2027; with tobacco volumes in structural decline, the logic is cash-flow and scale, with regulatory and financing risk the swing factors. [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/imperial-brands-minded-recommend-fifth-084001190.html)",
+        "**Likely follow-up:** why would the board accept a 'final' bid after rejecting four, and what would a take-private financing look like at that size? Advisers not reported in sources retrieved."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "No verified FT link retrieved",
+      "url": "https://www.ft.com/",
+      "why": "Searches returned no FT Lex, Unhedged or Alphaville piece dated within 24h, so none is recommended rather than guessing a link."
+    },
+    {
+      "type": "podcast",
+      "title": "FT Unhedged episode list",
+      "url": "https://shows.acast.com/unhedged/episodes",
+      "why": "Year-end episodes (e.g. 'We wish you a miserable Christmas', reported dated 15 Dec) fit a dead tape; I could not verify an episode URL, so pick the latest."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Kalkine, Asia/Europe Christmas Eve close",
+      "url": "https://kalkine.com/news/general-news/how-did-asia-and-europe-close-christmas-eve-as-the-nikkei-rose-070"
+    },
+    {
+      "title": "CEO Economy, NYSE close 24 Dec",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+    },
+    {
+      "title": "Nasdaq, truce extension / gilt",
+      "url": "https://www.nasdaq.com/articles/stocks-supported-us-china-trade-truce-extension"
+    },
+    {
+      "title": "Trading Economics, Bund",
+      "url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "title": "Kitco, gold/Brent",
+      "url": "http://www.kitco.com/news/article/2026-12-24/gold-and-silver-gain-us-dollar-eases-equities-rally-christmas-eve-trading"
+    },
+    {
+      "title": "Trading Economics, gold",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "Trading Economics, copper",
+      "url": "https://tradingeconomics.com/commodity/copper"
+    },
+    {
+      "title": "ECB reference rates",
+      "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
+    },
+    {
+      "title": "Trading Economics, JPY",
+      "url": "https://tradingeconomics.com/japan/currency"
+    },
+    {
+      "title": "STL News, USD index",
+      "url": "https://www.stl.news/us-dollar-index-today-december-24-2026-11-am-et/"
+    },
+    {
+      "title": "Fortune, BTC",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-23-2026"
+    },
+    {
+      "title": "Admirals, holiday hours",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/stock-market-holiday-hours-christmas-new-year-2026"
+    },
+    {
+      "title": "Premarket Daily",
+      "url": "https://premarketdaily.com/2026/12/24/stock-futures-climb-on-china-trade-truce-while-crude-oil-extends-its-slide/"
+    },
+    {
+      "title": "Yahoo Finance, Imperial",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/imperial-brands-minded-recommend-fifth-084001190.html"
+    }
+  ],
+  "speech": "Good morning. It is Christmas Day, and US and most European markets are closed, so there is nothing to trade today. The last prints came on Christmas Eve. The S and P 500 rose zero point seven one percent to seven thousand four hundred thirty-one on the six month extension of the US China trade truce. The Nikkei gained zero point seven percent and the Hang Seng zero point four six percent in a half day session. The constraint is rates. The US ten year yield sits around five point oh four percent after core PCE inflation of three point four percent, and a January Fed hike is heavily priced. The gilt ten year was about five point oh three percent. Dollar yen is at one sixty one point nine two, just under the one sixty two level to watch. Brent is near ninety dollars and gold near thirty six hundred and thirty eight. Markets reopen Monday, and thin holiday liquidity means the first real test of this rally comes then. The live deal is Imperial Brands, where the board is minded to back a forty pound per share bid from Altria and Japan Tobacco."
+}
