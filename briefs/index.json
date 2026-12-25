@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-25-weekly",
+      "mode": "WEEKLY",
+      "generated_at": "2026-12-25T21:50:00Z",
+      "headline": "S&P +1.9% on week, 10y stuck at 5.03%; Imperial bid at £40"
+    },
+    {
       "id": "2026-12-25-morning",
       "mode": "MORNING",
       "generated_at": "2026-12-25T06:20:00Z",

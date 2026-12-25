@@ -1,0 +1,380 @@
+{
+  "id": "2026-12-25-weekly",
+  "mode": "WEEKLY",
+  "generated_at": "2026-12-25T21:50:00Z",
+  "headline": "S&P +1.9% on week, 10y stuck at 5.03%; Imperial bid at £40",
+  "notification": "S&P 500 +1.9% on the week to 7,430.93 (YTD +8.55%); UST 10y 5.032%. Imperial Brands board minded to back £40 Altria/JT bid.",
+  "lead": {
+    "title": "Equities ignored a 5% 10-year and hot core PCE; rates are the unresolved risk",
+    "body": "S&P 500 closed the holiday week at **7,430.93 (+1.9% vs 18 Dec, derived; YTD +8.55%)**, a second straight weekly gain, with the Nasdaq at 25,187.15 and the Dow at 50,539.15 (all 24 Dec, 1pm ET close). Core PCE of 3.4% did not change the rates picture: **UST 10y 5.032%, 2y 4.86%**, with a January hike ~85% priced per my 24 Dec brief and the 10y on course for its biggest annual rise since 2022 (CNBC). The equity bid came from breadth: the six-month US-China truce extension to 10 July 2027 and a Tuesday chip-curb rout reversed. Europe did well on thin volume (STOXX 600 658.29, five-week high, YTD +11.2%). Brent ended roughly flat at $90.80 (+0.9%) despite Hormuz tanker attacks. EUR/USD logged a ninth weekly loss near 1.067 and USD/JPY ran to 162.26. Liquidity was poor all week, so treat the gains as weak signal until Monday 28 Dec."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7430.93,
+      "change_pct": 1.89,
+      "change_text": "YTD +8.55% (wk vs 7,292.94 on 18 Dec, derived)",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close (1pm ET)",
+      "source_url": "https://historyofmarket.com/sp500/performance/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 25187.15,
+      "change_pct": 1.57,
+      "change_text": "YTD not verified (wk vs 24,798.46, derived)",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close (1pm ET)",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": 6257.19,
+      "change_pct": null,
+      "change_text": "Weekly/YTD not verified; STOXX 600 YTD +11.2%",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close",
+      "source_url": "https://www.brecorder.com/news/40455268/european-shares-scale-five-week-peak-in-christmas-eve-rally"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 26305.63,
+      "change_pct": 3.24,
+      "change_text": "Xetra shut 24 Dec; 23 Dec last close; YTD not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "23 Dec close (last)",
+      "source_url": "https://qncnews.com/2026/12/24/stoxx-600-ends-at-highest-level-since-november-16-as-european-shares-gain-on-christmas-eve/"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8382.2,
+      "change_pct": 2.8,
+      "change_text": "YTD not verified (wk vs 8,154.32, derived)",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec early close",
+      "source_url": "https://qncnews.com/2026/12/24/stoxx-600-ends-at-highest-level-since-november-16-as-european-shares-gain-on-christmas-eve/"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10938.0,
+      "change_pct": 2.37,
+      "change_text": "YTD not verified (wk vs 10,684.83, derived)",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec early close",
+      "source_url": "https://qncnews.com/2026/12/24/stoxx-600-ends-at-highest-level-since-november-16-as-european-shares-gain-on-christmas-eve/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 60615.39,
+      "change_pct": 0.22,
+      "change_text": "YTD not verified (wk vs 60,482.35, derived)",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 22697.41,
+      "change_pct": 3.14,
+      "change_text": "Half-day; YTD not verified (wk vs 22,006.64, derived; sources differ on 18 Dec close)",
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.86,
+      "change_pct": null,
+      "change_text": "~+5bp wk vs 4.804%; YTD not verified",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "24 Dec",
+      "source_url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 5.032,
+      "change_pct": null,
+      "change_text": "~+6bp wk vs 4.974%; biggest annual rise since 2022",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "24 Dec",
+      "source_url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0666,
+      "change_pct": null,
+      "change_text": "Ninth straight weekly loss (approx, weekly wrap)",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "Week to 24 Dec",
+      "source_url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/21st-to-25th-weekly-pairs-in-focus/252973"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.277,
+      "change_pct": null,
+      "change_text": "Approx, weekly wrap",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "Week to 24 Dec",
+      "source_url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/21st-to-25th-weekly-pairs-in-focus/252973"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 161.8,
+      "change_pct": null,
+      "change_text": "Week high 162.26 (approx, weekly wrap)",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "Week to 24 Dec",
+      "source_url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/21st-to-25th-weekly-pairs-in-focus/252973"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 90.8,
+      "change_pct": 0.9,
+      "change_text": "Settle 24 Dec; no trade 25 Dec; YTD not verified",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "24 Dec settle",
+      "source_url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": 3646.7,
+      "change_pct": null,
+      "change_text": "Day +0.78% (ticker, not labelled close); weekly not verified",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "24 Dec ticker",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 49761.63,
+      "change_pct": null,
+      "change_text": "Day +2.46% (ticker snapshot); weekly not verified",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "24 Dec ticker",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Rates ceiling: 10y at 5.03%, January Fed hike ~85% priced (strengthening)",
+      "why": "Core PCE 3.4% (3-year high) was absorbed with the 10y only +1-2bp a day, but the 2s10s curve is flat at roughly 17-19bp and the 10y is on pace for the largest annual rise since 2022. The Fed hiked in December to 4.00-4.25% with 2027 dots higher; the ECB hiked to 2.75% and the BoE held 5-4. Strengthening: every equity rally is now running against a 5% discount rate.",
+      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+    },
+    {
+      "title": "AI chip export controls: Tuesday rout, then relief (fading)",
+      "why": "Congress cleared the export bills Tuesday (SMH -4%, Nvidia hit by an S&P rating cut), then chips rebounded Wednesday and Trump said he would sign the bill. The shock is now known and priced; it fades as a driver unless implementation detail lands, but semis lagged Thursday's rally.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+      "title": "US-China truce extension and holiday breadth (fading by Monday)",
+      "why": "The six-month extension to 10 July 2027 removes the 10 January expiry cliff and lifted all 11 S&P sectors on Thursday, with the STOXX 600 at a five-week high. The effect was on thin volume, so it fades unless Monday confirms it with real liquidity; China had not immediately confirmed it.",
+      "url": "https://qncnews.com/2026/12/24/stoxx-600-ends-at-highest-level-since-november-16-as-european-shares-gain-on-christmas-eve/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Biggest surprise",
+      "bullets": [
+        "**Hot core PCE at 3.4% barely registered.** Core PCE beat (3.4% vs 3.3% consensus) with a January hike ~85% priced, yet the S&P rose on three of four sessions this week and yields moved single basis points. Either rate-hike pricing was already complete, or holiday liquidity masked a repricing that Monday delivers.",
+        "**Imperial Brands moved from rejection to 'minded to recommend' in 12 days**, with five proposals from £36.40 to £40 ([source](https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/))."
+      ]
+    },
+    {
+      "title": "Deal roundup",
+      "bullets": [
+        "**Imperial Brands / Altria + Japan Tobacco, £40/share cash, ~£30.2bn:** board minded to recommend (not a firm offer); put-up-or-shut-up extended to 15 Jan 2027. Altria-controlled vehicle buys Imperial and JT takes the US business, easing antitrust. Advisers not reported in sources I retrieved. ([source](https://qz.com/imperial-brands-altria-japan-tobacco-takeover-board-122426))",
+        "**Expro / Baker Hughes subsea and deepwater production systems, $3.5bn:** oilfield-services consolidation. Advisers not reported. ([tracker](https://inforcapital.com/blog/2026-12-24-strategic-ma-accelerates-with-multi-billion-dollar-deals-150-transactions-signal-broad-based-buyer-confidence/))",
+        "**Renesas / Aras, $2.25bn:** industrial-software push. Advisers not reported (same tracker).",
+        "**DuPont / Nelipak Healthcare Packaging from KKR, $1.625bn:** healthcare packaging tuck-in, a KKR exit. Advisers not reported (same tracker).",
+        "Tracker data is low-grade (it contained an obvious size error on another deal); the AstraZeneca/Rhythm ($10.1bn) and Samsung/Modexus ($14.5bn) items in other trackers conflict and are unverified."
+      ]
+    },
+    {
+      "title": "Next week",
+      "bullets": [
+        "Calendar not verified: I could not retrieve a dated preview for 28-31 Dec. US and European markets reopen Monday 28 Dec after Christmas; check exchange holiday schedules for New Year's Day.",
+        "**The one that matters:** Monday's reopen, i.e. whether the 10y holds 5.03% with full liquidity and whether USD/JPY pushes through 162 (intervention risk). The next Fed decision is 26-27 Jan; Imperial's deadline is 15 Jan."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "podcast",
+      "title": "Odd Lots: Adam Tooze on the 20th Anniversary of Wages of Destruction (21 Dec)",
+      "url": "https://podcastaddict.com/odd-lots/episode/259547340",
+      "why": "Long-form war-economy history from Tooze: useful context for energy shocks, rate regimes and state-driven industrial policy. Listing via an aggregator, not Bloomberg's page. No FT article link could be verified this run."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance: stock market today 24 Dec",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+      "title": "CEOEconomy: NYSE market close 24 Dec",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24"
+    },
+    {
+      "title": "History of Market: S&P 500 YTD",
+      "url": "https://historyofmarket.com/sp500/performance/"
+    },
+    {
+      "title": "QNC News: STOXX 600 24 Dec",
+      "url": "https://qncnews.com/2026/12/24/stoxx-600-ends-at-highest-level-since-november-16-as-european-shares-gain-on-christmas-eve/"
+    },
+    {
+      "title": "Business Recorder: European shares Christmas Eve",
+      "url": "https://www.brecorder.com/news/40455268/european-shares-scale-five-week-peak-in-christmas-eve-rally"
+    },
+    {
+      "title": "CNBC: Treasury yields 24 Dec",
+      "url": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html"
+    },
+    {
+      "title": "The National: oil weekly",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+    },
+    {
+      "title": "DailyForex: weekly pairs",
+      "url": "https://www.dailyforex.com/forex-technical-analysis/2026/12/21st-to-25th-weekly-pairs-in-focus/252973"
+    },
+    {
+      "title": "Stockanalysis: Imperial Brands",
+      "url": "https://stockanalysis.com/news/imperial-brands-board-minded-back-altria-offer/"
+    },
+    {
+      "title": "Quartz: Imperial Brands",
+      "url": "https://qz.com/imperial-brands-altria-japan-tobacco-takeover-board-122426"
+    },
+    {
+      "title": "Quartz: BoE holds, ECB raises",
+      "url": "https://qz.com/bank-england-holds-rate-ecb-raises-121726"
+    },
+    {
+      "title": "Inforcapital: M&A week",
+      "url": "https://inforcapital.com/blog/2026-12-24-strategic-ma-accelerates-with-multi-billion-dollar-deals-150-transactions-signal-broad-based-buyer-confidence/"
+    },
+    {
+      "title": "Podcast Addict: Odd Lots",
+      "url": "https://podcastaddict.com/odd-lots/episode/259547340"
+    }
+  ],
+  "speech": "Good evening. This is your weekly markets brief for Friday the twenty fifth of December. Markets are shut for Christmas, so the last prints are Thursday's. The S and P 500 closed the holiday week at seven thousand four hundred and thirty point nine three, up about one point nine percent on the week and eight point five five percent year to date. The ten year Treasury yield sits at five point oh three percent and the two year at four point eight six, with a January Fed hike heavily priced after core PCE of three point four percent. Equities largely ignored that, helped by the six month extension of the US China trade truce. Brent settled at ninety dollars eighty, roughly flat on the week despite tanker attacks. The euro posted a ninth straight weekly loss near one point oh six seven, and the yen weakened toward one hundred and sixty two. The live deal is Imperial Brands, whose board is minded to recommend a forty pound per share bid from Altria and Japan Tobacco, with a firm offer deadline of the fifteenth of January. Thin holiday volume means Monday's reopen is the real test."
+}
