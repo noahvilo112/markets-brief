@@ -1,0 +1,379 @@
+{
+  "id": "2026-12-28-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-28T06:09:48Z",
+  "headline": "Chip bill hits Asia tech; 10y at 5.04% before Fed minutes",
+  "notification": "Chip export bill becomes law: Nasdaq 100 futs -0.8%, Kospi -1.3%, Hang Seng -1.0%. UST 10y 5.04%; Fed minutes Wed.",
+  "lead": {
+    "title": "US chip export bill becomes law unsigned; AI semis lead Asia lower, Nasdaq futures -0.8%",
+    "body": "Trump will let the bill tightening chip export rules to China become law without his signature, and China has warned of countermeasures. Nikkei -0.4% to 60,009.59, Hang Seng -1.0%, Kospi -1.3%; Nasdaq 100 futures -0.80% vs S&P futures -0.40% (page ticker, time not stated), so the pain is concentrated in semis. **The tail risk is Chinese rare-earth export curbs**, not the bill itself. Thin holiday liquidity amplifies moves."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500 (24 Dec close)",
+      "short": "S&P 500",
+      "level": 7430.93,
+      "change_pct": 0.71,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close",
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Comp (24 Dec close)",
+      "short": "Nasdaq",
+      "level": 25187.15,
+      "change_pct": 0.63,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close",
+      "source_url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified (Xetra shut 24 Dec)",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100 (24 Dec close)",
+      "short": "FTSE 100",
+      "level": 10938.0,
+      "change_pct": 0.3,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "24 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 60009.59,
+      "change_pct": -0.4,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 22474.41,
+      "change_pct": -1.0,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.85,
+      "change_pct": null,
+      "change_text": "24 Dec close",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "24 Dec close",
+      "source_url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 5.04,
+      "change_pct": null,
+      "change_text": "+2bp vs 22 Dec",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "24 Dec close",
+      "source_url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.2623,
+      "change_pct": null,
+      "change_text": "24 Dec",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "24 Dec",
+      "source_url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.069,
+      "change_pct": -0.14,
+      "change_text": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2773,
+      "change_pct": -0.23,
+      "change_text": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 162.18,
+      "change_pct": 0.23,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 90.54,
+      "change_pct": -0.3,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "28 Dec ~02:30 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": 3615.37,
+      "change_pct": -0.64,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "28 Dec",
+      "source_url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": 5.43,
+      "change_pct": -0.41,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "/lb",
+      "as_of": "28 Dec",
+      "source_url": "https://tradingeconomics.com/commodity/copper"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 49799.82,
+      "change_pct": 1.02,
+      "change_text": null,
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "27 Dec",
+      "source_url": "https://nasdaq.com/articles/crypto-market-today-dec-27-bitcoin-holds-near-50000-crypto-markets-search-direction-ahead"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Chip export bill becomes law; China threatens countermeasures",
+      "why": "Semis (SK hynix, Samsung, TSMC, Kioxia) led Asia lower. Analysts say retaliation likely measured, but rare-earth restrictions would be the escalation to watch; Axios reports Trump warned of a Taiwan-linked feud.",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    },
+    {
+      "title": "Fed minutes (Wed) against a 5.04% 10y and 4.85% 2y",
+      "why": "The 2y sits well above the 4.00-4.25% funds range after the unanimous December hike, so the market is pricing further tightening. The minutes show how entrenched that is; 10y gained 2bp over Christmas week.",
+      "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+    },
+    {
+      "title": "Brent holds ~$90 on US-Iran / Hormuz tension",
+      "why": "Brent $90.54 (-0.3%) with WTI $80.74. Energy is the other leg of the inflation story keeping yields at 5%. Source dating is loose, so treat level as indicative.",
+      "url": "https://www.zeebiz.com/markets/commodities/news-crude-oil-prices-today-brent-near-91-wti-around-81-amid-us-iran-tensions-what-is-driving-prices-407728"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "Asia: Nikkei 60,009.59 (-0.4%), Hang Seng 22,474.41 (-1.0%), Shanghai 3,552.52 (-0.2%), Kospi 5,177.59 (-1.3%) at ~02:30 GMT ([AFP/Yahoo](https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html)).",
+        "US close 24 Dec (half day): S&P 500 7,430.93 (+0.71%), Dow 50,539.15 (+0.86%), Nasdaq 25,187.15 (+0.63%), highest S&P close since 13 Nov; VIX 14.82 ([Portfolio Terminal](https://portfolio-terminal.com/markets/stock-market-close/december-24-2026)). US was shut 25 Dec.",
+        "Futures: S&P -0.40%, Dow -0.18%, Nasdaq 100 -0.80% (ticker, timing unclear).",
+        "FX: USD/JPY 162.18 (from 161.80), EUR/USD 1.0690, GBP/USD 1.2773. Gold ~$3,615 (-0.6%); BTC ~$49.8k (27 Dec).",
+        "Europe: FTSE 100 closed 10,938.00 (+0.3%) on 24 Dec; Euro Stoxx 50, DAX, CAC and Gilt closes not verified this run.",
+        "Deals: no verified big announcements overnight. Year-to-date global M&A is $5.1tn (+16%) per LSEG through 21 Dec ([Khaleej Times](https://www.khaleejtimes.com/business/megadeals-to-drive-global-ma-surge-into-2027-bankers-say))."
+      ]
+    },
+    {
+      "title": "Calendar (ET)",
+      "bullets": [
+        "**08:30** Nov advance goods trade: consensus deficit $145.8bn, prior $149.7bn.",
+        "**10:30** Dallas Fed manufacturing, prior 6.8; no consensus found.",
+        "Tue 29: FHFA HPI (consensus +0.1% m/m) and Case-Shiller. **Wed 30, 14:00: Fed minutes** (8-9 Dec). Thu 31: jobless claims; US shut 1 Jan ([PreMarket Daily](https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/)).",
+        "No major earnings or Fed speakers found."
+      ]
+    },
+    {
+      "title": "Underpriced",
+      "bullets": [
+        "**Rate-vol complacency.** VIX closed 14.82 while the 10y is 5.04% and the 2y (4.85%) is above the top of the funds range. If the minutes show appetite for more hikes, equity vol is cheap relative to that backdrop. This is my read, not a market-implied figure."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Pitch: megadeals are driving the 2027 M&A outlook.** Record $5bn+ deal count and software M&A +48% to $562bn (LSEG) show boards are acting despite 5% yields: strategic buyers with stock currency and sponsors with private credit are filling the gap.",
+        "**Likely follow-up:** how does a 5% 10y change LBO maths, and which sponsors can still clear returns hurdles?"
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "No verified FT link this run",
+      "url": "https://www.ft.com",
+      "why": "ft.com refused automated fetches and search could not return a dated FT article from the last 24h, so none is recommended."
+    },
+    {
+      "type": "podcast",
+      "title": "Odd Lots: Adam Tooze on the 20th anniversary of Wages of Destruction",
+      "url": "https://podcastaddict.com/odd-lots/episode/259547340",
+      "why": "Macro-history on war economies, useful context for the chip and China escalation theme. Listing date (21 Dec) not confirmed against Bloomberg."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AFP via Yahoo Finance: Asian stocks sink",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+    },
+    {
+      "title": "Portfolio Terminal: 24 Dec close",
+      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
+    },
+    {
+      "title": "PreMarket Daily: week ahead",
+      "url": "https://premarketdaily.com/2026/12/27/week-ahead-fed-minutes-test-sp-500-at-7430-as-chip-bill-awaits-trump/"
+    },
+    {
+      "title": "Trading Economics: gold",
+      "url": "https://tradingeconomics.com/commodity/gold"
+    },
+    {
+      "title": "Trading Economics: copper",
+      "url": "https://tradingeconomics.com/commodity/copper"
+    },
+    {
+      "title": "Investing.com: Bund 10y history",
+      "url": "https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data"
+    },
+    {
+      "title": "Nasdaq: Crypto market today 27 Dec",
+      "url": "https://nasdaq.com/articles/crypto-market-today-dec-27-bitcoin-holds-near-50000-crypto-markets-search-direction-ahead"
+    },
+    {
+      "title": "Zeebiz: crude oil prices",
+      "url": "https://www.zeebiz.com/markets/commodities/news-crude-oil-prices-today-brent-near-91-wti-around-81-amid-us-iran-tensions-what-is-driving-prices-407728"
+    },
+    {
+      "title": "Khaleej Times: megadeals M&A 2027",
+      "url": "https://www.khaleejtimes.com/business/megadeals-to-drive-global-ma-surge-into-2027-bankers-say"
+    }
+  ],
+  "speech": "Good morning. It is Monday the twenty eighth of December. The main story is the US chip export bill, which will become law without President Trump's signature. China has warned of countermeasures, and semiconductor stocks led Asia lower. The Nikkei fell zero point four percent to just over sixty thousand, the Hang Seng fell one percent, and the Kospi dropped one point three percent. Nasdaq one hundred futures are down about zero point eight percent, twice the move in S and P futures. The S and P closed Christmas Eve at seven thousand four hundred thirty, up zero point seven percent. The ten year Treasury yield is five point oh four percent and the two year is four point eight five, above the top of the Fed's range. Fed minutes on Wednesday are the key event this week. Brent is near ninety dollars, gold is around thirty six hundred fifteen, and the dollar is at one sixty two against the yen. Liquidity is thin, so moves can overshoot. No verified Financial Times piece today."
+}
