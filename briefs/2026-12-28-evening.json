@@ -1,0 +1,354 @@
+{
+  "id": "2026-12-28-evening",
+  "mode": "EVENING",
+  "generated_at": "2026-12-28T21:50:00Z",
+  "headline": "Chip curbs fade: S&P -0.16%, SOX +0.8%; gold -1.1%",
+  "notification": "S&P 500 -0.16% to 7,418.97, Nasdaq -0.38%; chip index rose 0.8% despite curbs. Gold -1.1%, UST 10y 5.04%. Fed minutes Wed.",
+  "lead": {
+    "title": "Morning's chip-curb panic faded: S&P -0.16%, semis actually closed up 0.8%",
+    "body": "Futures pointed to Nasdaq 100 -0.8% and S&P -0.4% on the chip export law and the US strike on Cuba. The cash close was far milder: S&P 500 -0.16% to 7,418.97, Nasdaq Comp -0.38%, Nasdaq 100 -0.28%, while the PHLX Semiconductor index finished **+0.84%** after reversing a midday loss. The damage landed elsewhere: Micron -1.8%, crypto proxies (Coinbase -3.6%, Robinhood -3.7%, Strategy -3.5%) and cruise lines (-1.9% to -3.1%), with rare-earth names bid (USA Rare Earth +13.1%). Rates did not move: UST 10y 5.04%, 2y 4.85%, both unchanged vs Thursday. Gold fell about 1.1% to ~$3,606 as the dollar firmed (DXY ~106.4 midday). Thin holiday volumes."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7418.97,
+      "change_pct": -0.16,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 25090.63,
+      "change_pct": -0.38,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": 0.53,
+      "change_text": "Level not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://squawknews.com/news/1166098-european-markets-close-higher-euro-stoxx-50-0-53-dax-0-57-cac-40-0-23-ftse-mib-0-4"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 26454.58,
+      "change_pct": 0.57,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://squawknews.com/news/1166098-european-markets-close-higher-euro-stoxx-50-0-53-dax-0-57-cac-40-0-23-ftse-mib-0-4"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8401.16,
+      "change_pct": 0.23,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://squawknews.com/news/1166098-european-markets-close-higher-euro-stoxx-50-0-53-dax-0-57-cac-40-0-23-ftse-mib-0-4"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified (London reportedly shut)",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.85,
+      "change_pct": null,
+      "change_text": "unch vs 24 Dec",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "28 Dec",
+      "source_url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 5.04,
+      "change_pct": null,
+      "change_text": "unch vs 24 Dec",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "28 Dec",
+      "source_url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.266,
+      "change_pct": null,
+      "change_text": "highest since 4 Dec",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "28 Dec, midday",
+      "source_url": "https://bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified (UK shut)",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.067,
+      "change_pct": -0.28,
+      "change_text": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec, ticker untimed",
+      "source_url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2774,
+      "change_pct": -0.09,
+      "change_text": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec, ticker untimed",
+      "source_url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 162.74,
+      "change_pct": 0.5,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec, ticker untimed",
+      "source_url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 88.12,
+      "change_pct": -0.11,
+      "change_text": "Ticker untimed; ActionForex midday had 88.26",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "28 Dec, ticker untimed",
+      "source_url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold (Feb futures)",
+      "short": "Gold",
+      "level": 3606,
+      "change_pct": -1.1,
+      "change_text": null,
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "28 Dec ~16:08 ET",
+      "source_url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    }
+  ],
+  "stories": [
+    {
+      "title": "Chip curbs: headline risk, not a rout",
+      "why": "Semis closed +0.84% after the midday dip; Nvidia flat at $141.85, Broadcom +1.4%, Micron -1.8%. The morning's concern was Chinese rare-earth countermeasures, which is why rare-earth names ripped (Critical Metals +19.4%).",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+    },
+    {
+      "title": "Dollar firm, gold sold, yields pinned above 5%",
+      "why": "DXY ~106.4 and USD/JPY ~162.7 (ticker, untimed) against UST 10y 5.04%; gold -1.1% to ~$3,606. With Fed minutes due Wednesday, markets sit on hike-risk pricing rather than adding to it.",
+      "url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282"
+    },
+    {
+      "title": "Europe grinds higher in thin trade",
+      "why": "STOXX 600 +0.44% to 661.52, a seventh straight gain; DAX +0.57%, CAC +0.23%, Rheinmetall +3.7%, German autos -0.6% to -1.3%. Bund 10y 3.266% is the highest since 4 Dec, so equities rose into rising yields.",
+      "url": "https://squawknews.com/news/1166098-european-markets-close-higher-euro-stoxx-50-0-53-dax-0-57-cac-40-0-23-ftse-mib-0-4"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Versus the morning call",
+      "bullets": [
+        "**Morning was too bearish on tech.** It had Nasdaq 100 futures -0.8% and framed semis as the pain point; the cash Nasdaq 100 closed -0.28% and the SOX closed up 0.84%.",
+        "**Right on the tail risk:** the morning flagged Chinese rare-earth curbs as the real risk, and rare-earth names (USA Rare Earth +13.1%) were the day's biggest winners.",
+        "**Right on rates:** 10y held at 5.04% going into Fed minutes. [Source](https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026)",
+        "The morning did not anticipate the US strike on Cuba as a co-driver; it was cited as a risk-off factor in the day's coverage."
+      ]
+    },
+    {
+      "title": "Deals and corporate news",
+      "bullets": [
+        "No notable M&A, IPO or leveraged finance announcement verified for 28 Dec across my searches; the holiday week is quiet.",
+        "Movers: Coinbase -3.6%, Robinhood -3.7%, Strategy -3.5% (crypto-linked, BTC level not verified); Norwegian Cruise -3.1%, Royal Caribbean -2.3%, Carnival -1.9%."
+      ]
+    },
+    {
+      "title": "Watch tomorrow",
+      "bullets": [
+        "Wednesday 2pm ET: Fed December minutes, the main event given 5%+ 10y yields.",
+        "Whether Chinese authorities respond to the chip law, rare-earth curbs being the escalation path.",
+        "Thin liquidity into year-end; European exchanges shut Friday for New Year's Day, Santa Claus rally window runs to 5 Jan."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "FT Unhedged podcast: episode listings (FT article links not retrieved)",
+      "url": "https://shows.acast.com/unhedged/episodes",
+      "why": "No verified FT article published in the last 24h came back from search and ft.com was not retrievable, so I am not offering one; this is the Unhedged episode feed."
+    },
+    {
+      "type": "podcast",
+      "title": "CSIS AI Policy Podcast: chip export bills in the NDAA final text",
+      "url": "https://www.csis.org/podcasts/ai-policy-podcast/ndaa-brings-jensen-gate-full-circle-new-california-ai-bills-nsas",
+      "why": "Background on the legislation behind today's chip move (recorded 9 Dec; not one of your usual shows, as none of those had a verified relevant episode)."
+    }
+  ],
+  "sources": [
+    {
+      "title": "The Company Chronicle: US close 28 Dec",
+      "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+    },
+    {
+      "title": "SquawkNews: European close",
+      "url": "https://squawknews.com/news/1166098-european-markets-close-higher-euro-stoxx-50-0-53-dax-0-57-cac-40-0-23-ftse-mib-0-4"
+    },
+    {
+      "title": "Investing.com: yields, FX, commodities",
+      "url": "https://in.investing.com/news/stock-market-news/euro-yields-ease-off-3week-highs-as-tech-friction-and-softer-oil-buoy-5773282"
+    },
+    {
+      "title": "BNN Bloomberg: euro zone yields",
+      "url": "https://bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba"
+    },
+    {
+      "title": "ActionForex: market overview",
+      "url": "https://actionforex.com/action-insight/market-overview/665259-chip-curbs-and-cuba-strikes-sour-risk-sentiment-but-dollar-falls-short-of-a-breakout"
+    }
+  ],
+  "speech": "Good evening. Markets shrugged off the chip export law today. The S and P 500 fell just point one six percent to seven thousand four hundred and eighteen, and the Nasdaq Composite lost point three eight percent. This morning futures pointed to a much deeper drop in tech, so the call was too bearish. The semiconductor index actually closed up point eight percent after reversing a midday loss. The pain showed up in crypto linked stocks and cruise lines instead, while rare earth names jumped. Treasury yields were unchanged, with the ten year at five point oh four percent. Gold fell about one point one percent to roughly thirty six hundred dollars as the dollar firmed. In Europe, the DAX gained point five seven percent and the CAC forty rose point two three percent in thin holiday trade. Tomorrow, watch for any Chinese response to the chip law. The Fed minutes land on Wednesday afternoon."
+}

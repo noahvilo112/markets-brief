@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-28-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-28T21:50:00Z",
+      "headline": "Chip curbs fade: S&P -0.16%, SOX +0.8%; gold -1.1%"
+    },
+    {
       "id": "2026-12-28-morning",
       "mode": "MORNING",
       "generated_at": "2026-12-28T06:09:48Z",
