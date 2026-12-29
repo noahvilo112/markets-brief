@@ -1,0 +1,361 @@
+{
+  "id": "2026-12-29-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-29T06:09:45Z",
+  "headline": "Asia rebounds on tech; 10y 5.03% ahead of Fed minutes",
+  "notification": "Asia bounces: Hang Seng +1.1%, Nikkei +0.7%; UST 10y 5.03%. 7y auction today, Fed minutes Wed after weak 2y/5y auctions.",
+  "lead": {
+    "title": "Asia bounces after Monday's chip-led US dip; the bond market is the real test",
+    "body": "S&P 500 closed -0.16% at 7,418.97 and Nasdaq -0.38% on the US strike on Cuba and chip-export curbs (Micron ~-3%, AMD >-2%), but US futures were little changed and Asia rebounded: Hang Seng +1.1% to 22,634.27, Nikkei +0.7%, Kospi +1.2% ([AP](https://www.wpxi.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/)). **The sharper signal is in Treasuries:** Monday's 2y and 5y auctions priced at 4.864% and 4.888%, up from 4.7%/4.719% the prior sale, on weaker bid-to-cover, with the 10y at ~5.03%. Today's $44bn 7y is the next test. Markets price a January Fed hike (Fed hiked 25bp on 9 Dec; inflation 3.7%). Thin year-end liquidity exaggerates moves."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500 (28 Dec close)",
+      "short": "S&P 500",
+      "level": 7418.97,
+      "change_pct": -0.16,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Comp (28 Dec close)",
+      "short": "Nasdaq",
+      "level": 25090.63,
+      "change_pct": -0.38,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100 (last close, UK shut 28 Dec)",
+      "short": "FTSE 100",
+      "level": 10938.0,
+      "change_pct": 0.28,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "last close, board 29 Dec 03:09",
+      "source_url": "https://www.riotimesonline.com/global-economy-briefing-december-29-2026"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 60377.7,
+      "change_pct": 0.7,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec Asia session (AP)",
+      "source_url": "https://www.wpxi.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 22634.27,
+      "change_pct": 1.1,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec Asia session (AP)",
+      "source_url": "https://www.wpxi.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified (only auction high yield 4.864%)",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 5.03,
+      "change_pct": null,
+      "change_text": "-1bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "29 Dec Asia session (AP)",
+      "source_url": "https://www.wpxi.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0668,
+      "change_pct": -0.28,
+      "change_text": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2773,
+      "change_pct": -0.2,
+      "change_text": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 162.733,
+      "change_pct": 0.58,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 88.98,
+      "change_pct": 1.1,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "29 Dec Asia session (AP)",
+      "source_url": "https://www.wpxi.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold (28 Dec close)",
+      "short": "Gold",
+      "level": 3606.6,
+      "change_pct": -1.1,
+      "change_text": "Quotes conflict on 29 Dec ($3,603 vs $3,623)",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": 5.46,
+      "change_pct": 1.29,
+      "change_text": "unit not stated by source",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec 03:09 board",
+      "source_url": "https://www.riotimesonline.com/global-economy-briefing-december-29-2026"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin (28 Dec close)",
+      "short": "BTC",
+      "level": 48719.23,
+      "change_pct": -1.83,
+      "change_text": null,
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "28 Dec close",
+      "source_url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Treasury auctions soften before today's 7y",
+      "why": "2y/5y auctions came 16-17bp above the prior sale with weaker bid-to-cover; a tail in the $44bn 7y would push the 10y through 5.04% and hit duration-heavy equities.",
+      "url": "https://www.riotimesonline.com/global-economy-briefing-december-29-2026"
+    },
+    {
+      "title": "Fed minutes Wednesday 2pm ET; January hike priced",
+      "why": "Minutes from the 8-9 Dec meeting will be read for hike pace; Asia expects another hike in January against 3.7% inflation and a weak labour print (-6,000 jobs in November).",
+      "url": "https://www.wpxi.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/"
+    },
+    {
+      "title": "US strike on Cuba and chip-export curbs",
+      "why": "Cuba cut remaining diplomatic ties; safe havens did not bid (gold -1.1%, BTC -1.8%) as the dollar firmed. Chip curbs on China take effect Friday, keeping semis the weak link.",
+      "url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "**Asia (29 Dec):** Nikkei +0.7% to 60,377.70, Kospi +1.2%, Hang Seng +1.1%, Shanghai +0.2%, ASX 200 +0.6% ([AP](https://www.wpxi.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/)).",
+        "**FX:** USD/JPY 162.71, near the intervention-risk zone flagged by FXStreet; EUR/USD 1.0668 ([AP](https://www.wpxi.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/)).",
+        "**Oil:** Brent +1.1% to $88.98; the AP quote conflicts with a $80 crude close on the US side, so treat levels loosely.",
+        "**Europe:** no verified European open levels this morning; Euro Stoxx 50, DAX, CAC, Bund, gilt left unverified."
+      ]
+    },
+    {
+      "title": "Calendar",
+      "bullets": [
+        "**09:00 ET:** S&P/Case-Shiller 20-city (Oct), consensus +2.4% y/y vs 2.6% prior, -0.2% m/m ([Investing.com](https://uk.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5052944)).",
+        "**US:** $44bn 7-year note auction; no consensus found.",
+        "**Wed 30 Dec, 14:00 ET:** Fed minutes; Chicago PMI consensus 56 vs 57.4 ([Rio Times](https://www.riotimesonline.com/global-economy-briefing-december-29-2026)).",
+        "No major pre-market or after-close earnings verified."
+      ]
+    },
+    {
+      "title": "Underpriced",
+      "bullets": [
+        "**Duration supply, not the Fed print, is the year-end risk.** Two consecutive auctions priced 16-17bp wider than the prior sale in thin liquidity. If the 7y also tails, hike pricing matters less than term-premium repricing, and Monday's equity dip was mostly semis, so index-level damage hasn't started. This is my inference from the auction figures above."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Pitch:** Tight US Treasury auctions with the 10y near 5% raise the discount rate for LBO models. **Take:** at 5%+ risk-free, sponsor returns need deleveraging and operational improvement rather than multiple expansion, which pushes dealmaking toward carve-outs and strategic buyers with equity currency.",
+        "**Likely follow-up:** How would a 50bp rise in the 10y change your view of a sponsor's maximum entry multiple?"
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "No verified FT link this run",
+      "url": "https://www.ft.com",
+      "why": "ft.com refused automated search/fetch; I did not guess a URL. Check Lex and Unhedged directly."
+    },
+    {
+      "type": "podcast",
+      "title": "FT Unhedged episode feed (episode dates unverified)",
+      "url": "https://shows.acast.com/unhedged/episodes",
+      "why": "Closest verified feed for year-end market-sell-off discussion; I could not confirm a specific episode date, so pick the newest."
+    }
+  ],
+  "sources": [
+    {
+      "title": "AP via WPXI: Asian shares advance",
+      "url": "https://www.wpxi.com/news/business/asian-shares-advance/XYQATFWN3I6JNKSOUYLHPABKVA/"
+    },
+    {
+      "title": "Rio Times global economy briefing, 29 Dec",
+      "url": "https://www.riotimesonline.com/global-economy-briefing-december-29-2026"
+    },
+    {
+      "title": "Daily market summary, 28 Dec close",
+      "url": "https://vistapglobal.com/wall-street-slips-as-u-s-strike-on-cuba-and-chip-stock-weakness-cap-a-quiet-monday-daily-market-summary-for-december-28-2026-amc-ant-crox-dis-dltr-eprx-gm-hstxf-modd-mrna-nvda-ser/"
+    },
+    {
+      "title": "Investing.com: Case-Shiller and Treasury auction due Tuesday",
+      "url": "https://uk.investing.com/news/stock-market-news/spcaseshiller-home-prices-and-treasury-auction-among-key-data-due-tuesday-93CH-5052944"
+    },
+    {
+      "title": "FXStreet via Mitrade: Forex Today",
+      "url": "https://www.mitrade.com/insights/forex-analysis/more/fxstreet-USDOLLARFUSDJPYXAUUSD-202612281614"
+    }
+  ],
+  "speech": "Good morning. Asia is rebounding after a soft Monday in the US. The Hang Seng is up one point one percent, the Nikkei up zero point seven, and US futures are little changed. On Monday the S and P 500 closed down zero point one six percent at seven thousand four hundred and nineteen, with chip stocks weak after the Cuba strike and new export curbs on China. The bigger story is Treasuries. Monday's two and five year auctions priced well above the previous sales, and the ten year sits around five point oh three percent. Today brings the seven year note auction, forty four billion dollars, and Case Shiller home prices, expected up two point four percent year on year. Fed minutes follow on Wednesday afternoon, with a January hike in play. I could not verify European open levels, the Bund or the gilt this morning, so I have left them out."
+}
