@@ -1,0 +1,374 @@
+{
+  "id": "2026-12-29-evening",
+  "mode": "EVENING",
+  "generated_at": "2026-12-29T21:50:00Z",
+  "headline": "Micron drags chips: S&P -0.34%, 10y 5.06%, death cross",
+  "notification": "S&P 500 -0.34% to 7,393, Nasdaq -0.61% as Micron fell 4.7%; UST 10y 5.06%, highest since early Dec. Fed minutes Wed.",
+  "lead": {
+    "title": "Chips and bonds, not Cuba, drove the tape: Micron -4.7%, 10y back to 5.06%",
+    "body": "S&P 500 closed -0.34% at 7,393.40, Nasdaq -0.61% at 24,936.33, Dow -0.05% ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html)). Micron fell 4.67% on Chinese memory competition (CXMT) and led semis lower; the 10y rose 3bp to 5.06%, highest since early December. **The S&P 50-day average crossed below the 200-day, a first 'death cross' since April 2025.** Europe was the mirror image: STOXX 600 +0.2% to ~663, eighth straight gain and ~0.2% off its 13 Nov record. Thin year-end liquidity amplifies all of this."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7393.4,
+      "change_pct": -0.34,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Comp",
+      "short": "Nasdaq",
+      "level": 24936.33,
+      "change_pct": -0.61,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 26493,
+      "change_pct": 0.15,
+      "change_text": null,
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec close (wrap)",
+      "source_url": "https://longbridge.com/en/news/309999200"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8396,
+      "change_pct": -0.06,
+      "change_text": null,
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec close (wrap)",
+      "source_url": "https://longbridge.com/en/news/309999200"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10945,
+      "change_pct": 0.07,
+      "change_text": null,
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec close (wrap)",
+      "source_url": "https://longbridge.com/en/news/309999200"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.86,
+      "change_pct": null,
+      "change_text": "level only",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "29 Dec",
+      "source_url": "https://treasurybonds.com/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 5.06,
+      "change_pct": null,
+      "change_text": "+3bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "29 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.067,
+      "change_pct": null,
+      "change_text": "2026 low",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec evening",
+      "source_url": "https://www.fxstreet.com/news/forex-today-euro-and-pound-hit-fresh-2026-lows-ahead-of-fed-minutes-202612292040"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2786,
+      "change_pct": null,
+      "change_text": "2026 low",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec evening",
+      "source_url": "https://www.fxstreet.com/news/forex-today-euro-and-pound-hit-fresh-2026-lows-ahead-of-fed-minutes-202612292040"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 162.6,
+      "change_pct": null,
+      "change_text": "intervention zone",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec evening",
+      "source_url": "https://www.fxstreet.com/news/forex-today-euro-and-pound-hit-fresh-2026-lows-ahead-of-fed-minutes-202612292040"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": 0.8373,
+      "change_pct": null,
+      "change_text": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec evening",
+      "source_url": "https://www.fxstreet.com/news/forex-today-euro-and-pound-hit-fresh-2026-lows-ahead-of-fed-minutes-202612292040"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent (settle)",
+      "short": "Brent",
+      "level": 89.37,
+      "change_pct": -0.87,
+      "change_text": null,
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "29 Dec settle",
+      "source_url": "https://www.marinelink.com/news/oil-prices-remain-steady-despite-renewed-545391?_fcb=1798579854"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold (spot, intraday)",
+      "short": "Gold",
+      "level": 3587.25,
+      "change_pct": null,
+      "change_text": "intraday",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "29 Dec intraday",
+      "source_url": "https://www.profilenews.com/en/gold-and-oil-prices-december-29-2026/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 47976.32,
+      "change_pct": -1.25,
+      "change_text": null,
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "29 Dec ~21:13 UTC",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Micron -4.7% leads chips lower on CXMT competition",
+      "why": "Memory was the weak link in an AI trade already hit by chip-export curbs; Nasdaq underperformed the S&P by ~27bp.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+      "title": "10y at 5.06% ahead of Fed minutes; January hike odds ~82-85%",
+      "why": "Yields above 5% into year-end (first since 2001 at a year-end) cap equity multiples; the minutes on Wednesday are the next catalyst.",
+      "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end"
+    },
+    {
+      "title": "Europe stretches to eight-day streak near record",
+      "why": "Defence, chip equipment and banks led; STOXX 600 ~0.2% below its record close, decoupling from US tech weakness.",
+      "url": "https://leprivatebanker.com/2026/12/29/europes-stoxx-600-extends-winning-streak-to-eight-sessions-at-663-within-about-0-2-of-its-november-record/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Versus the morning call",
+      "bullets": [
+        "**Right:** Asia's rebound was real (the morning flagged it), and rates stayed the pressure point with the 10y above 5%.",
+        "**Wrong:** the morning saw flat US futures and a bounce; instead Nasdaq slid 0.61% as Micron broke down. The 7y auction was billed as the day's test, but I could not retrieve its result, so I can't say whether it tailed.",
+        "Cuba strike barely registered in Europe; sector and rates mattered more than geopolitics."
+      ]
+    },
+    {
+      "title": "Deals and corporate news",
+      "bullets": [
+        "No verified same-day deal with named advisers found. Context: global M&A at $5.1tn through 21 Dec, +16% y/y, with record megadeals ([Khaleej Times](https://www.khaleejtimes.com/business/megadeals-to-drive-global-ma-surge-into-2027-bankers-say)).",
+        "Coinbase and Robinhood fell over 2% after a judge paused approvals for stock perpetuals; IonQ +8% on S&P MidCap 400 inclusion."
+      ]
+    },
+    {
+      "title": "Watch tomorrow",
+      "bullets": [
+        "**FOMC minutes (Wed)**: tone on a January hike; market prices ~82-85%.",
+        "Whether USD/JPY ~162.6 triggers Japanese intervention; EUR/USD and GBP/USD at 2026 lows.",
+        "Hormuz shipping attacks and Brent ~$89-90; gold heading for steepest annual fall since 2013.",
+        "Micron/semis follow-through and the S&P death cross."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "FT link not verified",
+      "url": "https://www.ft.com",
+      "why": "No FT article from the last 24h could be retrieved and verified this run; none guessed."
+    },
+    {
+      "type": "podcast",
+      "title": "Odd Lots: Why Treasuries Became Risky Again (5 Oct 2026, not new)",
+      "url": "https://podscripts.co/podcasts/odd-lots/why-treasuries-became-risky-again",
+      "why": "Best verified fit for a 5% 10y backdrop; older than 24h, no newer verified episode found."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance live",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+      "title": "Longbridge Europe wrap",
+      "url": "https://longbridge.com/en/news/309999200"
+    },
+    {
+      "title": "Le Private Banker STOXX 600",
+      "url": "https://leprivatebanker.com/2026/12/29/europes-stoxx-600-extends-winning-streak-to-eight-sessions-at-663-within-about-0-2-of-its-november-record/"
+    },
+    {
+      "title": "FXStreet",
+      "url": "https://www.fxstreet.com/news/forex-today-euro-and-pound-hit-fresh-2026-lows-ahead-of-fed-minutes-202612292040"
+    },
+    {
+      "title": "StockAnalysis 10y",
+      "url": "https://stockanalysis.com/news/10-year-treasury-yield-highest-year-end"
+    },
+    {
+      "title": "TreasuryBonds",
+      "url": "https://treasurybonds.com/"
+    },
+    {
+      "title": "MarineLink oil",
+      "url": "https://www.marinelink.com/news/oil-prices-remain-steady-despite-renewed-545391?_fcb=1798579854"
+    },
+    {
+      "title": "Profile News gold",
+      "url": "https://www.profilenews.com/en/gold-and-oil-prices-december-29-2026/"
+    },
+    {
+      "title": "Khaleej Times M&A",
+      "url": "https://www.khaleejtimes.com/business/megadeals-to-drive-global-ma-surge-into-2027-bankers-say"
+    },
+    {
+      "title": "Podscripts Odd Lots",
+      "url": "https://podscripts.co/podcasts/odd-lots/why-treasuries-became-risky-again"
+    }
+  ],
+  "speech": "Good evening. Wall Street closed lower on Tuesday. The S&P 500 fell point three four percent to seven thousand three hundred ninety three, and the Nasdaq dropped point six one percent. Micron lost nearly five percent on competition from Chinese memory makers and dragged chip stocks down. The ten year Treasury yield rose three basis points to five point oh six percent, its highest since early December, and the S&P 500's fifty day average slipped below its two hundred day, a so called death cross. Europe went the other way, with the Stoxx 600 up about point two percent for an eighth straight gain, just shy of its November record. This morning's call of a flat US open was wrong; tech sold off. Currencies are notable: the euro and sterling hit fresh 2026 lows and the dollar yen rate sits near one sixty two point six, in intervention territory. Brent settled near eighty nine dollars. Tomorrow, watch the Fed minutes for hints on a January hike."
+}
