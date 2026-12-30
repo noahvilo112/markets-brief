@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-30-morning",
+      "mode": "MORNING",
+      "generated_at": "2026-12-30T06:09:56Z",
+      "headline": "Fed minutes at 20:00 CET; 10y UST above 5%, euro at lows"
+    },
+    {
       "id": "2026-12-29-evening",
       "mode": "EVENING",
       "generated_at": "2026-12-29T21:50:00Z",

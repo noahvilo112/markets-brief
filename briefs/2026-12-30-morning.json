@@ -1,0 +1,380 @@
+{
+  "id": "2026-12-30-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-30T06:09:56Z",
+  "headline": "Fed minutes at 20:00 CET; 10y UST above 5%, euro at lows",
+  "notification": "Fed minutes tonight, Jan hike ~85% priced. 10y UST 5.06%, S&P -0.34%, EUR/USD 1.062 near 2026 low.",
+  "lead": {
+    "title": "FOMC minutes (14:00 ET) land with a January hike ~85% priced and the 10y at 5.06%",
+    "body": "The Fed raised to **4.00–4.25%** in December and signalled at least two more hikes in 2027; CME FedWatch shows ~**85%** for a January 25bp move ([CNBC](https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html)). Nov PCE came in at 3.8% vs 3.7% expected, core 3.4%, and a soft $44bn 7y auction added a supply premium. The 10y closed above 5% on Tuesday for the first time since 4 Dec. The tail risk is minutes language on pace (50bp debate) or balance-sheet, not the January hike itself."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7393.4,
+      "change_pct": -0.34,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec close",
+      "source_url": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 24936.33,
+      "change_pct": -0.61,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec close",
+      "source_url": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 26493,
+      "change_pct": 0.15,
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8396,
+      "change_pct": -0.06,
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10945,
+      "change_pct": 0.07,
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "29 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 60985.36,
+      "change_pct": 0.4,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://ca.headtopics.com/news/asian-shares-mixed-as-tech-pullback-dragged-wall-street-91135597"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 22744.52,
+      "change_pct": 1.1,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://ca.headtopics.com/news/asian-shares-mixed-as-tech-pullback-dragged-wall-street-91135597"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.87,
+      "change_pct": null,
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "29 Dec, CNBC",
+      "change_text": "<+1bp",
+      "source_url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 5.064,
+      "change_pct": null,
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "29 Dec, CNBC",
+      "change_text": "+2bp",
+      "source_url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.28,
+      "change_pct": null,
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "29 Dec, TradingEconomics",
+      "change_text": "+3bp",
+      "source_url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": 5.07,
+      "change_pct": null,
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "29 Dec, TradingEconomics",
+      "change_text": "+4bp",
+      "source_url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.06236,
+      "change_pct": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec 04:23 UTC",
+      "change_text": "Near 2026 low",
+      "source_url": "https://www.xe.com/en-us/currencycharts/?from=EUR&to=USD"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.27278,
+      "change_pct": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec 04:23 UTC",
+      "change_text": "Near 2026 low",
+      "source_url": "https://www.xe.com/en-us/currencycharts/?from=EUR&to=USD"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 162.64,
+      "change_pct": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec 04:23 UTC",
+      "source_url": "https://www.xe.com/en-us/currencycharts/?from=EUR&to=USD"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 86.01,
+      "change_pct": -1.3,
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "30 Dec Asia hours",
+      "source_url": "https://ca.headtopics.com/news/asian-shares-mixed-as-tech-pullback-dragged-wall-street-91135597"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold (spot)",
+      "short": "Gold",
+      "level": 3550,
+      "change_pct": 0.2,
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "30 Dec Asia midday",
+      "source_url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 48050,
+      "change_pct": -2.2,
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "30 Dec Asia midday",
+      "source_url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Fed minutes + weak auctions: 10y UST back above 5%",
+      "why": "Hawkish PCE and soft 2y/5y/7y auctions mean any minutes signal of a faster 2027 path hits long-end duration further; Bund +3bp and Gilt +4bp followed Tuesday.",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    },
+    {
+      "title": "AI/chip wobble: US limits on chip sales to China, Nasdaq -0.61%",
+      "why": "Trump let the chip-restriction bill become law unsigned; chipmakers took ~22bp off the S&P's 34bp fall and Kospi fell ~1.6% (SK Hynix -3.5%) on Wednesday. Mega-cap concentration makes the index fragile to this.",
+      "url": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+    },
+    {
+      "title": "Dollar strength: EUR/USD and GBP/USD at 2026 lows, USD/JPY ~162.6",
+      "why": "Rate differentials plus Cuba-strike risk-off bid the dollar; yen at 162-163 is intervention territory, and the euro is on track for its worst year since 2015.",
+      "url": "https://www.fxstreet.com/news/forex-today-euro-and-pound-hit-fresh-2026-lows-ahead-of-fed-minutes-202612292040"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "**Asia (30 Dec):** Nikkei +0.4% to 60,985.36 (~20% for 2026), Hang Seng +1.1% to 22,744.52 on China EV subsidies, Shanghai -0.1%, Kospi -1.6% to 5,153.39 ([headtopics/AP](https://ca.headtopics.com/news/asian-shares-mixed-as-tech-pullback-dragged-wall-street-91135597)). Japan and Korea close Thursday.",
+        "**US futures (Tue pre-open):** S&P E-mini -0.12%, Nasdaq 100 -0.23% ([Kitco/Reuters](https://www.kitco.com/news/off-the-wire/2026-12-29/us-stock-futures-slip-ai-trade-and-cuba-jitters-persist-yields-jump)). I found no verified Wednesday-morning futures print.",
+        "**Oil:** Brent -1.3% to $86.01 despite a tanker hit at Aramco's Jazan refinery, on 2027 surplus expectations ([investingLive](https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/)).",
+        "**Europe Tuesday:** Stoxx 600 +0.11% to 662.21, 4 points under the 13 Nov record close, in thin trade ([Yahoo/Investing.com](https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html)). Euro Stoxx 50 close not verified."
+      ]
+    },
+    {
+      "title": "Calendar",
+      "bullets": [
+        "**14:00 ET (20:00 CET):** FOMC minutes for the 9 Dec meeting ([TD Economics](https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm)). Watch hike-pace and 2027 dissent language.",
+        "**Thursday 31 Dec, 08:30 ET:** initial claims, prior 181k; consensus 185-188k depending on source. I could not verify a consensus for any Wednesday data release or earnings.",
+        "Thin year-end liquidity: moves in FX and rates can overshoot."
+      ]
+    },
+    {
+      "title": "Underpriced / overlooked",
+      "bullets": [
+        "**Treasury supply into Q1.** Three consecutive soft coupon auctions plus a Fed hiking into 2027 mean term premium, not just the policy path, is driving the 5% 10y. Equity multiples at S&P 7,393 are still being set off that number. This is my read, not a sourced forecast.",
+        "Spreads and the dollar-yen leg: USD/JPY at ~162.6 with Fed hikes priced leaves a one-way MoF-intervention risk if minutes are hawkish."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Pitch:** Goldman has advised on >$1.9tn of announced 2026 M&A ([Zacks](https://www.zacks.com/stock/news/3050442/goldman-leads-2026-ma-boom-will-advisory-fees-grow-in-2027)). Take: the 2026 M&A boom is happening despite 5% long yields because boards are pricing strategic scarcity (AI, scale) over cost of capital; the risk for 2027 is that financing costs bite sponsor-led deals first, so strategic buyers keep share.",
+        "**Likely follow-up:** \"How does a 5% 10y change an LBO's returns, and which levers would a sponsor pull to keep the deal working?\""
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "No verified FT link",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "why": "I could not retrieve a dated FT article in the last 24h this run, so none is listed. Substitute: CNBC's yields piece is the best single read before the minutes."
+    },
+    {
+      "type": "podcast",
+      "title": "Prof G Markets: The Stock Market Survived 2026 — What About 2027? (transcript page; air date not verified)",
+      "url": "https://podcasts.happyscribe.com/prof-g-markets/the-stock-market-survived-2026-what-about-2027",
+      "why": "Robert Armstrong (FT Unhedged) reviews his 2026 calls and gives a 2027 view including a possibly difficult first half; none of your listed shows had a verified current episode."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Toledo Blade (AP): US close 29 Dec",
+      "url": "https://www.toledoblade.com/business/stock-market/2026/12/29/stocks-close-lower-wall-street-another-pullback-big-tech-shares-weighs-market/stories/20261229101"
+    },
+    {
+      "title": "Yahoo/Investing.com: European close",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    },
+    {
+      "title": "AP via headtopics: Asia 30 Dec",
+      "url": "https://ca.headtopics.com/news/asian-shares-mixed-as-tech-pullback-dragged-wall-street-91135597"
+    },
+    {
+      "title": "investingLive: Asia-Pacific",
+      "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/"
+    },
+    {
+      "title": "CNBC: Treasury yields",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+    },
+    {
+      "title": "Trading Economics: Bund",
+      "url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "title": "Trading Economics: Gilt",
+      "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield"
+    },
+    {
+      "title": "XE: EUR/USD",
+      "url": "https://www.xe.com/en-us/currencycharts/?from=EUR&to=USD"
+    },
+    {
+      "title": "FXStreet: Forex Today",
+      "url": "https://www.fxstreet.com/news/forex-today-euro-and-pound-hit-fresh-2026-lows-ahead-of-fed-minutes-202612292040"
+    },
+    {
+      "title": "Kitco/Reuters: futures",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-29/us-stock-futures-slip-ai-trade-and-cuba-jitters-persist-yields-jump"
+    },
+    {
+      "title": "Fortune: oil price 29 Dec",
+      "url": "https://fortune.com/article/price-of-oil-12-29-2026"
+    },
+    {
+      "title": "TD Economics calendar",
+      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm"
+    },
+    {
+      "title": "Zacks: Goldman M&A",
+      "url": "https://www.zacks.com/stock/news/3050442/goldman-leads-2026-ma-boom-will-advisory-fees-grow-in-2027"
+    },
+    {
+      "title": "Prof G Markets transcript",
+      "url": "https://podcasts.happyscribe.com/prof-g-markets/the-stock-market-survived-2026-what-about-2027"
+    }
+  ],
+  "speech": "Good morning. It's Wednesday the thirtieth of December. The key event today is the Fed minutes, due at two pm Eastern, eight pm in Luxembourg. The Fed raised to four to four and a quarter percent in December and signalled at least two more hikes in twenty twenty seven, with about eighty five percent priced for January. The ten year Treasury yield closed above five percent, at five point oh six four, after weak auction demand and hot PCE. On Wall Street, the S and P five hundred fell point three four percent to seven thousand three hundred ninety three, with chipmakers the main drag after new limits on chip sales to China. In Asia, the Nikkei rose point four percent and the Hang Seng gained one point one percent, while Korea fell on chip weakness. The euro and the pound sit near twenty twenty six lows against the dollar, and the dollar yen is around one sixty two point six. Brent is down to about eighty six dollars. Thin year end liquidity means moves can overshoot."
+}
