@@ -1,0 +1,344 @@
+{
+  "id": "2026-12-30-evening",
+  "mode": "EVENING",
+  "generated_at": "2026-12-30T21:50:00Z",
+  "headline": "Minutes confirm 2027 hikes; S&P -0.84%, Nasdaq -0.83%",
+  "notification": "Fed minutes: 'almost all' see more hikes. S&P 500 -0.84% to 7,331, Dow -0.98%, 10y ~5.06%, EUR/USD 1.0604.",
+  "lead": {
+    "title": "Fed minutes turned a quiet tape into a sell-off: 'almost all' want more hikes",
+    "body": "The S&P 500 closed **-0.84% at 7,331.44**, Nasdaq **-0.83%**, Dow **-0.98%** ([Yahoo Finance](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html)). Minutes showed almost all participants judged further increases would likely be needed, with the dot plot at two to three hikes in 2027. Yields barely moved after the release (10y touched ~5.08% earlier, intraday high 5.118% per [Seoul Economic Daily](https://en.sedaily.com/world/2026/12/30/us-10-year-treasury-yield-tops-51-percent-intraday-as)), so the equity hit is a duration/AI-multiple repricing, not a rates shock. The dollar firmed: EUR/USD 1.0604, on course for a ~9.7% annual loss ([Reuters via WHTC](https://whtc.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/))."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7331.44,
+      "change_pct": -0.84,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 24729.82,
+      "change_pct": -0.83,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": 0.23,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close (% only)",
+      "source_url": "https://squawknews.com/news/1174097-european-markets-close-higher-euro-stoxx-50-0-23-dax-0-35-cac-40-0-11-ftse-100-0-03"
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 26585.06,
+      "change_pct": 0.35,
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://squawknews.com/news/1174097-european-markets-close-higher-euro-stoxx-50-0-23-dax-0-35-cac-40-0-11-ftse-100-0-03"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": null,
+      "change_pct": 0.11,
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close (% only)",
+      "source_url": "https://squawknews.com/news/1174097-european-markets-close-higher-euro-stoxx-50-0-23-dax-0-35-cac-40-0-11-ftse-100-0-03"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10948.63,
+      "change_pct": 0.03,
+      "decimals": 0,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": 60985.36,
+      "change_pct": 0.4,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://ca.headtopics.com/news/asian-shares-mixed-as-tech-pullback-dragged-wall-street-91135597"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 22744.52,
+      "change_pct": 1.1,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://ca.headtopics.com/news/asian-shares-mixed-as-tech-pullback-dragged-wall-street-91135597"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.84,
+      "change_pct": null,
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "30 Dec snapshot, close unconfirmed",
+      "change_text": "-2bp",
+      "source_url": "https://treasurybonds.com/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 5.06,
+      "change_pct": null,
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "30 Dec snapshot, close unconfirmed",
+      "change_text": "-1bp",
+      "source_url": "https://treasurybonds.com/"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": null,
+      "change_pct": null,
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0604,
+      "change_pct": -0.19,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec, Reuters",
+      "source_url": "https://whtc.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2703,
+      "change_pct": -0.18,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec, Reuters",
+      "source_url": "https://whtc.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 162.28,
+      "change_pct": -0.28,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec, Reuters",
+      "source_url": "https://whtc.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": null,
+      "change_pct": null,
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "not verified"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Hawkish FOMC minutes drag US equities lower",
+      "why": "Almost all participants saw more hikes; Santa rally faded and the S&P flashed a death cross. Tech and AI names led (Nvidia, Meta ~-2% midday).",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+      "title": "Dollar at 22-month high vs euro on hike bets",
+      "why": "EUR/USD 1.0604, USD/JPY 162.28 with intervention talk building; DXY 106.92 heading for its best year since 2015.",
+      "url": "https://whtc.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/"
+    },
+    {
+      "title": "Europe closes higher in thin year-end trade",
+      "why": "Stoxx 600 +0.13% to 662.90 and DAX +0.35% closed before the US sell-off, a fourth straight annual gain in view; RS Group -7.7% on a cyberattack.",
+      "url": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Versus the morning call",
+      "bullets": [
+        "**Morning expected** the 10y above 5% and minutes language on pace of hikes as the main tail risk. **Right on levels:** the 10y stayed ~5.06\u20135.08% and yields barely reacted to the release.",
+        "**Where the call undershot:** it framed minutes as a rates risk, but the damage came through equities (S&P -0.84%) with yields flat, so the minutes were read as a growth/multiple problem rather than a Treasury-supply one.",
+        "Europe was fine into its close (DAX +0.35%); the morning's S&P futures read was not flagged as vulnerable to a late-session slide.",
+        "Gap: I could not verify closes for Brent, gold, copper, BTC, Bund or Gilt this evening (see scorecard); conflicting sources put Brent anywhere between below $85 and $87."
+      ]
+    },
+    {
+      "title": "Deals and corporate news",
+      "bullets": [
+        "**SK Hynix** plans ~$7bn of ASML lithography purchases, deliveries through 2028 ([Yahoo](https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html)).",
+        "**Broadcom** reportedly behind a $15.7bn financing for **Oracle**'s custom AI chip purchases (The Information); an earlier Semafor report named Nvidia. Unconfirmed.",
+        "**Snap** to pay up to $500m to settle child-safety claims; shares ~+2% midday. **SpaceX** -2% on an NYT report about Grok training; Musk disputes it.",
+        "**Apple** reportedly agreed to pay Samsung ~30% more for memory; unconfirmed. No adviser names reported for any of these."
+      ]
+    },
+    {
+      "title": "Watch tomorrow",
+      "bullets": [
+        "Last session of 2026 in Europe (thin liquidity, year-end positioning); US weekly claims.",
+        "January hike priced ~83-85% ([Reuters via WHTC](https://whtc.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/)); any Fed speaker pushback matters.",
+        "USD/JPY at 162: Japanese intervention risk.",
+        "Cybersecurity/AI-hacking trade and chipmakers after today's divergence."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "article",
+      "title": "FT: no verified link this evening",
+      "url": "",
+      "why": "Searches returned no FT article URL dated in the last 24h and FT blocks automated fetches; I did not guess one."
+    },
+    {
+      "type": "podcast",
+      "title": "Morgan Stanley Thoughts on the Market: The Fed's path to more hikes (Hornbach, Gapen)",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/fed-rate-hike-no-rate-cuts-2027-matthew-hornbach-michael-gapen",
+      "why": "Pre-minutes (10 Dec) but Gapen's call of hikes in Jan, Mar, Apr is exactly what tonight's minutes now support."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance live, 30 Dec",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
+    {
+      "title": "MLQ.ai Stoxx 600 close",
+      "url": "https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/"
+    },
+    {
+      "title": "Squawk News Europe close",
+      "url": "https://squawknews.com/news/1174097-european-markets-close-higher-euro-stoxx-50-0-23-dax-0-35-cac-40-0-11-ftse-100-0-03"
+    },
+    {
+      "title": "Reuters via WHTC: dollar",
+      "url": "https://whtc.com/2026/12/30/dollar-gains-before-fed-meeting-minutes/"
+    },
+    {
+      "title": "TreasuryBonds.com",
+      "url": "https://treasurybonds.com/"
+    },
+    {
+      "title": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/world/2026/12/30/us-10-year-treasury-yield-tops-51-percent-intraday-as"
+    },
+    {
+      "title": "Headtopics Asia close",
+      "url": "https://ca.headtopics.com/news/asian-shares-mixed-as-tech-pullback-dragged-wall-street-91135597"
+    },
+    {
+      "title": "Morgan Stanley podcast",
+      "url": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/fed-rate-hike-no-rate-cuts-2027-matthew-hornbach-michael-gapen"
+    }
+  ],
+  "speech": "Good evening. Wall Street sold off into the final days of the year after the Fed minutes showed almost all participants expect further rate increases. The S and P 500 fell zero point eight four percent to seven thousand three hundred thirty one, the Nasdaq lost zero point eight three percent, and the Dow dropped nearly one percent. Treasury yields barely moved after the release, with the ten year around five point oh six percent, so this was an equity repricing rather than a bond shock. The dollar firmed, with the euro near one point oh six and the yen around one sixty two, keeping intervention talk alive. Europe closed higher before the US slide, with the DAX up zero point three five percent. On deals, SK Hynix plans about seven billion dollars of ASML equipment purchases. Tomorrow is the last trading day of the year in Europe, with a January hike priced at over eighty percent. I could not verify closes for oil, gold, copper or bitcoin tonight."
+}
