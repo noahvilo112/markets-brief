@@ -1,0 +1,336 @@
+{
+  "id": "2026-12-31-evening",
+  "mode": "EVENING",
+  "generated_at": "2026-12-31T21:45:00Z",
+  "headline": "Oil +7%, copper tariff; S&P -0.90%, 10y UST 5.20%",
+  "notification": "S&P 500 -0.90% to 7,265.61 (+6.1% in 2026); Brent +7% to ~$90 on Iran report, UST 10y +13bp to 5.20%.",
+  "lead": {
+    "title": "Oil +7% and a copper tariff hit a thin year-end tape; 10y at 5.20%",
+    "body": "The S&P 500 closed 2026 at **7,265.61 (-0.90%)**, a fourth straight loss, **+6.1%** for the year; Nasdaq **-0.96%** (+5.3%). The driver was not the Fed minutes the morning brief centred on but an energy and rates shock: Brent jumped ~7% to about **$90** on a report the US is weighing renewed strikes on Iran, and the **10y UST rose 13bp to 5.20%** with the 2y near 5%, its highest since May 2024. A **15% US tariff on refined copper** (from 1 January, 30% in 2028) sent COMEX copper up as much as 18% intraday and Freeport up ~13% in the morning. The dollar hit a ~22-month high; Bund 10y unchanged at 3.29% while gilts sold off 7bp. Europe, closing early, was roughly flat (Stoxx 600 -0.06% at 13:37 GMT, ~+12% for 2026)."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7265.61,
+      "change_pct": -0.9,
+      "change_text": "YTD +6.1%",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "31 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 24493.17,
+      "change_pct": -0.96,
+      "change_text": "YTD +5.3%",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "31 Dec close",
+      "source_url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Close not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Shortened session; close not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Intraday only: -0.32% at 13:37 GMT",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Intraday only: +0.05% at 13:37 GMT",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Near 5%, highest since May 2024 (level not given)",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 5.2,
+      "change_pct": null,
+      "change_text": "+13bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "31 Dec close",
+      "source_url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.29,
+      "change_pct": null,
+      "change_text": "unch",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "31 Dec close",
+      "source_url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": null,
+      "change_pct": null,
+      "change_text": "+7bp (level not given)",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0585,
+      "change_pct": null,
+      "change_text": "ECB reference rate; euro -0.5% on day",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "31 Dec ECB ref",
+      "source_url": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Sterling -0.2% (level not verified)",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Yen -0.3%, weakest since 29 Jul (level not verified)",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Not verified",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 90.0,
+      "change_pct": 7.0,
+      "change_text": "YTD +48.3%",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "31 Dec close",
+      "source_url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": null,
+      "change_pct": 1.5,
+      "change_text": "Spot, level not given",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "31 Dec",
+      "source_url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": null,
+      "change_pct": null,
+      "change_text": "COMEX up as much as 18% intraday on 15% tariff; close not verified",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 49269.61,
+      "change_pct": 0.9,
+      "change_text": "",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "31 Dec",
+      "source_url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Iran report sends Brent up ~7% to ~$90",
+      "why": "NYT report that Trump is weighing restarting attacks threatens the truce in place since June; Brent ended 2026 +48.3%. Feeds directly into the inflation-risk narrative behind a hiking Fed.",
+      "url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+      "title": "10y UST +13bp to 5.20%, 2y near 5%",
+      "why": "Hawkish Dec minutes plus oil and tariffs pushed the front end to a May-2024 high; with the dollar at a 22-month high this tightens financial conditions into January.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+      "title": "15% US copper tariff from 1 Jan",
+      "why": "Lifts US producers (Freeport) and European miners (Glencore, Antofagasta, Anglo American); raises input-cost and inflation concerns elsewhere.",
+      "url": "https://www.economies.com/markets/europe-news/european-stocks-mixed-in-final-session-of-2026-as-annual-gains-approach-12-51439"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Versus the morning call",
+      "bullets": [
+        "**Morning expected** a thin New Year's Eve session digesting the minutes (Jan hike ~85%% priced). **Wrong on the cause:** the move came from oil and copper, not the Fed. The S&P lost another 0.90%% (from 7,331.44) and the 10y went from ~5.07%% to 5.20%%.",
+        "**Right on direction:** the morning flagged the 22-month dollar high and rates above 5%; both extended. Europe was calm, as flagged, but travel and leisure sold off on fuel costs ([source](https://www.economies.com/markets/europe-news/european-stocks-mixed-in-final-session-of-2026-as-annual-gains-approach-12-51439))."
+      ]
+    },
+    {
+      "title": "Deals and corporate news",
+      "bullets": [
+        "No notable M&A or leveraged-finance announcement with named advisers verified for 31 Dec.",
+        "Tesla ended 2026 down more than 13%, its second-worst year since IPO; Datadog fell over 2% after a reported breach ([source](https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html)).",
+        "Miners up on the copper tariff: Glencore, Antofagasta, Anglo American ([source](https://www.economies.com/markets/europe-news/european-stocks-mixed-in-final-session-of-2026-as-annual-gains-approach-12-51439))."
+      ]
+    },
+    {
+      "title": "Watch tomorrow",
+      "bullets": [
+        "US markets closed 1 January; most of Europe too. Thin liquidity makes any Iran headline outsized.",
+        "First 2027 sessions: whether the 10y holds above 5.20% and Brent above $90.",
+        "Copper tariff takes effect 1 January; watch COMEX-LME spread."
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [],
+  "sources": [
+    {
+      "title": "Yahoo Finance: Dec 31 market close",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+    },
+    {
+      "title": "Bloomberg markets wrap via swissinfo",
+      "url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+    },
+    {
+      "title": "Economies.com: European session",
+      "url": "https://www.economies.com/markets/europe-news/european-stocks-mixed-in-final-session-of-2026-as-annual-gains-approach-12-51439"
+    },
+    {
+      "title": "ECB euro reference rates",
+      "url": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf"
+    }
+  ],
+  "speech": "Good evening. The S&P 500 ended 2026 at seven thousand, two hundred and sixty five, down nine tenths of a percent on the day, its fourth straight loss, but up about six percent for the year. Nasdaq fell nearly one percent. The morning expected a quiet session after hawkish Fed minutes. It was wrong on the cause. Oil jumped about seven percent, with Brent near ninety dollars, on a report that Washington is weighing renewed strikes on Iran. The ten year Treasury yield rose thirteen basis points to five point two percent, and the two year is near five percent. A new fifteen percent US tariff on refined copper sent copper futures sharply higher and lifted miners. The dollar reached a twenty two month high. The Bund yield was unchanged at three point two nine percent, while gilts sold off. US markets are closed tomorrow. Watch oil and Iran headlines in thin trading."
+}

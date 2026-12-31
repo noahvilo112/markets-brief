@@ -1,6 +1,12 @@
 {
   "briefs": [
     {
+      "id": "2026-12-31-evening",
+      "mode": "EVENING",
+      "generated_at": "2026-12-31T21:45:00Z",
+      "headline": "Oil +7%, copper tariff; S&P -0.90%, 10y UST 5.20%"
+    },
+    {
       "id": "2026-12-31-morning",
       "mode": "MORNING",
       "generated_at": "2026-12-31T06:15:00Z",
