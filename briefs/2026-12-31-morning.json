@@ -1,0 +1,370 @@
+{
+  "id": "2026-12-31-morning",
+  "mode": "MORNING",
+  "generated_at": "2026-12-31T06:15:00Z",
+  "headline": "Fed minutes lift Jan hike odds to 85%; 10y holds above 5%",
+  "notification": "S&P 500 -0.84% to 7,331 (3rd straight loss) on hawkish Fed minutes; Jan hike 85% priced, UST 10y 5.07%.",
+  "lead": {
+    "title": "Fed minutes: January hike now 85% priced, 10y parked above 5%",
+    "body": "The S&P 500 fell **0.84% to 7,331.44**, a third straight loss, with all 11 sectors lower. December minutes showed a couple of officials wanted **50bp** before settling on a unanimous 25bp (range 4.00–4.25%); nearly all saw upside inflation risk from tariffs, energy and AI data-centre spend. CME odds of a January hike are **85%**, up from 63% a month ago. November core PCE was 3.4%, headline 3.8%. The 2y at 4.85% against a 10y at ~5.07% leaves the curve only ~21bp steep despite the hiking path. Dollar index touched 107.02, a 22-month high. Today is a thin New Year's Eve session; Nikkei and Kospi are shut."
+  },
+  "markets": [
+    {
+      "group": "Equities",
+      "name": "S&P 500",
+      "short": "S&P 500",
+      "level": 7331.44,
+      "change_pct": -0.84,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nasdaq Composite",
+      "short": "Nasdaq",
+      "level": 24729.82,
+      "change_pct": -0.83,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    },
+    {
+      "group": "Equities",
+      "name": "Euro Stoxx 50",
+      "short": "Euro Stoxx 50",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Sources conflict",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "not verified",
+      "source_url": null
+    },
+    {
+      "group": "Equities",
+      "name": "DAX",
+      "short": "DAX",
+      "level": 26585.07,
+      "change_pct": 0.35,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/"
+    },
+    {
+      "group": "Equities",
+      "name": "CAC 40",
+      "short": "CAC 40",
+      "level": 8405.02,
+      "change_pct": 0.11,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/"
+    },
+    {
+      "group": "Equities",
+      "name": "FTSE 100",
+      "short": "FTSE 100",
+      "level": 10948.64,
+      "change_pct": 0.03,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "30 Dec close",
+      "source_url": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/"
+    },
+    {
+      "group": "Equities",
+      "name": "Nikkei 225",
+      "short": "Nikkei",
+      "level": null,
+      "change_pct": null,
+      "change_text": "Closed, New Year holiday",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "31 Dec",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html"
+    },
+    {
+      "group": "Equities",
+      "name": "Hang Seng",
+      "short": "Hang Seng",
+      "level": 22602.23,
+      "change_pct": -0.5,
+      "change_text": "intraday",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "31 Dec ~02:10 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 2y",
+      "short": "UST 2y",
+      "level": 4.85,
+      "change_pct": null,
+      "change_text": "-2bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "30 Dec close",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    },
+    {
+      "group": "Rates",
+      "name": "UST 10y",
+      "short": "UST 10y",
+      "level": 5.07,
+      "change_pct": null,
+      "change_text": "~flat",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "30 Dec close",
+      "source_url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+    },
+    {
+      "group": "Rates",
+      "name": "Bund 10y",
+      "short": "Bund 10y",
+      "level": 3.29,
+      "change_pct": null,
+      "change_text": "+1bp",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "30 Dec",
+      "source_url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "group": "Rates",
+      "name": "Gilt 10y",
+      "short": "Gilt 10y",
+      "level": 5.08,
+      "change_pct": null,
+      "change_text": "3-week high",
+      "decimals": 3,
+      "prefix": "",
+      "unit": "%",
+      "as_of": "30 Dec",
+      "source_url": "https://www.ig.com/uk/news/bond-yields-treasury-5-percent-fed-minutes-261230"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/USD",
+      "short": "EUR/USD",
+      "level": 1.0594,
+      "change_pct": -0.06,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "31 Dec ~02:10 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html"
+    },
+    {
+      "group": "FX",
+      "name": "GBP/USD",
+      "short": "GBP/USD",
+      "level": 1.2693,
+      "change_pct": -0.06,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "31 Dec ~02:10 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html"
+    },
+    {
+      "group": "FX",
+      "name": "USD/JPY",
+      "short": "USD/JPY",
+      "level": 162.34,
+      "change_pct": 0.03,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "",
+      "unit": "",
+      "as_of": "31 Dec ~02:10 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html"
+    },
+    {
+      "group": "FX",
+      "name": "EUR/GBP",
+      "short": "EUR/GBP",
+      "level": 0.8346,
+      "change_pct": 0.01,
+      "change_text": "",
+      "decimals": 4,
+      "prefix": "",
+      "unit": "",
+      "as_of": "31 Dec ~02:10 GMT",
+      "source_url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html"
+    },
+    {
+      "group": "Commodities",
+      "name": "Brent",
+      "short": "Brent",
+      "level": 87.03,
+      "change_pct": -2.62,
+      "change_text": "Feb contract",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "30 Dec settle",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Gold",
+      "short": "Gold",
+      "level": 3522.0,
+      "change_pct": -0.57,
+      "change_text": "",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "30 Dec",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    },
+    {
+      "group": "Commodities",
+      "name": "Copper",
+      "short": "Copper",
+      "level": 5.44,
+      "change_pct": 1.09,
+      "change_text": "$/lb",
+      "decimals": 2,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "30 Dec",
+      "source_url": "https://tradingeconomics.com/commodity/copper"
+    },
+    {
+      "group": "Crypto",
+      "name": "Bitcoin",
+      "short": "BTC",
+      "level": 48897.9,
+      "change_pct": 0.3,
+      "change_text": "24h",
+      "decimals": 0,
+      "prefix": "$",
+      "unit": "",
+      "as_of": "30 Dec 12:30 ET",
+      "source_url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Hawkish Fed minutes: 50bp was debated, January in play",
+      "why": "Moves the front end: Jan hike odds 85% (from 63%). With the 10y above 5%, higher-for-longer feeds straight into LBO financing costs and sponsor appetite for 2027 deals.",
+      "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+    },
+    {
+      "title": "Chip/AI sell-off ahead of US law restricting China's access to advanced chips",
+      "why": "Nvidia -2.5% (about -27% YTD), Meta -2.3%, Micron -2%. Cyber names rallied (Okta +4.8%) after a reported Gemini 4 code theft. Leadership is rotating out of the AI complex at year-end.",
+      "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    },
+    {
+      "title": "Oil rebound on Iran strike headlines, single-source",
+      "why": "Trading Economics attributes a Brent bounce on 31 Dec to reports Trump is weighing new strikes on Iran and renewed Houthi attacks on Saudi energy sites, capped by a 5m-barrel US crude build. I could not corroborate this elsewhere, so treat as unconfirmed. Brent settled $87.03 (-2.62%) on 30 Dec.",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    }
+  ],
+  "sections": [
+    {
+      "title": "Overnight",
+      "bullets": [
+        "**Asia:** Nikkei and Kospi closed for the New Year holiday. Hang Seng was down 0.5% at 22,602.23 around 02:10 GMT; Shanghai -0.1% at 3,578.51 ([Yahoo/AP](https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html)).",
+        "**Europe (30 Dec close):** DAX +0.35%, CAC +0.11%, FTSE 100 +0.03%, Stoxx 600 +0.2% to 663.04. Europe ignored the US slide ([investinglive](https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/)).",
+        "**US futures:** not verified, source paywalled.",
+        "**FX:** USD/JPY 162.34, EUR/USD 1.0594, GBP/USD 1.2693. Dollar bid, yen under pressure with no intervention reported by MoF for 27 Nov–28 Dec.",
+        "**Rates:** UST 2y 4.85%, 10y ~5.07%, 30y 5.47% (+2bp); Bund 10y 3.29%; gilt 10y 5.08%, 3-week high."
+      ]
+    },
+    {
+      "title": "Calendar",
+      "bullets": [
+        "Today's data calendar and consensus: **not verified** in this run (no dated source found). Expect thin liquidity and holiday-shortened European sessions; US jobless claims normally land Thursday.",
+        "Nikkei and Kospi closed; Nikkei reopens Monday per Taipei Times."
+      ]
+    },
+    {
+      "title": "Underpriced",
+      "bullets": [
+        "**Flat curve under a hiking Fed.** 10s2s is only ~21bp with the funds rate at 4.00–4.25% and core PCE 3.4%. The long end is not demanding much term premium for an inflation problem that includes tariffs, energy and a 5%+ gilt/UST complex. My read, not a sourced view: if the Fed keeps hiking, a 5% 10y is the number that breaks equity multiples, not the hike itself."
+      ]
+    },
+    {
+      "title": "Interview angle",
+      "bullets": [
+        "**Pitch:** Rates above 5% and a still-hiking Fed make 2027 sponsor M&A a financing-cost story. Equity cushions have to widen, so deals skew to carve-outs and strategic buyers with stock currency, not leveraged buyouts.",
+        "**Likely follow-up:** How would a 10y at 5% change your LBO returns, and which lever (entry multiple, leverage, exit) moves most?"
+      ]
+    }
+  ],
+  "watchlist": [],
+  "reading": [
+    {
+      "type": "podcast",
+      "title": "Odd Lots: Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027 (show page)",
+      "url": "https://podscan.fm/podcasts/3975525",
+      "why": "Podscan lists this 18 Dec 2026 episode as the latest; useful macro framing for the hawkish-Fed theme. Link is the show listing, not the episode page."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yahoo/AP: Asian stocks track Wall St lower",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html"
+    },
+    {
+      "title": "Eurasia Business News: Wall Street closes",
+      "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+    },
+    {
+      "title": "BNN Bloomberg/AP: Wall Street third straight loss",
+      "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/"
+    },
+    {
+      "title": "investinglive: European closes",
+      "url": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/"
+    },
+    {
+      "title": "Trading Economics: Brent",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "title": "Trading Economics: Bund",
+      "url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "title": "IG: Treasury yields",
+      "url": "https://www.ig.com/uk/news/bond-yields-treasury-5-percent-fed-minutes-261230"
+    },
+    {
+      "title": "Trading Economics: Copper",
+      "url": "https://tradingeconomics.com/commodity/copper"
+    },
+    {
+      "title": "Podscan: Odd Lots",
+      "url": "https://podscan.fm/podcasts/3975525"
+    }
+  ],
+  "speech": "Good morning. Here is your market brief for Thursday the thirty first of December. Wall Street fell for a third straight session. The S and P five hundred lost point eight four percent to seven thousand three hundred and thirty one, with every sector lower. The trigger was the Fed minutes, which showed a couple of officials wanted a fifty basis point hike in December before settling on twenty five. Traders now price an eighty five percent chance of a January hike. The ten year Treasury yield is holding around five point oh seven percent, and the two year is at four point eight five. Chip stocks led the decline, with Nvidia down two and a half percent ahead of a US law restricting China's access to advanced chips. Europe closed slightly higher yesterday. The DAX gained point three five percent. Overnight, Japan and South Korea are shut for the New Year, and the Hang Seng was down half a percent. The dollar index touched a twenty two month high, and the yen is weak near one sixty two. Brent settled at eighty seven dollars. The thing to watch is the flat curve against a hiking Fed. Today's calendar could not be verified, and liquidity will be thin."
+}
