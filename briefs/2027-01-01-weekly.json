@@ -1,0 +1,394 @@
+{
+ "id": "2027-01-01-weekly",
+ "mode": "WEEKLY",
+ "generated_at": "2027-01-01T21:50:00Z",
+ "headline": "S&P -2.2% in final week; 10y at 5.20%, copper +9%",
+ "notification": "S&P 500 -2.2% on the week, 2026 +6.1%. 10y UST 5.20% (+~17bp), Brent $90.33, copper +9% on US tariff. Monday tests it.",
+ "lead": {
+  "title": "The holiday rally reversed: a 5.20% 10-year, oil on Iran headlines and a dollar at 22-month highs",
+  "body": "The S&P 500 gave back the prior week's gain, **-2.2% to 7,265.61**, finishing 2026 **+6.14%**, its weakest year since 2022 and a fourth straight monthly decline (Dec, plus three prior). Nasdaq fell about 2.8% (+5.38% YTD, derived week). The driver was rates and energy, not equities: the **10y UST closed at 5.20% (~+17bp on the week, +104bp on 2026, highest year-end since 1999)**, the 2y at 4.983%, with Fed minutes pointing to more hikes. **Brent ended at $90.33 (+7.1% on 31 Dec alone, +48% for 2026)** on an unconfirmed report of US strikes on Iran. Europe held up better (STOXX 600 +11.9% in 2026; FTSE 100 +10.3%), but the euro lost 10.2% on the year to 1.0540 against a DXY at 107.00. My 25 Dec call that holiday gains were weak signal was right. Liquidity stays thin until Monday 4 Jan; the repricing gets tested then, and Friday 8 Jan payrolls is the next hard datapoint."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "S&P 500",
+   "short": "S&P 500",
+   "level": 7265.61,
+   "change_pct": -2.2,
+   "change_text": "YTD +6.14%",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "31 Dec close",
+   "source_url": "https://www.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Composite",
+   "short": "Nasdaq",
+   "level": 24493.17,
+   "change_pct": -2.76,
+   "change_text": "YTD +5.38% (wk vs 24 Dec, derived)",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "31 Dec close",
+   "source_url": "https://www.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50",
+   "short": "Euro Stoxx 50",
+   "level": null,
+   "change_pct": null,
+   "change_text": "Close conflicts by source (6,300.81 vs 6,319.05); YTD ~+9% unverified",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": "https://www.rte.ie/news/business/2026/1231/1604426-european-shares-end-2026-with-fourth-annual-gain-in-a-row/"
+  },
+  {
+   "group": "Equities",
+   "name": "DAX",
+   "short": "DAX",
+   "level": 26585.06,
+   "change_pct": 1.06,
+   "change_text": "YTD ~+8.6%; Xetra shut 31 Dec (wk vs 23 Dec, derived)",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "30 Dec close",
+   "source_url": "https://www.rte.ie/news/business/2026/1231/1604426-european-shares-end-2026-with-fourth-annual-gain-in-a-row/"
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": 8377.92,
+   "change_pct": -0.05,
+   "change_text": "YTD not verified (wk vs 24 Dec, derived)",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "31 Dec close",
+   "source_url": null
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100",
+   "short": "FTSE 100",
+   "level": 10954.15,
+   "change_pct": 0.15,
+   "change_text": "YTD +10.3% (wk vs 24 Dec, derived)",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "31 Dec close",
+   "source_url": "https://mlq.ai/news/ftse-100-ends-2026-up-103-after-a-ninth-straight-daily-gain"
+  },
+  {
+   "group": "Equities",
+   "name": "Nikkei 225",
+   "short": "Nikkei",
+   "level": 61060.46,
+   "change_pct": 0.73,
+   "change_text": "YTD +21.3% (wk vs 24 Dec, derived)",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "30 Dec close",
+   "source_url": "https://admiralmarkets.com/analytics/traders-blog/nikkei-225-ends-2026-up-21-percent"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng",
+   "short": "Hang Seng",
+   "level": null,
+   "change_pct": null,
+   "change_text": "2026 roughly -12% (pre-close estimate); final close not verified",
+   "decimals": 0,
+   "prefix": "",
+   "unit": "",
+   "as_of": "not verified",
+   "source_url": "https://pomegra.io/news/nikkei-225-up-21-in-2026-as-hang-seng-falls-12"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 2y",
+   "short": "UST 2y",
+   "level": 4.983,
+   "change_pct": null,
+   "change_text": "~+12bp wk (vs 4.86% on 24 Dec); +14bp on 31 Dec",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "31 Dec close",
+   "source_url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 10y",
+   "short": "UST 10y",
+   "level": 5.2,
+   "change_pct": null,
+   "change_text": "~+17bp wk (vs 5.032%); YTD +104bp",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "31 Dec close",
+   "source_url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "group": "Rates",
+   "name": "Bund 10y",
+   "short": "Bund 10y",
+   "level": 3.29,
+   "change_pct": null,
+   "change_text": "Weekly not verified",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "31 Dec",
+   "source_url": "https://euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+  },
+  {
+   "group": "Rates",
+   "name": "Gilt 10y",
+   "short": "Gilt 10y",
+   "level": 5.137,
+   "change_pct": null,
+   "change_text": "Sources range 5.14-5.18%; weekly not verified",
+   "decimals": 3,
+   "prefix": "",
+   "unit": "%",
+   "as_of": "31 Dec",
+   "source_url": "https://euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": 1.054,
+   "change_pct": -1.18,
+   "change_text": "YTD -10.3% (wk vs ~1.0666, approx)",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "31 Dec close",
+   "source_url": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": 1.267,
+   "change_pct": -0.78,
+   "change_text": "YTD -5.9% (wk vs ~1.277, approx)",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "31 Dec close",
+   "source_url": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/"
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": 162.97,
+   "change_pct": 0.72,
+   "change_text": "YTD +3.9% (wk vs ~161.8, approx)",
+   "decimals": 2,
+   "prefix": "",
+   "unit": "",
+   "as_of": "31 Dec close",
+   "source_url": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": 0.8319,
+   "change_pct": null,
+   "change_text": "YTD -4.6% (derived); weekly not verified",
+   "decimals": 4,
+   "prefix": "",
+   "unit": "",
+   "as_of": "31 Dec close",
+   "source_url": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/"
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent",
+   "short": "Brent",
+   "level": 90.33,
+   "change_pct": -0.5,
+   "change_text": "YTD +48.45% (Mar contract; wk vs $90.80)",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "31 Dec settle",
+   "source_url": "https://edgeconsultancykw.com/annual-commodities-summary-2026/"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold",
+   "short": "Gold",
+   "level": 3596.7,
+   "change_pct": -1.4,
+   "change_text": "YTD -17.15% (Feb futures; wk vs 24 Dec ticker)",
+   "decimals": 2,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "31 Dec settle",
+   "source_url": "https://edgeconsultancykw.com/annual-commodities-summary-2026/"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper",
+   "short": "Copper",
+   "level": 6.031,
+   "change_pct": 9.39,
+   "change_text": "YTD +6.14% ($/lb COMEX; +10.06% on 31 Dec)",
+   "decimals": 3,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "31 Dec settle",
+   "source_url": "https://edgeconsultancykw.com/annual-commodities-summary-2026/"
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": 47941.01,
+   "change_pct": -3.7,
+   "change_text": "YTD roughly -44% (sources 42-48%); ticker snapshot, wk derived",
+   "decimals": 0,
+   "prefix": "$",
+   "unit": "",
+   "as_of": "31 Dec snapshot",
+   "source_url": "https://uk.finance.yahoo.com/news/p-500-just-finished-6-210111931.html"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Rates ceiling breaks higher: 10y 5.20%, 2y 4.98% (strengthening)",
+   "why": "Last week's 5.03% was the headline; by Thursday the 10y was 5.20% and the 2y was at a May-2024 high. Minutes show officials expect more hikes, and a January hike was ~85% priced per my earlier briefs. Equities cannot sustain multiples against this, and the week's 2.2% S&P loss is the first price of it. Strengthening.",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "title": "Iran and oil: Brent +7% on the last day (strengthening)",
+   "why": "An unconfirmed report of US strikes reversed a flat week into a $90.33 settle and +48% on the year. Oil feeds the inflation leg of the hiking case; the energy sector was Europe's top performer, +40.8% in 2026. Strengthening, but headline-driven: a denial reverses it fast.",
+   "url": "https://euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+  },
+  {
+   "title": "Dollar dominance: DXY 107.00, euro -10.2% in 2026, USD/JPY 162.97 (strengthening)",
+   "why": "The dollar's best year since 2015 is carried by the rate differential and oil. STOXX 600 is under 1% in dollar terms. USD/JPY near 163 is intervention territory, a tail risk that would hit carry trades and JGBs. Strengthening.",
+   "url": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Biggest surprise",
+   "bullets": [
+    "**Copper +10.06% in one session (+9.4% on the week, $6.031/lb)** on a 15% US tariff on refined copper from 1 Jan (30% in 2028); [source](https://edgeconsultancykw.com/annual-commodities-summary-2026/). It turns a flat year (+6.1%) into a policy-driven squeeze and hits Freeport-type US names and downstream users differently.",
+    "Close second: gold fell about 1.4% on the week and ended 2026 at -17.15%, its worst year since 2013, despite an oil shock and a weak-euro/strong-dollar backdrop. Real yields at these levels are beating safe-haven demand."
+   ]
+  },
+  {
+   "title": "Deal roundup",
+   "bullets": [
+    "**No single-week deal list verified for 25-31 Dec** (holiday week); the following are the latest verified large December deals, not all announced this week. Advisers were not found for any of them.",
+    "**Intesa Sanpaolo / Banca Monte dei Paschi, $39.3bn**, the largest December deal per [M&A News](https://www.acquisitionsnews.com/top-mergers-and-acquisitions/december-2026): Italian bank consolidation.",
+    "**Sanofi / Insmed, ~$41.0bn**, described as 2026's largest biotech deal ([BiopharmaWatch](https://biopharmawatch.com/blog/biotech-mergers-acquisitions-2026-ranked)): pipeline replenishment; announcement date not verified.",
+    "**AstraZeneca / Rhythm Pharmaceuticals, ~$10.1bn** (announced 15 Dec) and **Focus Partners $10bn merger** (16 Dec) per the same trackers; **Trane / Baltimore Aircoil, $6.75bn** (17-23 Dec, [Vest](https://get-vest.com/ma-digest/2026-12-24/)).",
+    "Outlook: bankers expect megadeals to drive a 2027 M&A surge ([Daily Record](https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027/), not fetched in full). With a 5.2% 10y, financing cost is the counterweight."
+   ]
+  },
+  {
+   "title": "Next week",
+   "bullets": [
+    "**Mon 4 Jan:** US and most markets reopen; first test of Thursday's rates and oil repricing.",
+    "**Tue 5 Jan:** ISM Manufacturing 15:00 GMT (consensus 55.1, prior 55.4); JOLTS (7.75m); France and Germany December inflation.",
+    "**Wed 6 Jan:** Eurozone flash inflation (prior 3.7%); ADP (consensus 45k, prior 76k).",
+    "**Thu 7 Jan:** Jobless claims (193k); ISM Services (55.3).",
+    "**The one that matters: Fri 8 Jan, US December payrolls** at 13:30 GMT, consensus +70k, unemployment 4.1% (prior 4.0%); November was -6k ([FX Leaders](https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/)). A hot print cements a January hike; next FOMC is 26-27 Jan.",
+    "Structural: the US copper tariff takes effect; watch Iran headlines for confirmation or denial."
+   ]
+  },
+  {
+   "title": "Versus the prior call",
+   "bullets": [
+    "**Right:** holiday-week gains were weak signal and the rates risk was unresolved; the 10y went from 5.03% to 5.20%.",
+    "**Missed:** I did not flag the oil/Iran headline or the copper tariff as week-ending catalysts.",
+    "**Reading:** no FT link is given; ft.com was blocked for search and fetch this run."
+   ]
+  }
+ ],
+ "watchlist": [],
+ "reading": [
+  {
+   "type": "podcast",
+   "title": "Bloomberg Odd Lots: Tracy and Joe answer all your questions (1 Jan 2027)",
+   "url": "https://www.bloomberg.com/news/articles/2026-01-01/tracy-and-joe-answer-all-your-questions",
+   "why": "Year-start listener Q&A; page could not be fetched (403), so content is unverified beyond the title."
+  },
+  {
+   "type": "podcast",
+   "title": "Goldman Sachs' Leaders on What Stocks and the Economy Will Do in 2027",
+   "url": "https://play.anghami.com/episode/1320375794",
+   "why": "2027 outlook from Goldman; show attribution and date could not be confirmed from the page."
+  }
+ ],
+ "sources": [
+  {
+   "title": "TradingView: S&P 500 ends 2026",
+   "url": "https://www.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/"
+  },
+  {
+   "title": "RTE: European shares end 2026",
+   "url": "https://www.rte.ie/news/business/2026/1231/1604426-european-shares-end-2026-with-fourth-annual-gain-in-a-row/"
+  },
+  {
+   "title": "mlq.ai: FTSE 100 ends 2026",
+   "url": "https://mlq.ai/news/ftse-100-ends-2026-up-103-after-a-ninth-straight-daily-gain"
+  },
+  {
+   "title": "Admiral Markets: Nikkei 225 2026",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/nikkei-225-ends-2026-up-21-percent"
+  },
+  {
+   "title": "CNBC: 10y Treasury yield 5.2%",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "title": "Euronews: oil prices 31 Dec",
+   "url": "https://euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+  },
+  {
+   "title": "InvestingLive: dollar 2026",
+   "url": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/"
+  },
+  {
+   "title": "Commodities summary 2026",
+   "url": "https://edgeconsultancykw.com/annual-commodities-summary-2026/"
+  },
+  {
+   "title": "Yahoo Finance UK scorecard",
+   "url": "https://uk.finance.yahoo.com/news/p-500-just-finished-6-210111931.html"
+  },
+  {
+   "title": "FX Leaders: week ahead",
+   "url": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+  },
+  {
+   "title": "M&A News December 2026",
+   "url": "https://www.acquisitionsnews.com/top-mergers-and-acquisitions/december-2026"
+  },
+  {
+   "title": "Pomegra: Nikkei up 21%, Hang Seng down 12%",
+   "url": "https://pomegra.io/news/nikkei-225-up-21-in-2026-as-hang-seng-falls-12"
+  }
+ ],
+ "speech": "Good evening. This is your weekly markets brief for the first of January. The S and P 500 fell two point two percent in the final week of the year, closing 2026 at seven thousand two hundred sixty five, up six point one percent for the year, its weakest since 2022. The driver was rates and oil. The ten year Treasury yield closed at five point two percent, roughly seventeen basis points higher on the week and the highest year end since 1999, while Brent rose seven percent on the last day to ninety dollars thirty three on an unconfirmed report of US strikes on Iran. The dollar index ended at one hundred seven, the euro at one point zero five four. The surprise was copper, up ten percent in one session on a new fifteen percent US tariff. Next week, markets reopen Monday, and the release that matters is Friday's US payrolls, with consensus at seventy thousand. A hot number would cement a January Fed hike. I could not verify Financial Times links this week."
+}

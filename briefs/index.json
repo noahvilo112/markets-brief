@@ -1,6 +1,12 @@
 {
  "briefs": [
   {
+   "id": "2027-01-01-weekly",
+   "mode": "WEEKLY",
+   "generated_at": "2027-01-01T21:50:00Z",
+   "headline": "S&P -2.2% in final week; 10y at 5.20%, copper +9%"
+  },
+  {
    "id": "2027-01-01-morning",
    "mode": "MORNING",
    "generated_at": "2027-01-01T06:15:00Z",
