@@ -1,0 +1,345 @@
+{
+ "id": "2027-01-01-morning",
+ "mode": "MORNING",
+ "generated_at": "2027-01-01T06:15:00Z",
+ "headline": "Holiday lull; 10y at 5.20%, Brent $90 on Iran strike report",
+ "notification": "Markets shut today. 10y UST closed 5.20% (+14bp), Brent +7% to $90.33 on Iran strike report; S&P -0.9% to 7,265.61.",
+ "lead": {
+  "title": "Year-end shock: oil +7% and the 10y at 5.20% on a report of renewed Iran strikes",
+  "body": "Thursday's close is the last read until markets reopen: S&P 500 **-0.90% to 7,265.61** (4th straight loss, 2026 gain ~6.1%), Brent **+7.1% to $90.33**, UST 10y **+14bp to 5.20%**, its first year-end above 5% since 2001. Trigger was an unconfirmed NYT report that the administration is weighing major strikes on Iran, layered on Fed-minutes confirmation of more hikes in 2027. Today is a holiday across most of Europe, Asia and the US, so thin liquidity: the repricing gets tested on Monday's open, not today."
+ },
+ "markets": [
+  {
+   "group": "Equities",
+   "name": "S&P 500",
+   "short": "S&P 500",
+   "level": 7265.61,
+   "change_pct": -0.9,
+   "decimals": 2,
+   "as_of": "31 Dec close",
+   "source_url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/"
+  },
+  {
+   "group": "Equities",
+   "name": "Nasdaq Composite",
+   "short": "Nasdaq",
+   "level": 24493.17,
+   "change_pct": -0.96,
+   "decimals": 2,
+   "as_of": "31 Dec close",
+   "source_url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/"
+  },
+  {
+   "group": "Equities",
+   "name": "Euro Stoxx 50",
+   "short": "Euro Stoxx",
+   "level": null,
+   "change_pct": null,
+   "decimals": 0,
+   "as_of": "not verified",
+   "change_text": "Sources conflict"
+  },
+  {
+   "group": "Equities",
+   "name": "DAX",
+   "short": "DAX",
+   "level": null,
+   "change_pct": null,
+   "decimals": 0,
+   "as_of": "not verified",
+   "change_text": "Xetra shut 31 Dec; sources conflict"
+  },
+  {
+   "group": "Equities",
+   "name": "CAC 40",
+   "short": "CAC 40",
+   "level": 8377.92,
+   "change_pct": -0.32,
+   "decimals": 2,
+   "as_of": "31 Dec close",
+   "source_url": "https://edgeconsultancykw.com/europe-market-wrap-31-december-2026/"
+  },
+  {
+   "group": "Equities",
+   "name": "FTSE 100",
+   "short": "FTSE 100",
+   "level": 10954.15,
+   "change_pct": 0.05,
+   "decimals": 2,
+   "as_of": "31 Dec close",
+   "change_text": "9th straight gain; YTD ~+10.3%",
+   "source_url": "https://mlq.ai/news/ftse-100-ends-2026-up-103-after-a-ninth-straight-daily-gain/"
+  },
+  {
+   "group": "Equities",
+   "name": "Nikkei 225",
+   "short": "Nikkei",
+   "level": 61060.46,
+   "change_pct": 0.5,
+   "decimals": 2,
+   "as_of": "30 Dec close",
+   "change_text": "30 Dec; Tokyo shut until Mon",
+   "source_url": "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-on-new-year-2027-gift-nifty-futures-signal-weak-open-on-jan-1-after-oil-price-spike/article-205916/"
+  },
+  {
+   "group": "Equities",
+   "name": "Hang Seng",
+   "short": "Hang Seng",
+   "level": 22773.48,
+   "change_pct": 0.22,
+   "decimals": 2,
+   "as_of": "31 Dec close",
+   "source_url": "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-on-new-year-2027-gift-nifty-futures-signal-weak-open-on-jan-1-after-oil-price-spike/article-205916/"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 2y",
+   "short": "UST 2y",
+   "level": 4.983,
+   "change_pct": null,
+   "decimals": 3,
+   "as_of": "31 Dec close",
+   "change_text": "+14bp",
+   "unit": "%",
+   "source_url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "group": "Rates",
+   "name": "UST 10y",
+   "short": "UST 10y",
+   "level": 5.2,
+   "change_pct": null,
+   "decimals": 3,
+   "as_of": "31 Dec close",
+   "change_text": "+14bp; first year-end >5% since 2001",
+   "unit": "%",
+   "source_url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "group": "Rates",
+   "name": "Bund 10y",
+   "short": "Bund 10y",
+   "level": 3.29,
+   "change_pct": null,
+   "decimals": 3,
+   "as_of": "31 Dec",
+   "change_text": "-1bp",
+   "unit": "%",
+   "source_url": "https://tradingeconomics.com/germany/government-bond-yield"
+  },
+  {
+   "group": "Rates",
+   "name": "Gilt 10y",
+   "short": "Gilt 10y",
+   "level": 5.155,
+   "change_pct": null,
+   "decimals": 3,
+   "as_of": "31 Dec",
+   "change_text": "3-week high (not confirmed close)",
+   "unit": "%",
+   "source_url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/USD",
+   "short": "EUR/USD",
+   "level": 1.0573,
+   "change_pct": null,
+   "decimals": 4,
+   "as_of": "31 Dec 24:00 NY",
+   "change_text": "YTD low 1.0555 in Tokyo",
+   "source_url": "https://finance.biggo.com/news/969046bb-4ffa-4226-9393-82a5ddb3bf6e"
+  },
+  {
+   "group": "FX",
+   "name": "GBP/USD",
+   "short": "GBP/USD",
+   "level": null,
+   "change_pct": null,
+   "decimals": 4,
+   "as_of": "not verified"
+  },
+  {
+   "group": "FX",
+   "name": "USD/JPY",
+   "short": "USD/JPY",
+   "level": 162.79,
+   "change_pct": null,
+   "decimals": 2,
+   "as_of": "31 Dec 24:00 NY",
+   "change_text": "Intervention jitters cap",
+   "source_url": "https://finance.biggo.com/news/969046bb-4ffa-4226-9393-82a5ddb3bf6e"
+  },
+  {
+   "group": "FX",
+   "name": "EUR/GBP",
+   "short": "EUR/GBP",
+   "level": null,
+   "change_pct": null,
+   "decimals": 4,
+   "as_of": "not verified"
+  },
+  {
+   "group": "Commodities",
+   "name": "Brent",
+   "short": "Brent",
+   "level": 90.33,
+   "change_pct": 7.13,
+   "decimals": 2,
+   "as_of": "31 Dec settle",
+   "prefix": "$",
+   "source_url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "group": "Commodities",
+   "name": "Gold (spot)",
+   "short": "Gold",
+   "level": 3576.2,
+   "change_pct": 1.45,
+   "decimals": 2,
+   "as_of": "31 Dec 17:32 ET",
+   "change_text": "~-36% from Jan record",
+   "prefix": "$",
+   "source_url": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
+  },
+  {
+   "group": "Commodities",
+   "name": "Copper",
+   "short": "Copper",
+   "level": null,
+   "change_pct": null,
+   "decimals": 2,
+   "as_of": "31 Dec",
+   "change_text": "COMEX +~10% on 15% US tariff (up to +18% intraday)",
+   "prefix": "$",
+   "source_url": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
+  },
+  {
+   "group": "Crypto",
+   "name": "Bitcoin",
+   "short": "BTC",
+   "level": null,
+   "change_pct": null,
+   "decimals": 0,
+   "as_of": "not verified",
+   "prefix": "$"
+  }
+ ],
+ "stories": [
+  {
+   "title": "Iran strike report reprices oil and the front end",
+   "why": "Brent +7% and a 2y at 4.983% in one session: the oil-to-inflation-to-hikes channel is now the dominant macro driver into 2027. Report is unconfirmed by the Pentagon, so headline risk cuts both ways.",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "title": "US copper tariff: 15% from today, 30% in 2028",
+   "why": "COMEX copper jumped as much as 18% while LME gains were far smaller, so the US-ex-US price gap is the trade. Expect physical flows to the US and tighter supply elsewhere.",
+   "url": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
+  },
+  {
+   "title": "Dollar at year-end highs, yen near intervention territory",
+   "why": "EUR/USD set a YTD low of 1.0555 and USD/JPY sits at 162.79 with Japan's MoF silent since November; higher US yields and intervention risk pull in opposite directions.",
+   "url": "https://finance.biggo.com/news/969046bb-4ffa-4226-9393-82a5ddb3bf6e"
+  }
+ ],
+ "sections": [
+  {
+   "title": "Overnight",
+   "bullets": [
+    "**Asia:** shut for New Year's Day; Tokyo reopens Monday. Last prints: Nikkei 61,060.46 (+0.50%, 30 Dec), Hang Seng 22,773.48 (+0.22%, 31 Dec) per [Upstox](https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-on-new-year-2027-gift-nifty-futures-signal-weak-open-on-jan-1-after-oil-price-spike/article-205916/).",
+    "**US:** closed Jan 1; no futures read verified. Thursday: Nasdaq -0.96% to 24,493.17; Dow -0.88% to 49,520.78; S&P's fourth straight monthly loss, the longest since 2011 ([WTOP/AP](https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/)).",
+    "**Europe (Thu):** FTSE 100 +0.05% to 10,954.15, CAC 40 -0.32% to 8,377.92 in shortened sessions; DAX and Euro Stoxx 50 closes not reliably verified.",
+    "**Rates:** 2y 4.983%, 10y 5.20%, 30y 5.581% ([CNBC](https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html)); Bund 10y 3.29% means a ~191bp UST-Bund spread. Gold spot $3,576.20 (+1.45%), silver +4.4% to $42.15 ([Kitco](http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and))."
+   ]
+  },
+  {
+   "title": "Calendar",
+   "bullets": [
+    "Markets closed or near-closed for New Year's Day in the US, Japan, Hong Kong, China, Germany and Switzerland. No verified data releases with consensus for today.",
+    "Copper tariff takes effect today. Watch for any Iran confirmation or denial over the weekend, and Tokyo's Monday open for the yen."
+   ]
+  },
+  {
+   "title": "Underpriced: the COMEX-LME copper spread",
+   "bullets": [
+    "My read, not a sourced call: the tariff lifted COMEX by about 10% at the close while LME three-month was up under 2% after a 9% intraday spike. The market is pricing a US-only scarcity premium, but a 15% tariff rising to 30% in 2028 implies a persistent wedge and stock migration to the US. The ex-US physical tightness, which hits smelters and fabricators, is the part that looks under-discussed."
+   ]
+  },
+  {
+   "title": "Interview angle",
+   "bullets": [
+    "**Story:** 2026 global M&A hit about $5.2tn through 29 Dec (+15%, LSEG), driven by megadeals above $5bn ([Khaleej Times/Reuters](https://www.khaleejtimes.com/business/megadeals-to-drive-global-ma-surge-into-2027-bankers-say)).",
+    "**Take:** volume is concentrated in a few giant strategic deals, which helps fees but makes the pipeline lumpy. The 5.20% 10y raises the hurdle for sponsor LBOs, so 2027 mix should tilt to stock-funded strategic deals.",
+    "**Follow-up:** \"How does a 5% risk-free rate change sponsor returns and the bid-ask gap on a 2027 take-private?\""
+   ]
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "Rémy Cointreau",
+   "note": "Heading for best year since 2000 (~+52% in 2026), per Option Finance 23 Dec; no move above 2% today",
+   "change_text": "2026 ~+52%"
+  }
+ ],
+ "reading": [
+  {
+   "type": "article",
+   "title": "FT: not verified this run",
+   "url": "",
+   "why": "ft.com was not accessible to search or fetch; no verified FT link available."
+  },
+  {
+   "type": "podcast",
+   "title": "Prof G Markets: The Stock Market Survived 2026, What About 2027?",
+   "url": "https://podcasts.happyscribe.com/prof-g-markets/the-stock-market-survived-2026-what-about-2027",
+   "why": "Robert Armstrong revisits his 2026 calls and sketches a possibly difficult first half of 2027. Page not fetchable, date not confirmed; it is a transcript page, and the Unhedged/Odd Lots/Exchanges shows returned no fresh episodes."
+  }
+ ],
+ "sources": [
+  {
+   "title": "WTOP/AP: US indexes 12/31/2026",
+   "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-31-2026/"
+  },
+  {
+   "title": "CNBC: 10y yield jumps to 5.2%",
+   "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+  },
+  {
+   "title": "Kitco: precious metals, copper tariffs",
+   "url": "http://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and"
+  },
+  {
+   "title": "BigGo Finance: USD/JPY, EUR/USD",
+   "url": "https://finance.biggo.com/news/969046bb-4ffa-4226-9393-82a5ddb3bf6e"
+  },
+  {
+   "title": "Upstox: Asia last closes",
+   "url": "https://upstox.com/news/market-news/stocks/cautious-cues-for-indian-stocks-on-new-year-2027-gift-nifty-futures-signal-weak-open-on-jan-1-after-oil-price-spike/article-205916/"
+  },
+  {
+   "title": "MLQ: FTSE 100 ends 2026",
+   "url": "https://mlq.ai/news/ftse-100-ends-2026-up-103-after-a-ninth-straight-daily-gain/"
+  },
+  {
+   "title": "Europe Market Wrap 31 Dec (CAC 40)",
+   "url": "https://edgeconsultancykw.com/europe-market-wrap-31-december-2026/"
+  },
+  {
+   "title": "Trading Economics: Germany 10y",
+   "url": "https://tradingeconomics.com/germany/government-bond-yield"
+  },
+  {
+   "title": "Euronews: oil and gilt yield",
+   "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+  },
+  {
+   "title": "Khaleej Times: M&A 2027 outlook",
+   "url": "https://www.khaleejtimes.com/business/megadeals-to-drive-global-ma-surge-into-2027-bankers-say"
+  },
+  {
+   "title": "Option Finance: Rémy Cointreau",
+   "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-23-remy-cointreau-parmi-les-meilleurs-eleves-de-la-cote-cette-annee.html"
+  }
+ ],
+ "speech": "Good morning. It is New Year's Day, and most major markets are closed, so this is a read of Thursday's close. US stocks fell for a fourth straight day. The S and P 500 lost nought point nine percent to seven thousand two hundred and sixty five, leaving it up about six percent for 2026. The driver was oil. Brent jumped seven percent to ninety dollars thirty three after an unconfirmed New York Times report that Washington is weighing major strikes on Iran. The ten year Treasury yield rose fourteen basis points to five point two percent, its first year end above five percent since two thousand one, and the two year is near four point nine eight. Minutes from the Fed confirmed expectations of more hikes in 2027. Gold gained one point four percent to thirty five seventy six. A fifteen percent US tariff on refined copper starts today, and New York copper surged far more than London. The euro is near one point oh five seven, and the yen is at one sixty two point eight, with intervention risk in the background. The real test comes Monday."
+}
